@@ -23,6 +23,7 @@ These differences make SSD drives much more powerful in means of write performan
 - great write performance at the beginning, but quickly degrading with each write cycle
 - metal enclosure
 - discrete look, easy to confuse with Bluetooth dongle for wireless mouse etc.
+- hard to buy (replaced by second generation)
 
 ![SanDisk Ultra Fit g1](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE)
 
