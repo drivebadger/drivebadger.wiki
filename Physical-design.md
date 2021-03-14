@@ -5,7 +5,7 @@ The whole Drive Badger solution is contained as a single USB Storage device:
 - external hard drive
 - standard SATA drive behind USB bridge
 
-# Pen drive vs external SSD drive
+### Pen drive vs external SSD drive
 
 There are number of differences between "pen drives" or "thumb drives", and SSD external drives. The most important differences for you are:
 
