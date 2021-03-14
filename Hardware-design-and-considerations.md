@@ -16,15 +16,28 @@ On the other hand, SSD drives are more expensive, and bigger, harder to hide and
 
 ### Recommended pen drives
 
-- SanDisk Ultra Fit (first generation models, with metal enclosure, up to 128 GB):
+1. SanDisk Ultra Fit, first generation models:
+
+- up to 128 GB
+- great write performance at the beginning, but quickly degrading with each write cycle
+- metal enclosure
+- discrete look, easy to confuse with Bluetooth dongle for wireless mouse etc.
 
 ![SanDisk Ultra Fit g1](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE)
 
-- SanDisk Ultra Fit (second generation models, with black plastic enclosure, less durable, up to 256 GB):
+2. SanDisk Ultra Fit, second generation models:
+
+- up to 256 GB
+- black plastic enclosure, less durable physically
+- even more discrete look, yet easier to confuse with Bluetooth dongle for wireless mouse etc.
 
 ![SanDisk Ultra Fit g2](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE)
 
-- Samsung Fit Plus (up to 256 GB):
+3. Samsung Fit Plus:
+
+- up to 256 GB
+- faster than SanDisk Ultra Fit, degrading slower
+- much more noticeable, when connected
 
 ![Samsung Fit Plus](https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145)
 
