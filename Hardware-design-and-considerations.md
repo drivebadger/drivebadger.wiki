@@ -38,7 +38,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - discrete look, easy to confuse with Bluetooth dongle for wireless mouse etc.
 - hard to buy (replaced by second generation)
 
-![SanDisk Ultra Fit g1](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE)
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE" width="200">
 
 2. SanDisk Ultra Fit, second generation models:
 
@@ -46,7 +46,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - black plastic enclosure, less durable physically
 - a bit less discrete look
 
-![SanDisk Ultra Fit g2](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE)
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE" width="200">
 
 3. Samsung Fit Plus:
 
@@ -54,7 +54,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - faster than SanDisk Ultra Fit, degrading slower
 - much more noticeable, when connected
 
-![Samsung Fit Plus](https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145)
+<img src="https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145" width="200">
 
 ## Recommended external SSD drive models
 
@@ -64,7 +64,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - supports UASP
 - the most universal model
 
-![Samsung Portable SSD T5](https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$)
+<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="200">
 
 2. Samsung Portable SSD T7 (and T7 Touch):
 
@@ -79,8 +79,6 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - **this is Thunderbolt 3 drive, not USB** - it works only with Apple computers
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="200">
-
-![Samsung Portable SSD X5 Thunderbolt 3](https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$)
 
 
 ## Additional materials
