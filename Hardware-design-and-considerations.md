@@ -15,7 +15,19 @@ In theory, SSD drives and pen drives work in the same way: inside they have a fl
 
 These differences make SSD drives much more powerful in means of write performance and durability, than pen drives. On the other hand, SSD drives are more expensive, and bigger, harder to hide and operate, especially comparing to models like SanDisk Ultra Fit or Samsung Fit Plus.
 
-### Recommended pen drives
+### UASP support
+
+UASP (USB Attached SCSI Protocol) is a data transmission protocol, allowing USB Storage devices to communicate using SCSI standard and achieve faster data transfers. It was introduced a part of USB 3.0 standard, however it can also work with USB 2.0, assuming use of compatible hardware, firmware and drivers.
+
+You can read more about UASP on [Wikipedia](https://en.wikipedia.org/wiki/USB_Attached_SCSI).
+
+### Magnetic drives
+
+
+
+
+
+## Recommended pen drives
 
 1. SanDisk Ultra Fit, first generation models:
 
@@ -68,7 +80,3 @@ These differences make SSD drives much more powerful in means of write performan
 ![Samsung Portable SSD X5 Thunderbolt 3](https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$)
 
 
-
-### UASP support
-
-### Magnetic drives
