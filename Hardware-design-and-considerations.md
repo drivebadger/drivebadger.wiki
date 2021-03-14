@@ -50,13 +50,22 @@ These differences make SSD drives much more powerful in means of write performan
 - supports UASP
 - the most universal model
 
-![Samsung Portable SSD T5](https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$)
+![Samsung Portable SSD T5](https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801)
 
 2. Samsung Portable SSD T7 (and T7 Touch):
 
 - size up to 2 TB
 - similar look as T5, a bit bigger
 - **this is NVMe drive, not SATA** - theoretically NVMe is compatible with SATA, but there are motherboards that don't work with NVMe, even attached via USB - so using these models are recommended for bigger operations, where you have serveral computers to exfiltrate, several target drives, and an option to use other drive model in some particular case
+
+3. Samsung Portable SSD X5 Thunderbolt 3:
+
+- size up to 2 TB
+- the fastest possible model
+- **this is Thunderbolt 3 drive, not USB** - it works only with Apple computers
+
+![Samsung Portable SSD X5 Thunderbolt 3](https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430)
+
 
 
 ### UASP support
