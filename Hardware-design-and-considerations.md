@@ -50,7 +50,7 @@ These differences make SSD drives much more powerful in means of write performan
 - supports UASP
 - the most universal model
 
-![Samsung Portable SSD T5](https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801)
+![Samsung Portable SSD T5](https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$)
 
 2. Samsung Portable SSD T7 (and T7 Touch):
 
@@ -64,7 +64,7 @@ These differences make SSD drives much more powerful in means of write performan
 - the fastest possible model
 - **this is Thunderbolt 3 drive, not USB** - it works only with Apple computers
 
-![Samsung Portable SSD X5 Thunderbolt 3](https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430)
+![Samsung Portable SSD X5 Thunderbolt 3](https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$)
 
 
 
