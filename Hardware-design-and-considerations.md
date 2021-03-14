@@ -78,6 +78,8 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - the fastest possible model
 - **this is Thunderbolt 3 drive, not USB** - it works only with Apple computers
 
+<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="200">
+
 ![Samsung Portable SSD X5 Thunderbolt 3](https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$)
 
 
