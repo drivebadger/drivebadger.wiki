@@ -1,4 +1,4 @@
-The whole Drive Badger solution is contained as a single USB Storage device:
+**The whole Drive Badger solution is contained on a single USB Storage device**:
 
 - pen drive
 - external SSD drive
@@ -81,3 +81,9 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 ![Samsung Portable SSD X5 Thunderbolt 3](https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$)
 
 
+## Additional materials
+
+- [Recommended and not recommended SSD models (article in polish language)](https://payload.pl/pen-drive-czy-ssd/)
+- [SSD Buying Guide + lots of other related links](https://ssd.borecraft.com/)
+- [Spreadsheet with SSD models](https://docs.google.com/spreadsheets/d/1B27_j9NDPU3cNlj2HKcrfpJKHkOf-Oi1DbuuQva2gT4/edit#gid=0)
+- [How Reliable are SSDs? (by BackBlaze)](https://www.backblaze.com/blog/how-reliable-are-ssds/)
