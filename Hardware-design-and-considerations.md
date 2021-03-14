@@ -18,7 +18,11 @@ On the other hand, SSD drives are more expensive, and bigger, harder to hide and
 
 - SanDisk Ultra Fit (first generation models, with metal enclosure, up to 128 GB):
 
-![SanDisk Ultra Fit](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE)
+![SanDisk Ultra Fit g1](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE)
+
+- SanDisk Ultra Fit (second generation models, with black plastic enclosure, less durable, up to 256 GB):
+
+![SanDisk Ultra Fit g2](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE)
 
 - Samsung Fit Plus (up to 256 GB):
 
