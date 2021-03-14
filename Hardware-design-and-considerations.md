@@ -96,6 +96,13 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
 
+6. SanDisk Extreme Pro Portable SSD:
+
+- size up to 2 TB
+- **this is NVMe drive, not SATA** - theoretically NVMe is compatible with SATA, but there are motherboards that don't work with NVMe, even attached via USB - so using these models are recommended for bigger operations, where you have serveral computers to exfiltrate, several target drives, and an option to use other drive model in some particular case
+
+<img src="https://images.mymemory.co.uk/resize/ZT0xMjA5NjAwJmg9NTAwJnE9NzUmdD1vdXRib3VuZCZ1cmw9aHR0cHMlM0ElMkYlMkZzdGF0aWMubXltZW1vcnkuY28udWslMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGRSUyRnglMkZFeHRyZW1lLVByby1TU0QtM18yLmpwZyZ3PTUwMA==/" width="300">
+
 
 ## Additional materials
 
