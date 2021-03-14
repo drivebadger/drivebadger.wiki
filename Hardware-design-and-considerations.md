@@ -28,7 +28,7 @@ Magnetic (classic) hard drives are not suitable for "production" use with Drive 
 On the other hand, magnetic drives can handle theoretically unlimited number of write operations, where both pen drives and SSD drives are degrading. This makes magnetic drives a good choice for development/testing use, if you eg. develop functional extensions for Drive Badger and want to test each code revision: they are cheaper, more durable for rewriting over and over again, and slower, which makes it easier to spot any problems.
 
 
-## Recommended pen drives
+## Recommended pen drive models
 
 1. SanDisk Ultra Fit, first generation models:
 
@@ -56,7 +56,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 ![Samsung Fit Plus](https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145)
 
-## Recommended external drives
+## Recommended external SSD drive models
 
 1. Samsung Portable SSD T5:
 
