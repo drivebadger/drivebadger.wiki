@@ -80,6 +80,22 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
 
+4. SanDisk Extreme 500 Portable SSD:
+
+- size up to 1 TB
+- most resistant to negative external conditions (waterproof, dustproof etc.)
+- hard to buy, replaced by the newer generation below
+
+<img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
+
+5. SanDisk Extreme Portable SSD:
+
+- size up to 2 TB
+- supports UASP
+- very similar hardware to Samsung Portable SSD T5 (see [detailed comparison](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
+
 
 ## Additional materials
 
