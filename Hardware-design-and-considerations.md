@@ -5,7 +5,7 @@ The whole Drive Badger solution is contained as a single USB Storage device:
 - external hard drive
 - standard SATA drive behind USB bridge
 
-### Pen drive vs external SSD drive
+## Pen drive vs external SSD drive
 
 In theory, SSD drives and pen drives work in the same way: inside they have a flash memory, a controller to manage operations on this memory, and USB bridge. But at a closer look:
 
