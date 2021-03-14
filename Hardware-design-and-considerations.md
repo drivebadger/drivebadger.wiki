@@ -7,12 +7,13 @@ The whole Drive Badger solution is contained as a single USB Storage device:
 
 ### Pen drive vs external SSD drive
 
-There are number of differences between "pen drives" or "thumb drives", and SSD external drives. The most important differences for you are:
+In theory, SSD drives and pen drives work in the same way: inside they have a flash memory, a controller to manage operations on this memory, and USB bridge. But at a closer look:
 
-- write performance - SSD drives have way bigger read/write performance (especially models with UASP support, see below)
-- durability, especially for very compact pen drives - many pen drives start to degrade and slow down write operations after just 50-100 writes (per cell)
+- SSD drives have completely different types of memory, with different (much better) parameters (allowing faster writes, degrading much slower, because of bigger size, better heat management and optimizations to work parallel) - while memory chips for pen drives are designed mainly for miniaturization at all cost
+- SSD drives mostly have a few separate memory chips, to allow parallel writes and slow down the degradation process
+- SSD controller itself is also different, more powerful, often with dedicated RAM memory for buffering write operations
 
-On the other hand, SSD drives are more expensive, and bigger, harder to hide and operate, especially comparing to models like SanDisk Ultra Fit or Samsung Fit Plus.
+These differences make SSD drives much more powerful in means of write performance and durability, than pen drives. On the other hand, SSD drives are more expensive, and bigger, harder to hide and operate, especially comparing to models like SanDisk Ultra Fit or Samsung Fit Plus.
 
 ### Recommended pen drives
 
