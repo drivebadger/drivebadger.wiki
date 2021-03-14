@@ -64,7 +64,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - supports UASP
 - the most universal model
 
-<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="200">
+<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
 2. Samsung Portable SSD T7 (and T7 Touch):
 
@@ -78,7 +78,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 - the fastest possible model
 - **this is Thunderbolt 3 drive, not USB** - it works only with Apple computers
 
-<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="200">
+<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
 
 
 ## Additional materials
