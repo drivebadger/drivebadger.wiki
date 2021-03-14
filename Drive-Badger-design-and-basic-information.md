@@ -1,8 +1,8 @@
-# Technical design and usage safety
+# Design and usage safety
 
 Drive Badger is built on top of Kali Linux. Thus is leverages mechanisms like:
 
-- `udevd` for actual hard drive identification
+- `udevd` and `systemd` for actual hard drive identification
 - Kali persistent partitions feature, to encrypt the target partition using LUKS
 - Kali Linux as such, to disguise itself (you can run anything on screen, while the attack is running in the background)
 
@@ -28,7 +28,13 @@ Drive Badger is configured using separate repositories, that should be cloned in
 There are several recognized file names:
 
 - `bitlocker.keys` - such file should contain Bitlocker recovery keys, one per line (comments starting from `#` sign are allowed)
-
 - `exclude.list` - contains `rsync` exclusion rules
 
 Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys`, it will just merge and test all keys.
+
+# Extending functionality with hooks
+
+Each recognized partition, between `mount` and `rsync`, is passed through series of hooks. Hooks are functional plugins, cloned into `/opt/drivebadger/hooks` directory, containing `hook.sh` script, that accepts 2 arguments:
+
+- source path (where the partition is mounted)
+- target root directory (where the exfiltrated data should be written)
