@@ -56,31 +56,16 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 <img src="https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145" width="200">
 
-## Recommended external SSD drive models
+## Recommended external SSD drive universal models
 
 1. Samsung Portable SSD T5:
 
 - size up to 2 TB
 - supports UASP
-- the most universal model
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
-2. Samsung Portable SSD T7 (and T7 Touch):
-
-- size up to 2 TB
-- similar look as T5, a bit bigger
-- **this is NVMe drive, not SATA** - theoretically NVMe is compatible with SATA, but there are motherboards that don't work with NVMe, even attached via USB - so using these models are recommended for bigger operations, where you have serveral computers to exfiltrate, several target drives, and an option to use other drive model in some particular case
-
-3. Samsung Portable SSD X5 Thunderbolt 3:
-
-- size up to 2 TB
-- the fastest possible model
-- **this is Thunderbolt 3 drive, not USB** - it works only with Apple computers
-
-<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
-
-4. SanDisk Extreme 500 Portable SSD:
+2. SanDisk Extreme 500 Portable SSD:
 
 - size up to 1 TB
 - most resistant to negative external conditions (waterproof, dustproof etc.)
@@ -88,7 +73,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 <img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
 
-5. SanDisk Extreme Portable SSD:
+3. SanDisk Extreme Portable SSD:
 
 - size up to 2 TB
 - supports UASP
@@ -96,12 +81,34 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
 
-6. SanDisk Extreme Pro Portable SSD:
+
+## Recommended external SSD drive NVMe models
+
+These drives are NVMe models, not SATA. Theoretically NVMe standard is backwards compatible with SATA, but there are many older motherboards that don't work properly with NVMe, even when attached via USB - so using these models are recommended for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an 
+
+1. Samsung Portable SSD T7 (and T7 Touch):
 
 - size up to 2 TB
-- **this is NVMe drive, not SATA** - theoretically NVMe is compatible with SATA, but there are motherboards that don't work with NVMe, even attached via USB - so using these models are recommended for bigger operations, where you have serveral computers to exfiltrate, several target drives, and an option to use other drive model in some particular case
+- similar look as T5, a bit bigger
+
+2. SanDisk Extreme Pro Portable SSD:
+
+- size up to 2 TB
 
 <img src="https://images.mymemory.co.uk/resize/ZT0xMjA5NjAwJmg9NTAwJnE9NzUmdD1vdXRib3VuZCZ1cmw9aHR0cHMlM0ElMkYlMkZzdGF0aWMubXltZW1vcnkuY28udWslMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGRSUyRnglMkZFeHRyZW1lLVByby1TU0QtM18yLmpwZyZ3PTUwMA==/" width="300">
+
+
+## Recommended external SSD drive Thunderbolt models
+
+**These are Thunderbolt 3 drives, not USB** - they work only with Apple computers.
+
+1. Samsung Portable SSD X5 Thunderbolt 3:
+
+- size up to 2 TB
+- the fastest possible model
+
+<img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
+
 
 
 ## Additional materials
