@@ -85,5 +85,5 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 - [Recommended and not recommended SSD models (article in polish language)](https://payload.pl/pen-drive-czy-ssd/)
 - [SSD Buying Guide + lots of other related links](https://ssd.borecraft.com/)
-- [Spreadsheet with SSD models](https://docs.google.com/spreadsheets/d/1B27_j9NDPU3cNlj2HKcrfpJKHkOf-Oi1DbuuQva2gT4/edit#gid=0)
+- [Spreadsheet with SSD models and their technical parameters](https://docs.google.com/spreadsheets/d/1B27_j9NDPU3cNlj2HKcrfpJKHkOf-Oi1DbuuQva2gT4/edit#gid=0)
 - [How Reliable are SSDs? (by BackBlaze)](https://www.backblaze.com/blog/how-reliable-are-ssds/)
