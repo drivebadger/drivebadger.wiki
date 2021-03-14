@@ -17,8 +17,11 @@ On the other hand, SSD drives are more expensive, and bigger, harder to hide and
 ### Recommended pen drives
 
 - SanDisk Ultra Fit (first generation models, with metal enclosure, up to 128 GB):
+
 ![SanDisk Ultra Fit](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE)
+
 - Samsung Fit Plus (up to 256 GB):
+
 ![Samsung Fit Plus](https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145)
 
 
