@@ -30,7 +30,7 @@ cd /opt/drivebadger/2020.1
 ./install.sh
 ```
 
-2. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) into `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories.
+2. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) into `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories. This includes also your own (or 3rd party) repositories outside [drivebadger Github namespace](https://github.com/drivebadger).
 
 
 5. If you have access to commercial extensions, clone them into `/run/live/persistence/sdb3/rw/opt/drivebadger/config` and `/run/live/persistence/sdb3/rw/opt/drivebadger/hooks` subdirectories.
