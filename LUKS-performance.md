@@ -29,3 +29,8 @@ You can see more interesting benchmarks [here](https://www.phoronix.com/scan.php
 ## Problematic hardware
 
 LUKS encryption requires working [crng](https://wiki.archlinux.org/index.php/Random_number_generation) random number generation subsystem. On most hardware, even very old, it works without any problems. However we identified some specific hardware platforms, that prevent crng from running properly: crash the host during boot, or simply allow entropy gathering too late to allow decryption of Kali Linux Persistent partition.
+
+List of hardware known to be problematic:
+
+1. HP ThinClient T5740 (however model T510 supports LUKS properly).
+2. Dell OptiPlex FX160 (possibly also FX170).
