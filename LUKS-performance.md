@@ -14,10 +14,10 @@ Just to make sure, we performed some real tests:
 - copying from Samsung SSD 850 EVO 500GB
 - copying to Samsung Portable SSD T5 1TB USB 3.1, connected to USB 2.0 port (with UASP enabled)
 - set of files:
- - Windows 10 Home
- - Visual Studio with many additional tools
- - Embarcadero RAD Studio
- - total 27GB of data in ~134000 files (after applying rsync exclusions)
+  - Windows 10 Home
+  - Visual Studio with many additional tools
+  - Embarcadero RAD Studio
+  - total 27GB of data in ~134000 files (after applying rsync exclusions)
 
 1. No encryption - 14m 5s.
 2. LUKS encryption - 14m 2s. CPU usage and system load were noticeably bigger.
