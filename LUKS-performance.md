@@ -34,8 +34,19 @@ Kali Linux, depending on chosen version and BIOS/UEFI settings, can boot either 
 
 `random: crng init done`
 
+On problematic hardware, you will instead see:
 
-List of hardware found problematic:
+`uninitialized urandom read (4 bytes read)`
+
+And then trying to enter password (no matter if valid or not) will always result in similar error:
+
+```
+Please unlock disk /dev/sda3:*****************************
+There was an error decrypting /dev/sda3 ... Retry (Y/n)
+Not enough available memory to open a keyslot.
+```
+
+#### List of hardware found problematic:
 
 1. HP ThinClient T5740 (however model T510 supports LUKS properly).
 2. Dell OptiPlex FX160 (possibly also FX170).
