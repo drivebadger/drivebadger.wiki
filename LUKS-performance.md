@@ -19,7 +19,9 @@ Just to make sure, we performed some real tests:
   - Embarcadero RAD Studio
   - total 27GB of data in ~134000 files (after applying rsync exclusions)
 
+Average results (lower time is better):
+
 1. No encryption - 14m 5s.
-2. LUKS encryption - 14m 2s. CPU usage and system load were noticeably bigger.
+2. LUKS encryption - 14m 2s. However CPU usage and system load were noticeably bigger.
 
 You can see more interesting benchmarks [here](https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-encrypt&num=2).
