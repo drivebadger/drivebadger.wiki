@@ -30,7 +30,12 @@ You can see more interesting benchmarks [here](https://www.phoronix.com/scan.php
 
 LUKS encryption requires working [crng](https://wiki.archlinux.org/index.php/Random_number_generation) random number generation subsystem. On most hardware, even very old, it works without any problems. However we identified some specific hardware platforms, that prevent crng from running properly: crash the host during boot, or simply allow entropy gathering too late to allow decryption of Kali Linux Persistent partition.
 
-List of hardware known to be problematic:
+Kali Linux, depending on chosen version and BIOS/UEFI settings, can boot either in graphical or text mode. In general, if it's able to run in graphical mode, it should be also able to properly handle LUKS partition. If it boots in text mode, then you should find similar message somewhere before asking for LUKS password:
+
+`random: crng init done`
+
+
+List of hardware found problematic:
 
 1. HP ThinClient T5740 (however model T510 supports LUKS properly).
 2. Dell OptiPlex FX160 (possibly also FX170).
