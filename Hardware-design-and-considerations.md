@@ -84,7 +84,9 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 ## Recommended external SSD drive NVMe models
 
-These drives are NVMe models, not SATA. Theoretically NVMe standard is backwards compatible with SATA, but there are many older motherboards that don't work properly with NVMe, even when attached via USB - so using these models are recommended for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an 
+These drives are NVMe models, not SATA.
+
+Theoretically NVMe standard is backwards compatible with SATA, but there are many older motherboards that don't work properly with NVMe, even when attached via USB - so using NVMe models is recommended only for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive.
 
 1. Samsung Portable SSD T7 (and T7 Touch):
 
