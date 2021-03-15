@@ -46,6 +46,9 @@ There was an error decrypting /dev/sda3 ... Retry (Y/n)
 Not enough available memory to open a keyslot.
 ```
 
+There is no solution for that - to exfiltrate data in such cases you need to use **another drive, with unencrypted persistent partition**.
+
+
 #### List of hardware found problematic:
 
 1. HP ThinClient T5740 (however model T510 supports LUKS properly).
