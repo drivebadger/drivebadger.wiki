@@ -1,4 +1,4 @@
-LUKS encryption scheme is based mainly on AES-256 algorithm. AES, or more precisely Rijndael, was chosen because it offers very good encryption and decryption performance, while still being secure. Since it is relatively easy to implement, there are several hardware solutions, that accelerate encryption and decryption processes, including [AES-NI extension for modern CPUs](https://www.cyberciti.biz/faq/how-to-find-out-aes-ni-advanced-encryption-enabled-on-linux-system/).
+LUKS encryption scheme is based mainly on AES-256 algorithm. AES, or more precisely Rijndael, was chosen because it combines expected security level with very good encryption and decryption performance. Since it is relatively easy to implement, several hardware acceleration solutions were made, including [AES-NI extension for modern CPUs](https://www.cyberciti.biz/faq/how-to-find-out-aes-ni-advanced-encryption-enabled-on-linux-system/).
 
 Drive Badger uses LUKS encryption to protect exfiltrated data, stored on Kali Linux Persistent partition, from being accessed by any third party person.
 
