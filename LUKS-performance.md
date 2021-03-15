@@ -25,3 +25,7 @@ Average results (lower time is better):
 2. LUKS encryption - 14m 2s. However CPU usage and system load were noticeably bigger.
 
 You can see more interesting benchmarks [here](https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-encrypt&num=2).
+
+## Problem with LUKS
+
+LUKS encryption requires working [crng](https://wiki.archlinux.org/index.php/Random_number_generation) random number generation subsystem. On most hardware, even very old, it works without any problems. However we identified some specific hardware platforms, that prevent crng from running properly: crash the host during boot, or simply allow entropy gathering too late to allow decryption of Kali Linux Persistent partition.
