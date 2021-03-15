@@ -1,4 +1,4 @@
-# First stage - installing Kali Linux
+### First stage - installing Kali Linux
 
 1. Download Kali Linux Live from [here](https://www.kali.org/downloads/). You can choose:
 
@@ -18,9 +18,20 @@ The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-per
 
 `cryptsetup --cipher aes-xts-plain64 --key-size 512 --hash sha512 --iter-time 5000 --debug --verify-passphrase luksFormat /dev/sdb3`
 
+### Second stage - installing Drive Badger
 
+1. Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, and type (as root):
 
-4. Just before unmounting the third partition according to the manual, copy this repository contents as `/run/live/persistence/sdb3/rw/opt/drivebadger`.
+```
+apt update
+apt install git
+git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
+cd /opt/drivebadger/2020.1
+./install.sh
+```
+
+2. Now you need to clone all chosen [configuration repositories[(Configuration-repositories) and [hook repositories](Hook-repositories) into `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories.
+
 
 5. If you have access to commercial extensions, clone them into `/run/live/persistence/sdb3/rw/opt/drivebadger/config` and `/run/live/persistence/sdb3/rw/opt/drivebadger/hooks` subdirectories.
 
