@@ -12,7 +12,7 @@ Just to make sure, we performed some real tests:
 
 - Core 2 Duo E8400, 4GB RAM (standard Dell OptiPlex 780)
 - copying from Samsung SSD 850 EVO 500GB
-- copying to [Samsung Portable SSD T5](Recommended-hardware) 1TB USB 3.1, connected to USB 2.0 port (with UASP enabled)
+- copying to [Samsung Portable SSD T5](Recommended-hardware#recommended-external-ssd-drive-universal-models) 1TB USB 3.1, connected to USB 2.0 port (with UASP enabled)
 - set of files - as for typical Windows C++ developer:
   - Windows 10 Home
   - Visual Studio with many additional tools
