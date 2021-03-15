@@ -13,7 +13,7 @@ Just to make sure, we performed some real tests:
 - Core 2 Duo E8400, 4GB RAM (standard Dell OptiPlex 780)
 - copying from Samsung SSD 850 EVO 500GB
 - copying to Samsung Portable SSD T5 1TB USB 3.1, connected to USB 2.0 port (with UASP enabled)
-- set of files:
+- set of files - as for typical Windows C++ developer:
   - Windows 10 Home
   - Visual Studio with many additional tools
   - Embarcadero RAD Studio
@@ -22,4 +22,4 @@ Just to make sure, we performed some real tests:
 1. No encryption - 14m 5s.
 2. LUKS encryption - 14m 2s. CPU usage and system load were noticeably bigger.
 
-You can see more interesting benchmarks here: https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-encrypt&num=2
+You can see more interesting benchmarks [here](https://www.phoronix.com/scan.php?page=article&item=ubuntu-1804-encrypt&num=2).
