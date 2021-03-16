@@ -6,7 +6,7 @@ And below you will find the list of hardware, that we don't recommend for some p
 
 ## Our equipment
 
-Drive Badger is periodically retested on the following hardware:
+Drive Badger is developed and periodically retested on the following hardware:
 
 - Acer Aspire ES1-131
 - Acer Aspire One
@@ -17,6 +17,9 @@ Drive Badger is periodically retested on the following hardware:
 - Dell OptiPlex 9010
 - Dell OptiPlex FX160 (see incompatible hardware below)
 - Fujitsu LifeBook A512
+- HP Microserver G8
+- HP Microserver G10
+- HP Microserver G10+
 - HP ThinClient T510
 - HP ThinClient T5740 (see incompatible hardware below)
 - Intel Classmate PC
