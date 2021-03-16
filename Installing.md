@@ -43,7 +43,7 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 
 This will:
 
-- "arm" your USB device by installing `/etc/rc.drivebadger` to be run on each boot (even on your computer, so don't execute this prematurely)
+- "arm" your USB device by setting `/etc/rc.drivebadger` script to be run on each boot (even on your own computer, so don't execute this prematurely)
 - enable ssh server to also run automatically after each boot (default password is `kali`)
 - disable graphical mode (operator still can start it manually by running `startx` after boot)
 
