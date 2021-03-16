@@ -29,3 +29,29 @@ Drive Badger is developed and periodically retested on the following hardware:
 
 
 ## Incompatible or problematic hardware
+
+#### Problems with LUKS encryption
+
+These models don't work with LUKS-encrypted Kali Linux persistent partitions ([see details](LUKS-performance)):
+
+- HP ThinClient T5740
+- Dell OptiPlex FX160
+
+**Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit).
+
+#### Problems with 32-bit Kali Linux
+
+These models don't work properly with 32-bit version of Kali Linux.
+
+- Dell PowerEdge T-series, eg. T310 (depending on firmware)
+
+**Solution:** always have both versions of Drive Badger: 32-bit and 64-bit.
+
+#### Problems with USB 3.0
+
+These models don't boot from USB 3.0 port:
+
+- Acer Aspire ES1-131
+- many Sandy Bridge (2011) and older motherboards
+
+**Solution:** connect Drive Badger to USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
