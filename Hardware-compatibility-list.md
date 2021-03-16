@@ -9,7 +9,7 @@ And below you will find the list of hardware, that we don't recommend for some p
 Drive Badger is developed and periodically retested on the following hardware:
 
 - Acer Aspire ES1-131
-- Acer Aspire One
+- Acer Aspire One D270
 - Dell Inspiron 1545
 - Dell Latitude 5400
 - Dell OptiPlex 780
