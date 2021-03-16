@@ -4,7 +4,7 @@ You will find the list of our recommended hardware [here](Recommended-hardware).
 
 And below you will find the list of hardware, that we don't recommend for some particular reason.
 
-## Our equipment
+## Our test equipment
 
 Drive Badger is developed and periodically retested on the following hardware:
 
@@ -13,10 +13,11 @@ Drive Badger is developed and periodically retested on the following hardware:
 - Dell Inspiron 1545
 - Dell Latitude 5400
 - Dell OptiPlex 780
-- Dell OptiPlex 7010
+- Dell OptiPlex 7010 (less often)
 - Dell OptiPlex 7070
 - Dell OptiPlex 9010
 - Dell OptiPlex FX160 (see incompatible hardware below)
+- Dell PowerEdge T310 (less often)
 - Fujitsu LifeBook A512
 - HP Microserver G8
 - HP Microserver G10
