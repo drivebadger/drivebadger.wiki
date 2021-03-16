@@ -53,6 +53,6 @@ These models don't boot from USB 3.0 port:
 
 - Acer Aspire ES1-131
 - Dell PowerEdge T-series, eg. T310 (depending on firmware version)
-- Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar)
+- Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar, eg. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
 
 **Solution:** connect Drive Badger to USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
