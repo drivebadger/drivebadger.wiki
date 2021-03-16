@@ -13,6 +13,7 @@ Drive Badger is developed and periodically retested on the following hardware:
 - Dell Inspiron 1545
 - Dell Latitude 5400
 - Dell OptiPlex 780
+- Dell OptiPlex 7010
 - Dell OptiPlex 7070
 - Dell OptiPlex 9010
 - Dell OptiPlex FX160 (see incompatible hardware below)
