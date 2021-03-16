@@ -43,6 +43,10 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 
 This will:
 
-- install `/etc/rc.drivebadger` to be run on each boot (as systemd service)
-- enable ssh server to also run automatically after each boot
-- disable graphical mode (operator can start in manually by running `startx`)
+- "arm" your USB device by installing `/etc/rc.drivebadger` to be run on each boot (even on your computer, so don't execute this prematurely)
+- enable ssh server to also run automatically after each boot (default password is `kali`)
+- disable graphical mode (operator still can start it manually by running `startx` after boot)
+
+If you don't want to disable graphical mode, execute in the same terminal:
+
+`systemctl set-default graphical.target`
