@@ -43,7 +43,7 @@ These models don't work with LUKS-encrypted Kali Linux persistent partitions ([s
 
 These models don't work properly with 32-bit version of Kali Linux.
 
-- Dell PowerEdge T-series, eg. T310 (depending on firmware)
+- Dell PowerEdge T-series, eg. T310 (depending on firmware version)
 
 **Solution:** always have both versions of Drive Badger: 32-bit and 64-bit.
 
@@ -52,6 +52,7 @@ These models don't work properly with 32-bit version of Kali Linux.
 These models don't boot from USB 3.0 port:
 
 - Acer Aspire ES1-131
-- many Sandy Bridge (2011) and older motherboards
+- Dell PowerEdge T-series, eg. T310 (depending on firmware version)
+- Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar)
 
 **Solution:** connect Drive Badger to USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
