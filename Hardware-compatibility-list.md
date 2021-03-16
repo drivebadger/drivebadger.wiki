@@ -1,13 +1,15 @@
-Drive Badger has been successfully tested with the following hardware.
+## Pen drives and SSD drives
 
-## Pen drives
+You will find the list of our recommended hardware [here](Recommended-hardware).
 
+And below you will find the list of hardware, that we don't recommend for some particular reason.
 
-## External SSD drives
+## Our equipment
 
+Drive Badger is periodically retested on the following hardware:
 
+- Dell OptiPlex 780
 
-## Computers (desktops, mini-pcs, laptops, servers)
 
 
 ## Incompatible or problematic hardware
