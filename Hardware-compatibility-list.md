@@ -30,7 +30,7 @@ Drive Badger is developed and periodically retested on the following hardware:
 
 ## Incompatible or problematic hardware
 
-#### Problems with LUKS encryption
+### Problems with LUKS encryption
 
 These models don't work with LUKS-encrypted Kali Linux persistent partitions ([see details](LUKS-performance)):
 
@@ -39,7 +39,7 @@ These models don't work with LUKS-encrypted Kali Linux persistent partitions ([s
 
 **Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit).
 
-#### Problems with 32-bit Kali Linux
+### Problems with 32-bit Kali Linux
 
 These models don't work properly with 32-bit version of Kali Linux.
 
@@ -47,7 +47,7 @@ These models don't work properly with 32-bit version of Kali Linux.
 
 **Solution:** always have both versions of Drive Badger: 32-bit and 64-bit.
 
-#### Problems with USB 3.0
+### Problems with USB 3.0
 
 These models don't boot from USB 3.0 port:
 
