@@ -20,30 +20,29 @@ The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-per
 
 ### Second stage - installing Drive Badger
 
-1. Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, and type (as root):
+1. Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
 
 ```
 apt update
 apt install git
 git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
-cd /opt/drivebadger/2020.1
-./install.sh
 ```
 
-2. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories. This includes also your own (or 3rd party) repositories outside [drivebadger Github namespace](https://github.com/drivebadger).
+2. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
 
+- this includes also your own (or 3rd party) repositories outside [drivebadger Github namespace](https://github.com/drivebadger)
+- for Github private repositories, see scripts `/opt/drivebadger/internal/git` directory - you can use them to setup deployment keys, to update everything using `/opt/drivebadger/update.sh` script next time
+- you can also use SVN repositories
+- you can also manually create subdirectories there
 
-5. If you have access to commercial extensions, clone them into `/run/live/persistence/sdb3/rw/opt/drivebadger/config` and `/run/live/persistence/sdb3/rw/opt/drivebadger/hooks` subdirectories.
+3. Make sure that you cloned everything that you want to use. You can reboot Kali Linux so far, if you need.
 
-6. Boot Kali Linux from your prepared USB device and make sure that it runs properly. You will get the graphical mode by default.
-
-7. Open the terminal, execute `sudo su -` to become root, and execute:
+4. Open the terminal, execute `sudo su -` to become root, and execute:
 
 `cd /opt/drivebadger/2020.1 && ./install.sh`
 
-This command does 3 things:
+This will:
 
-- installs `/etc/rc.drivebadger` as systemd service (it will run automatically on each another reboot)
-- enables ssh server to also run automatically after each reboot
-- disables graphical mode
-
+- install `/etc/rc.drivebadger` to be run on each boot (as systemd service)
+- enable ssh server to also run automatically after each boot
+- disable graphical mode (operator can start in manually by running `startx`)
