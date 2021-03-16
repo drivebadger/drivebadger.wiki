@@ -43,7 +43,7 @@ These models don't work with LUKS-encrypted Kali Linux persistent partitions ([s
 
 These models don't work properly with 32-bit version of Kali Linux.
 
-- Dell PowerEdge T-series, eg. T310 (depending on firmware version)
+- Dell PowerEdge T-series, eg. T310 (depending on firmware version - mostly just black screen when trying to boot, or silently skipping USB device with 32-bit bootloader)
 
 **Solution:** always have both versions of Drive Badger: 32-bit and 64-bit.
 
