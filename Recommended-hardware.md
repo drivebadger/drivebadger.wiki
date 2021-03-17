@@ -21,7 +21,7 @@ UASP (USB Attached SCSI Protocol) is a data transmission protocol, allowing USB 
 
 You can read more about UASP on [Wikipedia](https://en.wikipedia.org/wiki/USB_Attached_SCSI).
 
-##### Checking, if the current device supports UASP?
+#### Checking, if the USB device supports UASP
 
 On Linux console, execute `lsusb` and `lsusb -t`. Match Bus and Device numbers. Then look at the Driver:
 
