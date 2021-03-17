@@ -21,6 +21,16 @@ UASP (USB Attached SCSI Protocol) is a data transmission protocol, allowing USB 
 
 You can read more about UASP on [Wikipedia](https://en.wikipedia.org/wiki/USB_Attached_SCSI).
 
+##### Checking, if the current device supports UASP?
+
+On Linux console, execute `lsusb` and `lsusb -t`. Match Bus and Device numbers. Then look at the Driver:
+
+```
+Port 3: Dev 9, If 0, Class=Mass Storage, Driver=uas, 5000M          # UASP on USB 3.0
+Port 3: Dev 14, If 0, Class=Mass Storage, Driver=uas, 480M          # UASP on USB 2.0
+Port 1: Dev 6, If 0, Class=Mass Storage, Driver=usb-storage, 5000M  # no UASP support (by USB device, motherboard or USB hub)
+```
+
 ### Magnetic drives
 
 Magnetic (classic) hard drives are not suitable for "production" use with Drive Badger because of several reasons: bigger weight and size, fragility and relatively low performance are the most important ones.
