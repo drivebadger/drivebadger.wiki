@@ -28,7 +28,7 @@ On Linux console, execute `lsusb` and `lsusb -t`. Match Bus and Device numbers. 
 ```
 Port 3: Dev 9, If 0, Class=Mass Storage, Driver=uas, 5000M          # UASP on USB 3.0
 Port 3: Dev 14, If 0, Class=Mass Storage, Driver=uas, 480M          # UASP on USB 2.0
-Port 1: Dev 6, If 0, Class=Mass Storage, Driver=usb-storage, 5000M  # no UASP support (by USB device, motherboard or USB hub)
+Port 1: Dev 6, If 0, Class=Mass Storage, Driver=usb-storage, 5000M  # no UASP support
 ```
 
 ### Magnetic drives
