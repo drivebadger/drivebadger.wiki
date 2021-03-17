@@ -23,13 +23,15 @@ You can read more about UASP on [Wikipedia](https://en.wikipedia.org/wiki/USB_At
 
 #### Checking, if the USB device supports UASP
 
-On Linux console, execute `lsusb` and `lsusb -t`. Match Bus and Device numbers. Then look at the Driver:
+On Linux console, run `lsusb -t`, and look at the `Driver` field:
 
 ```
 Port 3: Dev 9, If 0, Class=Mass Storage, Driver=uas, 5000M          # UASP on USB 3.0
 Port 3: Dev 14, If 0, Class=Mass Storage, Driver=uas, 480M          # UASP on USB 2.0
 Port 1: Dev 6, If 0, Class=Mass Storage, Driver=usb-storage, 5000M  # no UASP support
 ```
+
+Then run `lsusb` and match `Port` and `Dev` numbers, to read the device name.
 
 ### Magnetic drives
 
