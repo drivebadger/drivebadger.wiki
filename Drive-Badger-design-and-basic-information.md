@@ -16,7 +16,8 @@ Drive Badger is built on top of Kali Linux. Thus is leverages mechanisms like:
 
 - operator connects Drive Badger USB drive to victim computer
 - operator boots Live USB Encrypted Persistence
-<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
+
 - Kali Linux starts in text mode (at this point operator can run `startx` to enter graphics mode)
 - `/etc/rc.drivebadger` script is run in background
 - it enumerates all local hard drives, including RAID devices, Bitlocked-encrypted drives etc., and makes a copy of "interesting" files (based on configuration rules) to special, hidden subdirectory on persistent partition
