@@ -15,7 +15,7 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 
 2. Clone chosen repositories, by running the following command from your Kali Linux terminal (see [step 2](Installing#second-stage---installing-drive-badger)):
 
-`git clone https://github.com/drivebadger/chosen-config-repository /opt/drivebadger/config/chosen-config-repository`
+`git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
 
 ## `exclude.list` files
 
