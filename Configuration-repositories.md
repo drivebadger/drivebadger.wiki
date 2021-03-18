@@ -9,6 +9,10 @@ There are several recognized file names:
 
 Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all.
 
+## Recommended repositories
+
+- [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
+
 ## Installing
 
 1. Choose, which repositories do you want to use. Each repository can be either cloned directly (as below), or you can fork it, make your changes, and clone your forked version.
@@ -17,11 +21,7 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 
 `git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
 
-## Available ready-to-use repositories
-
-- [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
-
-## `exclude.list` files
+## Writing your own `exclude.list` files
 
 1. Empty lines are allowed.
 2. Comments are NOT allowed.
