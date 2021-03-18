@@ -1,10 +1,28 @@
-Drive Badger is configured using separate repositories, that should be cloned into /opt/drivebadger/config directory. Each such repository should contain 1 or more configuration files.
+Drive Badger is configured by cloning special configuration repositories into `/opt/drivebadger/config` directory. Each such repository should contain 1 or more configuration files.
 
 ## Configuration file types
 
 There are several recognized file names:
 
-- bitlocker.keys - such file should contain Bitlocker recovery keys, one per line (comments starting from # sign are allowed)
-- exclude.list - contains rsync exclusion rules
+- `exclude.list` - contains rsync exclusion rules (see details below)
+- `bitlocker.keys` - such file should contain Bitlocker recovery keys, one per line (comments starting from # sign are allowed)
 
-Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several bitlocker.keys, it will just merge and test all keys.
+Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all.
+
+## Installing
+
+1. Choose, which repositories do you want to use. Each repository can be either cloned directly (as below), or you can fork it, make your changes, and clone your forked version.
+
+2. Clone chosen repositories, by running :
+
+
+## `exclude.list` files
+
+1. Empty lines are allowed.
+2. Comments are NOT allowed.
+3. Duplicated rules are allowed.
+4. All rules are case sensitive.
+
+
+
+https://github.com/drivebadger/exclude-windows
