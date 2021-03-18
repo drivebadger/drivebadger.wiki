@@ -17,6 +17,10 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 
 `git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
 
+## Available ready-to-use repositories
+
+- [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
+
 ## `exclude.list` files
 
 1. Empty lines are allowed.
@@ -26,4 +30,4 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 
 
 
-https://github.com/drivebadger/exclude-windows
+
