@@ -13,8 +13,9 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 
 1. Choose, which repositories do you want to use. Each repository can be either cloned directly (as below), or you can fork it, make your changes, and clone your forked version.
 
-2. Clone chosen repositories, by running :
+2. Clone chosen repositories, by running the following command from your Kali Linux terminal (see [step 2](Installing#second-stage---installing-drive-badger)):
 
+`git clone https://github.com/drivebadger/chosen-config-repository /opt/drivebadger/config/chosen-config-repository`
 
 ## `exclude.list` files
 
