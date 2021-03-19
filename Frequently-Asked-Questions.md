@@ -1,6 +1,6 @@
-### What if I'll get caught in the action?
+### What if I get caught in the action?
 
-Do whatever's possible to either turn off the computer, or disconnect the USB drive with Drive Badger. Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc.
+Do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**. Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc.
 
 **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
 
