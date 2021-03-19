@@ -6,6 +6,11 @@ For "production" use (against real targets), you should always have 2 drives, wi
 - 64-bit version - this version will run on any 64-bit computer or server, including the newest ones, but won't run on 32-bit hardware at all
 
 
+### Which USB drive should I choose, and why?
+
+See [recommended hardware](Recommended-hardware), this is our curated list of 3 pen drive models, and 6 external SSD drive models, with explanations, **when** should you choose which model.
+
+
 ### Why Drive Badger doesn't wait for full network configuration?
 
 Systemd configuration for `rc-drivebadger` service requires only drives/filesystems related configuration, and running rsyslog.
