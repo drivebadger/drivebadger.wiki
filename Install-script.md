@@ -1,1 +1,26 @@
-.
+You can find detailed install manual [here](Installing).
+
+Below, it's the full installation script, that you should run on your Kali Linux terminal:
+
+```
+sudo su -
+
+# now you should become root
+
+apt update
+apt install git
+
+git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
+git clone https://github.com/drivebadger/hook-wcxftp /opt/drivebadger/hooks/hook-wcxftp
+git clone https://github.com/drivebadger/hook-fstab /opt/drivebadger/hooks/hook-fstab
+git clone https://github.com/drivebadger/exclude-windows /opt/drivebadger/config/exclude-windows
+git clone https://github.com/drivebadger/exclude-linux /opt/drivebadger/config/exclude-linux
+git clone https://github.com/drivebadger/exclude-antivirus /opt/drivebadger/config/exclude-antivirus
+git clone https://github.com/drivebadger/exclude-software /opt/drivebadger/config/exclude-software
+git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/exclude-devel
+git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
+
+# make sure that these are all repositories you need, and then continue...
+
+cd /opt/drivebadger/2020.1 && ./install.sh
+```
