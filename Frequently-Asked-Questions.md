@@ -1,3 +1,11 @@
+### Should I choose 32-bit or 64-bit version of Kali Linux?
+
+For "production" use (against real targets), you should always have 2 drives, with both versions:
+
+- 32-bit version - this version can be run on both 32-bit, and most 64-bit computers, so it is more universal (however since 2020, with each month there are more and more new UEFI-based computers and servers, that can't boot 32-bit images - eg. Dell PowerEdge T-series models made at least since 2020)
+- 64-bit version - this version will run on any 64-bit computer or server, including the newest ones, but won't run on 32-bit hardware at all
+
+
 ### Why Drive Badger doesn't wait for full network configuration?
 
 Systemd configuration for `rc-drivebadger` service requires only drives/filesystems related configuration, and running rsyslog.
