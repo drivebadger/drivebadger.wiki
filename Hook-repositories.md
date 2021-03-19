@@ -7,7 +7,7 @@ Each partition recognized by Drive Badger during attack, between `mount` and `rs
 
 ### Writing new hooks
 
-Each hook repository must contain `hook.sh` script, accepting 2 arguments:
+You can implement your own hooks. Each hook repository must contain `hook.sh` script, accepting 2 arguments:
 
 - source path (where the partition is mounted)
 - target root directory (where the exfiltrated data should be written)
