@@ -1,3 +1,14 @@
+### What if I'll be caught in the action?
+
+Do whatever's possible to either turn off the computer, or disconnect the USB drive with Drive Badger. Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc.
+
+**There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
+
+- someone knows the proper LUKS password (remember about https://xkcd.com/538/)
+- it is caught in the act (including after the attack has finished, but Kali Linux is still working)
+- you use the non-encrypted persistent partition (it is required for [some old platforms](LUKS-performance#list-of-hardware-found-problematic))
+
+
 ### Should I choose 32-bit or 64-bit version of Kali Linux?
 
 For "production" use (against real targets), you should always have 2 drives, with both versions:
