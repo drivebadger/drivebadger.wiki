@@ -35,7 +35,7 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 - you can also use SVN repositories
 - you can also manually create subdirectories there
 
-3. Make sure that you cloned everything that you want to use. So far, you can safely reboot Kali Linux, how many times you need.
+3. Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). So far, you can safely reboot Kali Linux, how many times you need.
 
 4. Open the terminal, execute `sudo su -` to become root, and execute:
 
