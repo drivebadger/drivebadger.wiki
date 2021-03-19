@@ -8,6 +8,8 @@ Do whatever's possible to **either turn off the computer, or disconnect the USB 
 - it is caught in the act (including after the attack has finished, but Kali Linux is still working)
 - you use the non-encrypted persistent partition (it is required for [some old platforms](LUKS-performance#list-of-hardware-found-problematic))
 
+Of course, you will still need to find a good explanation, why you tried to run Kali Linux Live on someone's computer without even asking for permission.
+
 
 ### Should I choose 32-bit or 64-bit version of Kali Linux?
 
