@@ -11,12 +11,12 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 
 ## Recommended repositories
 
-- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - 
-- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - 
-- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - 
-- [`exclude-software`](https://github.com/drivebadger/exclude-software) - 
-- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - 
-- [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - 
+- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - exclude Windows system files, drivers, OEM and other irrelevant stuff
+- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - exclude Linux system directories
+- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - exclude virus databases and other similar, completely irrelevant files
+- [`exclude-software`](https://github.com/drivebadger/exclude-software) - exclude irrelevant files related to various common software
+- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - exclude irrelevant, software development-related files
+- [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
 
 ## Installing
 
