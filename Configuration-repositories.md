@@ -11,7 +11,12 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 
 ## Recommended repositories
 
-- [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
+- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - 
+- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - 
+- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - 
+- [`exclude-software`](https://github.com/drivebadger/exclude-software) - 
+- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - 
+- [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - 
 
 ## Installing
 
