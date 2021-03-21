@@ -19,6 +19,7 @@ git clone https://github.com/drivebadger/exclude-antivirus /opt/drivebadger/conf
 git clone https://github.com/drivebadger/exclude-software /opt/drivebadger/config/exclude-software
 git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/exclude-devel
 git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
+git clone https://github.com/drivebadger/compat /opt/drivebadger/config/compat
 
 # make sure that these are all repositories you need, and then continue...
 
