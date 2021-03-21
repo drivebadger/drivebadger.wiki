@@ -23,5 +23,5 @@ git clone https://github.com/drivebadger/compat /opt/drivebadger/config/compat
 
 # make sure that these are all repositories you need, and then continue...
 
-cd /opt/drivebadger/2020.1 && ./install.sh
+cd /opt/drivebadger/2020.3 && ./install.sh
 ```
