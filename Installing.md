@@ -26,6 +26,7 @@ The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-per
 apt update
 apt install git
 git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
+git clone https://github.com/drivebadger/compat /opt/drivebadger/config/compat
 ```
 
 2. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
@@ -39,7 +40,7 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 
 4. Open the terminal, execute `sudo su -` to become root, and execute:
 
-`cd /opt/drivebadger/2020.1 && ./install.sh`
+`cd /opt/drivebadger/2020.3 && ./install.sh`
 
 This will:
 
