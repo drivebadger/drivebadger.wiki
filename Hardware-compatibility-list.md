@@ -9,7 +9,7 @@ And below you will find the list of hardware, that we don't recommend for some p
 Drive Badger is developed and periodically retested on the following hardware:
 
 - Acer Aspire ES1-131
-- Acer Aspire One D270
+- Acer Aspire One D270 (see incompatible hardware below)
 - Dell Inspiron 1545
 - Dell Latitude 5400
 - Dell OptiPlex 780
@@ -34,8 +34,9 @@ Drive Badger is developed and periodically retested on the following hardware:
 
 These models don't work with LUKS-encrypted Kali Linux persistent partitions ([see details](LUKS-performance)):
 
-- HP ThinClient T5740
+- Acer Aspire One D270
 - Dell OptiPlex FX160
+- HP ThinClient T5740
 
 **Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit).
 
