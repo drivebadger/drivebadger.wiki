@@ -18,6 +18,7 @@ git clone https://github.com/drivebadger/exclude-linux /opt/drivebadger/config/e
 git clone https://github.com/drivebadger/exclude-antivirus /opt/drivebadger/config/exclude-antivirus
 git clone https://github.com/drivebadger/exclude-software /opt/drivebadger/config/exclude-software
 git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/exclude-devel
+git clone https://github.com/drivebadger/exclude-user /opt/drivebadger/config/exclude-user
 git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
 git clone https://github.com/drivebadger/compat /opt/drivebadger/config/compat
 
