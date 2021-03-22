@@ -61,10 +61,11 @@ These models don't boot from USB 3.0 port:
 ### My LUKS password doesn't work, but I'm 100% sure it's valid
 
 There are 3 common reasons for that:
-- keyboard layout set at OS level doesn't match physical keys layout
-- physical keys layout doesn't match the generic keyboard layout (you use a keyboard model with additional, country-specific keys)
-- "function" mode is enabled (for laptops)
+- password stopped working at some later point? keyboard layout set in OS doesn't match physical keys layout
+- for country-specific keyboards with additional keys: physical keys layout doesn't match the generic keyboard layout
+- for laptops: "function" mode is enabled
 
-There a few solutions:
-- if you use a non-standard keyboard model, replace it with standard 101-keys PC keyboard - if you can't, change your OS keyboard layout to match the physical keys layout
-- if you have this problem on laptop, connect an external USB keyboard - if you can't, try to look closer on key descriptions for alternate meanings, and try to enter these keys while holding "function" key (often located between left CTRL and left ALT)
+**Solutions:**
+- replace the current keyboard with standard 101-keys PC USB keyboard
+- change your keyboard settings at OS level - use standard US keyboard layout
+- on laptops, try to look closer on key descriptions for alternate meanings, and try to enter these keys while holding "function" key (often located between left CTRL and left ALT)
