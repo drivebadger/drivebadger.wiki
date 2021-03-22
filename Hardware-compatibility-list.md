@@ -57,3 +57,14 @@ These models don't boot from USB 3.0 port:
 - Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar, eg. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
 
 **Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
+
+### My LUKS password doesn't work, but I'm 100% sure it's valid
+
+There are 3 common reasons for that:
+- keyboard layout set at OS level doesn't match physical keys layout
+- physical keys layout doesn't match the generic keyboard layout (you use a keyboard model with additional, country-specific keys)
+- "function" mode is enabled (for laptops)
+
+There a few solutions:
+- if you use a non-standard keyboard model, replace it with standard 101-keys PC keyboard - if you can't, change your OS keyboard layout to match the physical keys layout
+- if you have this problem on laptop, connect an external USB keyboard - if you can't, try to look closer on key descriptions for alternate meanings, and try to enter these keys while holding "function" key (often located between left CTRL and left ALT)
