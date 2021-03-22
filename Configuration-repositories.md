@@ -16,6 +16,7 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 - [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - exclude virus databases and other similar, completely irrelevant files
 - [`exclude-software`](https://github.com/drivebadger/exclude-software) - exclude irrelevant files related to various common software
 - [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - exclude irrelevant, software development-related files
+- [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files (multimedia, games, caches, telemetry)
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
 - [`bitlocker-demo`](https://github.com/drivebadger/bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
 
