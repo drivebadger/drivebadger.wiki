@@ -25,6 +25,7 @@ Drive Badger is developed and periodically retested on the following hardware:
 - HP ThinClient T510
 - HP ThinClient T5740 (see incompatible hardware below)
 - Intel Classmate PC
+- Mac Mini A1347
 - MSI Apache Pro GE62
 
 
