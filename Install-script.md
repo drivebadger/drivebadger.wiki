@@ -14,6 +14,7 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 git clone https://github.com/drivebadger/hook-wcxftp /opt/drivebadger/hooks/hook-wcxftp
 git clone https://github.com/drivebadger/hook-fstab /opt/drivebadger/hooks/hook-fstab
 git clone https://github.com/drivebadger/exclude-windows /opt/drivebadger/config/exclude-windows
+git clone https://github.com/drivebadger/exclude-macos /opt/drivebadger/config/exclude-macos
 git clone https://github.com/drivebadger/exclude-linux /opt/drivebadger/config/exclude-linux
 git clone https://github.com/drivebadger/exclude-antivirus /opt/drivebadger/config/exclude-antivirus
 git clone https://github.com/drivebadger/exclude-software /opt/drivebadger/config/exclude-software
