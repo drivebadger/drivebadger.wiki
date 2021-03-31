@@ -1,17 +1,4 @@
-### What if I get caught in the action?
-
-Do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**. Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc.
-
-**There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
-
-- someone knows the proper LUKS password (remember about https://xkcd.com/538/)
-- it is caught in the act (including after the attack has finished, but Kali Linux is still working)
-- you use the non-encrypted persistent partition (it is required for [some old platforms](LUKS-performance#list-of-hardware-found-problematic))
-
-Of course, you will still need to find a good explanation, why you tried to run Kali Linux Live on someone's computer without even asking for permission.
-
-
-### Should I choose 32-bit or 64-bit version of Kali Linux?
+## Should I choose 32-bit or 64-bit version of Kali Linux?
 
 For "production" use (against real targets), you should always have 2 drives, with both versions:
 
@@ -19,12 +6,12 @@ For "production" use (against real targets), you should always have 2 drives, wi
 - 64-bit version - this version will run on any 64-bit computer or server, including the newest ones, but won't run on 32-bit hardware at all
 
 
-### Which USB drive model should I choose, and why?
+## Which USB drive model should I choose, and why?
 
 See [recommended hardware](Recommended-hardware), this is our curated list of 3 pen drive models, and 6 external SSD drive models, with explanations, **when** should you choose which model.
 
 
-### Why Drive Badger doesn't wait for full network configuration?
+## Why Drive Badger doesn't wait for full network configuration?
 
 Systemd configuration for `rc-drivebadger` service requires only drives/filesystems related configuration, and running rsyslog.
 
