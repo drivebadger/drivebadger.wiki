@@ -8,25 +8,30 @@ And below you will find the list of hardware, that we don't recommend for some p
 
 Drive Badger is developed and periodically retested on the following hardware:
 
-- Acer Aspire ES1-131
-- Acer Aspire One D270 (see incompatible hardware below)
-- Dell Inspiron 1545
-- Dell Latitude 5400
-- Dell OptiPlex 780
-- Dell OptiPlex 7010 (less often)
-- Dell OptiPlex 7070
-- Dell OptiPlex 9010
-- Dell OptiPlex FX160 (see incompatible hardware below)
-- Dell PowerEdge T310 (less often)
-- Fujitsu LifeBook A512
-- HP Microserver G8
-- HP Microserver G10
-- HP Microserver G10+
-- HP ThinClient T510
-- HP ThinClient T5740 (see incompatible hardware below)
-- Intel Classmate PC
-- Mac Mini A1347
-- MSI Apache Pro GE62
+- laptops
+  - Acer Aspire ES1-131
+  - Acer Aspire One D270 (see incompatible hardware below)
+  - Dell Inspiron 1545
+  - Dell Latitude 5400
+  - Fujitsu LifeBook A512
+  - Intel Classmate PC
+  - MSI Apache Pro GE62
+- thin clients
+  - Dell OptiPlex FX160 (see incompatible hardware below)
+  - HP ThinClient T510
+  - HP ThinClient T5740 (see incompatible hardware below)
+- desktop computers
+  - Dell OptiPlex 780
+  - Dell OptiPlex 7010 (less often)
+  - Dell OptiPlex 7070
+  - Dell OptiPlex 9010
+  - Mac Mini A1347
+- entry servers (with desktop-grade internals)
+  - HP Microserver G8
+  - HP Microserver G10
+  - HP Microserver G10+
+- servers
+  - Dell PowerEdge T310 (less often)
 
 Additionally, it was tested with full success also on the following hardware:
 
