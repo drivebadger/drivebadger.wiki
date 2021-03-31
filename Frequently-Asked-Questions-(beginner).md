@@ -5,6 +5,12 @@ Drive Badger is a software tool for data exfiltration – which means, for **cop
 Drive Badger is installed on [USB drive](Recommended-hardware), and it uses [Kali Linux](Kali-Linux), which is the distribution of Linux focused around security.
 
 
+## Why ever use Driver Badger? This can be done manually, or by ad-hoc script.
+
+That's true. Drive Badger doesn't bring any revolutionary technical solutions. Instead, it is focused on:
+
+- **speed** - all operation is fully automated, and there are over 340 unique [exclude rules](Configuration-repositories), which prevent copying unnecessary files, and thus save typically over 90% of the time
+- **user safety** - there is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration, until someone knows the proper password (and thanks to PBKDF2 algorithm, there is no way to crack it)
 
 
 ## Why Drive Badger uses Kali Linux?
