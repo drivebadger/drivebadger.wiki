@@ -18,7 +18,7 @@ That's true. Drive Badger doesn't bring any revolutionary technical solutions. I
 
 No. Please see [hooks](Hook-repositories).
 
-Hooks analyze each copied partition - and **if particular files are found, they can be analyzed and Drive Badger can use information from them to exfiltrate network shares as well**:
+Hooks analyze each copied partition - and **if particular files are found, they are analyzed and Drive Badger can use information from them to exfiltrate network shares as well**:
 
 - on Windows - `wcx_ftp.ini` files from Total Commander
 - on Linux - `/etc/fstab` files with statically mounted `smbfs`/`cifs` and `nfs` shares
