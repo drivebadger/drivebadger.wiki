@@ -26,6 +26,9 @@ Hooks analyze each copied partition - and **if particular files are found, they 
 
 ## Why Drive Badger uses Kali Linux?
 
-– to leverage existing boot infrastructure (any minimal Linux would be ok)
-– to leverage existing Debian systemd/udevd infrastructure – to detect hardware
-– to leverage persistent encrypted partitions – secure data in case when lost&found
+To leverage:
+
+- existing boot infrastructure (any minimal Linux would be ok, and in fact we also want to release a standalone version, that could run fully headless and keyboardless)
+- existing Debian systemd/udevd infrastructure (including udevd ruleset) – to properly detect hardware and handle network configuration
+- upstream updates and security fixes
+- [persistent encrypted partitions](LUKS-performance) – so the exfiltrated data are inaccessible to any 3rd party in case you lose the drive, or eg. it is forcibly taken from you
