@@ -24,6 +24,13 @@ Hooks analyze each copied partition - and **if particular files are found, they 
 - on Linux - `/etc/fstab` files with statically mounted `smbfs`/`cifs` and `nfs` shares
 
 
+## Ok, I have a prepared drive. How to use it?
+
+- shutdown the operating system on target computer
+- connect the USB drive - preferably to USB 3.0 port
+- boot the computer from connected USB drive (typically by pressing F12, F11, F9 or F2 during pre-boot process, and then choosing the connected drive from boot menu)
+
+
 ## Why Drive Badger uses Kali Linux?
 
 To leverage:
