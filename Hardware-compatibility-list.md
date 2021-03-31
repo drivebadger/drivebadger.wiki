@@ -33,9 +33,16 @@ Drive Badger is developed and periodically retested on the following hardware:
 - servers
   - Dell PowerEdge T310 (less often)
 
-Additionally, it was tested with full success also on the following hardware:
+### Additional tests
 
-- Dell PowerEdge R710 (2009 model, Xeon E5504, LSI MegaRAID SAS 1078)
+Additionally to the above list, Drive Badger was also tested with full success on the following hardware:
+
+##### Dell PowerEdge R710 (2009 model, Xeon E5504, LSI MegaRAID SAS 1078) - problems:
+
+- no USB 3.0 ([UASP](Recommended-hardware#uasp-support) on USB 2.0 still worked)
+- Kingston USB drives were not recognized (SanDisk and PNY were ok)
+- graphical mode didn't work (frozed before finished loading)
+- LSI MegaRAID SAS 1078 didn't properly reported SMART for drives - drive serial numbers were not recognized, but it didn't affect the functionality
 
 ## Incompatible or problematic hardware
 
