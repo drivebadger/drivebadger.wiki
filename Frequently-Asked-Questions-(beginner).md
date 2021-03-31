@@ -28,7 +28,7 @@ Hooks analyze each copied partition - and **if particular files are found, they 
 
 To leverage:
 
-- existing boot infrastructure (any minimal Linux would be ok, and in fact we also want to release a standalone version, that could run fully headless and keyboardless)
+- existing boot infrastructure (any minimal Linux would be ok, and in fact we also want to release a separate standalone version, that could run fully headless and keyboardless, eg. to exfiltrate NAS devices)
 - existing Debian systemd/udevd infrastructure (including udevd ruleset) – to properly detect hardware and handle network configuration
 - upstream updates and security fixes
 - [persistent encrypted partitions](LUKS-performance) – so the exfiltrated data are inaccessible to any 3rd party in case you lose the drive, or eg. it is forcibly taken from you
