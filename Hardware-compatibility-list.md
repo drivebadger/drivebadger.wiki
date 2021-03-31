@@ -28,6 +28,9 @@ Drive Badger is developed and periodically retested on the following hardware:
 - Mac Mini A1347
 - MSI Apache Pro GE62
 
+Additionally, it was tested with full success also on the following hardware:
+
+- Dell PowerEdge R710 (2009 model, Xeon E5504, LSI MegaRAID SAS 1078)
 
 ## Incompatible or problematic hardware
 
