@@ -6,9 +6,9 @@ However, in general, data exfiltration is legal, if:
 
 - you represent the eligible entity (eg. you're the police officer, detective, special agent, soldier, expert witness in court etc.), and you do it as a part of your job (eg. exfiltrate data from suspect's computer)
 - you are a private investigator, and you are legally eligible to do such actions in your country
-- you work in IT security team, and you want to simulate an attack **within your company** (and you still need to comply with eg. GDPR)
+- you work in IT security team, and you want to simulate an attack **within your company**
 - you work in IT security company, and you want to simulate an attack for your client (**after signing all required papers**)
-- you are doing it on your own computer(s) - to learns, how such attacks work
+- you are doing it on your own computer(s) - to learn, how such attacks work
 
 Additionally, data exfiltration can be semi-legal, if:
 
