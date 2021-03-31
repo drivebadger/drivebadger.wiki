@@ -16,7 +16,7 @@ These hardware models don't work with LUKS-encrypted Kali Linux persistent parti
 
 ## Problems with 32-bit Kali Linux
 
-Some early-UEFI Dell PowerEdge servers don't work properly with 32-bit version of Kali Linux, especially in combination with Kingston DataTraveler 100 G3 pen drives.
+Some early-UEFI (2013 and older) Dell PowerEdge servers don't work properly with 32-bit version of Kali Linux, especially in combination with Kingston DataTraveler 100 G3 pen drives.
 
 **Solution:** always have both versions of Drive Badger: 32-bit and 64-bit. Also, consider using the [recommended USB drives](Recommended-hardware).
 
