@@ -2,7 +2,7 @@
 
 Drive Badger is a software tool for data exfiltration – which means, for **copying data from the computer to external USB drive**.
 
-Drive Badger is installed on [USB drive](Recommended-hardware), and it uses [Kali Linux], which is the distribution of Linux focused around security.
+Drive Badger is installed on [USB drive](Recommended-hardware), and it uses [Kali Linux](Kali-Linux), which is the distribution of Linux focused around security.
 
 
 
