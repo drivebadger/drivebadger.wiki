@@ -1,4 +1,4 @@
-### Is data exfiltration legal?
+## Is data exfiltration legal?
 
 It depends, and it possibly might be a very complicated question in specific case.
 
@@ -16,7 +16,7 @@ Additionally, data exfiltration can be semi-legal, if:
 - you are a diplomat or any other person having personal immunity (remember, that while you cannot be directly caught, the incident most probably will still be recorded and can result in other consequences for you or your country)
 
 
-### What if I get caught in the action?
+## What if I get caught in the action?
 
 Do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**. Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc.
 
