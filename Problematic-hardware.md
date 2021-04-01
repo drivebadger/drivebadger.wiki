@@ -63,7 +63,7 @@ These models don't boot from USB 3.0 port:
 **Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
 
 
-## Kingston DataTraveler G3/G4 pen drives are not recognized by Dell PowerEdge servers
+## Kingston DataTraveler G3/G4 pen drives are not recognized in boot stage by Dell PowerEdge servers
 
 Some Dell PowerEdge servers (at least T- and R- series) don't recognize Kingston DataTraveler G3/G4 pen drives properly - and can't boot from them, even in USB 2.0 mode.
 
