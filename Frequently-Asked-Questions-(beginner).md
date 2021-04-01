@@ -27,3 +27,21 @@ Hooks analyze each copied partition - and **if particular files are found, they 
 
 - on Windows - `wcx_ftp.ini` files from Total Commander
 - on Linux - `/etc/fstab` files with statically mounted `smbfs`/`cifs` and `nfs` shares
+
+
+## Do you want any money?
+
+No. We created Drive Badger for purely ideological reasons. We have money for living.
+
+- Drive Badger software is 100% free and open source, without any exceptions
+- underlying [Kali Linux](Kali-Linux) is also open source
+- you need an USB drive, [preferably a few fast ones](Recommended-hardware) - however you buy them separately in your local computer store, not from us
+
+
+## How do I trust you?
+
+You don't need to. We don't sell anything.
+
+- everything is open source, including all manuals
+- the code is written in possibly high-level languages, to be as short and easy to understand/verify as possible
+- you build Drive Badger USB devices yourself, [using manuals](Installing)
