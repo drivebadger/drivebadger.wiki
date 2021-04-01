@@ -2,7 +2,9 @@
 
 - shutdown the operating system on target computer
 - connect the USB drive - preferably to USB 3.0 port
-- boot the computer from connected USB drive (typically by pressing F12, F11, F9 or F2 during pre-boot process, and then choosing the connected drive from boot menu)
+- boot the computer from connected USB drive:
+  - on PC, try pressing F12, F11, F9 or F2 during pre-boot process, and then choosing the connected drive from boot menu
+  - on Mac, follow these simple instructions
 - on the following screen, choose option Live USB Encrypted Persistence
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
 
