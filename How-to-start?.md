@@ -16,7 +16,7 @@ To use Drive Badger, you need at least one USB drive:
 - connect the USB drive - preferably to USB 3.0 port
 - boot the computer from connected USB drive:
   - on PC, try pressing F12, F11, F9 or F2 during pre-boot process, and then choosing the connected drive from boot menu
-  - on Mac, follow these simple instructions
+  - on Mac, follow [these simple instructions from Apple](https://support.apple.com/pl-pl/guide/mac-help/mchlp1034/mac)
 - on the following screen, choose option Live USB Encrypted Persistence
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
 
