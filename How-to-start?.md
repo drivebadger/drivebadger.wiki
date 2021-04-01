@@ -7,7 +7,14 @@ To use Drive Badger, you need at least one USB drive:
 
 ## Installing
 
-[Here](Installing) you can find the install manual, divided between installing [Kali Linux](Kali-Linux) and Drive Badger itself. If you don't need to customize anything, [here you can find](Install-script) the complete install script.
+[Here](Installing) you can find the install manual, divided between installing [Kali Linux](Kali-Linux) and Drive Badger itself. If you don't need to customize anything, [here you can find](Install-script) the complete install script. This is the minimum.
+
+Now, if you want to really understand Drive Badger, you should also read about:
+
+- [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) - this is the way of configuring Drive Badger devices
+- [Bitlocker](Bitlocker-support) and [Apple FileVault](FileVault-support) - these drive encryption methods are currently supported by Drive Badger; you will know, how to configure recovery keys (if you eg. already obtained them in some way)
+
+
 
 
 ## Ok, I have a prepared drive. How to use it?
