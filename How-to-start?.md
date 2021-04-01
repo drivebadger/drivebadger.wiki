@@ -1,3 +1,15 @@
+## Requirements
+
+To use Drive Badger, you need at least one USB drive:
+- for learning and testing, you can use absolutely any USB drive, that has at least 4 GB capacity
+- for real attacks, you should read [Recommended hardware](Recommended-hardware) - you will find the detailed explanation of differences between cheap pen drives and more expensive external SSD drives, as well as our hardware recommendations
+
+
+## Installing
+
+[Here](Installing) you can find the install manual, divided between installing [Kali Linux](Kali-Linux) and Drive Badger itself. If you don't need to customize anything, [here you can find](Install-script) the complete install script.
+
+
 ## Ok, I have a prepared drive. How to use it?
 
 - shutdown the operating system on target computer
