@@ -18,7 +18,7 @@ The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-per
 
 `cryptsetup --cipher aes-xts-plain64 --key-size 512 --hash sha512 --iter-time 5000 --debug --verify-passphrase luksFormat /dev/sdb3`
 
-### Second stage - installing Drive Badger
+### Second stage - installing and configuring Drive Badger
 
 1. Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
 
