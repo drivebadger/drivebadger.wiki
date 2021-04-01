@@ -11,7 +11,7 @@ To use Drive Badger, you need at least one USB drive:
 
 Now, to really understand Drive Badger, you should also read about:
 
-- [configuration repositories](Configuration-repositories) - this is the way of configuring Drive Badger devices (exclude rules and recovery keys for [Bitlocker](Bitlocker-support) and [Apple FileVault](FileVault-support))
+- [configuration repositories](Configuration-repositories) - this is the way of configuring Drive Badger devices (choosing most relevant exclude rules, and configuring recovery keys for [Bitlocker](Bitlocker-support) and [Apple FileVault](FileVault-support))
 - [hook repositories](Hook-repositories) - this is the way of extending Drive Badger with additional functionality
 
 
