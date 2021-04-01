@@ -7,16 +7,19 @@ Drive Badger is installed on [USB drive](Recommended-hardware), and it uses [Kal
 
 ## Why ever use Drive Badger? This can be done manually, or by ad-hoc script.
 
-That's true. Drive Badger doesn't bring any revolutionary technical solutions. Instead, it is focused on:
+That's true. Unlike many other tools from IT security area, Drive Badger is not a Proof-of-Concept kind of tool, bringing some groundbreaking techniques. Everything, what Drive Badger does, can be as well run manually, step by step. 
 
-- **speed** - all operation is fully automated, and there are over 340 unique [exclude rules](Configuration-repositories), which prevent copying unnecessary files, and thus save typically over 90% of the time
-- **operator safety** - there is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration, until someone knows the proper [password](LUKS-performance) (and thanks to PBKDF2 algorithm, there is no way to crack it)
+Instead, Drive Badger does it better, by putting the maximum focus on:
+
+- **speed** - all operation is fully automated, and there are over 340 unique [exclude rules](Configuration-repositories), which reduce the amount of files to be copied by eliminating low-value files and directories from the list, and thus save typically over 95% of the time, that would be spent by "naive" script
 - **stealth** - all operation is done below the installed operating system, so totally invisible to the installed security software (anti-virus, DLP, SIEM, EDR etc.)
+- **support for drive encryption** - Microsoft BitLocker and Apple FileVault encryption is supported, including automated matching the keys given as flat list, to particular encrypted partitions
+- **operator safety** - there is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration, until someone knows the proper [password](LUKS-performance) (and thanks to PBKDF2 algorithm, there is no way to crack it)
 
 
 ## If the operation is done offline, then only the local computer is exfiltrated, right?
 
-No. Please see [hooks](Hook-repositories).
+Wrong. Please see [hooks](Hook-repositories).
 
 Hooks analyze each copied partition - and **if particular files are found, they are analyzed and Drive Badger can use information extracted from them to exfiltrate network shares as well**:
 
