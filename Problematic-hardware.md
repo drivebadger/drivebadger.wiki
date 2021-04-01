@@ -16,9 +16,9 @@ These hardware models don't work with LUKS-encrypted Kali Linux persistent parti
 
 ## Problems with 32-bit Kali Linux
 
-Some early-[UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (2013 and older) Dell PowerEdge servers don't work properly with 32-bit version of Kali Linux, especially in combination with Kingston DataTraveler 100 G3 pen drives.
+Some early-[UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (2013 and older) Dell PowerEdge servers don't work properly with 32-bit version of Kali Linux.
 
-**Solution:** always have both versions of Drive Badger: 32-bit and 64-bit. Also, consider using the [recommended USB drives](Recommended-hardware).
+**Solution:** always have both versions of Drive Badger: 32-bit and 64-bit.
 
 
 ## Kali Linux shows black screen instead of booting
@@ -61,6 +61,13 @@ These models don't boot from USB 3.0 port:
 - Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar, eg. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
 
 **Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
+
+
+## Kingston DataTraveler G3/G4 pen drives are not recognized by Dell PowerEdge servers
+
+Some Dell PowerEdge servers (at least T- and R- series) don't recognize Kingston DataTraveler G3/G4 pen drives properly - and can't boot from them, even in USB 2.0 mode.
+
+**Solution:** consider using the [recommended USB drives](Recommended-hardware).
 
 
 ## My LUKS password doesn't work, but I'm 100% sure it's valid
