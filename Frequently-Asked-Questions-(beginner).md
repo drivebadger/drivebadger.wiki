@@ -14,7 +14,7 @@ Instead, what Drive Badger really does, is **doing it all better**, by putting t
 - **speed** - all operation is fully automated, and there are over 340 unique [exclude rules](Configuration-repositories), which reduce the amount of files to be copied by eliminating low-value files and directories from the list, and thus save typically over 95% of the time, that would be spent by "naive" script
 - **stealth** - all operation is done below the installed operating system, so totally invisible to the installed security software (anti-virus, DLP, SIEM, EDR etc.)
 - **support for drive encryption** - Microsoft BitLocker and Apple FileVault encryption is supported, including automated matching the keys given as flat list, to particular encrypted partitions
-- **operator safety** - there is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration, until someone knows the proper [password](LUKS-performance) (and thanks to PBKDF2 algorithm, there is no way to crack it)
+- **operator safety** - there is no way to distinguish between Drive Badger and ordinary Kali Linux Live drive, or to prove the fact of data exfiltration, until someone knows the proper [password](LUKS-performance) (and thanks to PBKDF2 algorithm, there is no way to crack it)
 
 
 ## If the operation is done offline, then only the local computer is exfiltrated, right?
