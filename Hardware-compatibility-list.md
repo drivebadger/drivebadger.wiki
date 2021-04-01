@@ -40,6 +40,6 @@ Additionally to the above list, Drive Badger was also tested with partial succes
 #### Dell PowerEdge R710 (2009 model, Xeon E5504, LSI MegaRAID SAS 1078) - found problems:
 
 - no USB 3.0 ([UASP](Recommended-hardware#uasp-support) on USB 2.0 still worked), this is a [known problem](Problematic-hardware#problems-with-booting-from-usb-30-port)
-- Kingston USB drives were not recognized (SanDisk and PNY were ok)
-- graphical mode didn't work (frozed before finished loading)
+- [Kingston DataTraveler G3](Problematic-hardware#kingston-datatraveler-g3g4-pen-drives-are-not-recognized-in-boot-stage-by-dell-poweredge-servers) pen drives (3 different pieces) were not recognized (SanDisk Extreme Portable SSD and PNY Elite Portable SSD were recognized properly on both front and rear USB ports)
+- graphical mode didn't work (crashed the whole machine before X finished loading)
 - LSI MegaRAID SAS 1078 didn't properly reported SMART for drives - drive serial numbers were not recognized, but it didn't affect the functionality
