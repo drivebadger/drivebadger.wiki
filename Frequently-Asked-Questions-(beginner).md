@@ -43,5 +43,5 @@ No. We created Drive Badger for purely ideological reasons. We have money for li
 You don't need to. We don't sell anything.
 
 - everything is open source, including all manuals
-- the code is written in possibly high-level languages, to be as short and easy to understand/verify as possible
+- all the code is written in possibly high-level way, to be as short and easy to understand/verify as possible
 - you build Drive Badger USB devices yourself, [using manuals](Installing)
