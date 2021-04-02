@@ -50,6 +50,8 @@ It happens exclusively on 64-bit Dell hardware that supports UEFI.
 - try to enable Legacy boot mode in UEFI configuration (disabling Secure Boot)
 - try to combine various boot modes with both 32/64-bit modes - for some hardware models it really helps
 
+Don't forget to restore previous settings after finishing exfiltration.
+
 
 ## Problems with booting from USB 3.0 port
 
