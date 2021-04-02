@@ -79,6 +79,8 @@ There are 3 common reasons for that:
 - for country-specific keyboards with additional keys: physical keys layout doesn't match the generic keyboard layout
 - for laptops: "function" mode is enabled
 
+<img src="https://i.imgur.com/LVl2h7D.jpg" width="350">
+
 **Solutions:**
 - check if replacing "Z" and "Y" is enough - it's the most common difference between various keyboard layouts
 - replace the current keyboard with standard 101-keys PC USB keyboard
