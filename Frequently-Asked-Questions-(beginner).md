@@ -25,8 +25,8 @@ Wrong. Please see [hooks](Hook-repositories).
 
 Hooks analyze each copied partition - and **if particular files are found, they are analyzed and Drive Badger can use information extracted from them to exfiltrate network shares as well**:
 
-- on Windows - `wcx_ftp.ini` files from Total Commander
-- on Linux - `/etc/fstab` files with statically mounted `smbfs`/`cifs` and `nfs` shares
+- on Windows - passwords for FTP accounts stored in `wcx_ftp.ini` files by Total Commander
+- on Linux - `smbfs`/`cifs` and `nfs` shares mounted statically in `/etc/fstab` files
 
 
 ## Do you want any money?
