@@ -31,17 +31,8 @@ Hooks analyze each copied partition - and **if particular files are found, they 
 
 ## Do you want any money?
 
-No. We created Drive Badger for purely ideological reasons. We have money for living.
+No. I created Drive Badger for purely ideological reasons. I have money for living, and I don't sell anything here.
 
-- Drive Badger software is 100% free and open source, without any exceptions
+- Drive Badger software is 100% free and open source, including all manuals - and all the code is written in possibly high-level way, to be as short and easy to understand/verify as possible
 - underlying [Kali Linux](Kali-Linux) is also open source
-- you need an USB drive, [preferably a few fast ones](Recommended-hardware) - however you buy them separately in your local computer store, not from us
-
-
-## How do I trust you?
-
-You don't need to. We don't sell anything.
-
-- everything is open source, including all manuals
-- all the code is written in possibly high-level way, to be as short and easy to understand/verify as possible
-- you build Drive Badger USB devices yourself, [using manuals](Installing)
+- you need an USB drive, [preferably a few fast ones](Recommended-hardware) - however you buy them separately in your local computer store
