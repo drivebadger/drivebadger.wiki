@@ -10,16 +10,16 @@ Drive Badger is developed and periodically retested on the following hardware:
 
 - laptops
   - Acer Aspire ES1-131
-  - Acer Aspire One D270 (see [incompatible hardware](Problematic-hardware))
+  - Acer Aspire One D270 (see [problematic hardware](Problematic-hardware))
   - Dell Inspiron 1545
   - Dell Latitude 5400
   - Fujitsu LifeBook A512
   - Intel Classmate PC
   - MSI Apache Pro GE62
 - thin clients
-  - Dell OptiPlex FX160 (see [incompatible hardware](Problematic-hardware))
+  - Dell OptiPlex FX160 (see [problematic hardware](Problematic-hardware))
   - HP ThinClient T510
-  - HP ThinClient T5740 (see [incompatible hardware](Problematic-hardware))
+  - HP ThinClient T5740 (see [problematic hardware](Problematic-hardware))
 - desktop computers
   - Dell OptiPlex 780
   - Dell OptiPlex 7010 (less often)
