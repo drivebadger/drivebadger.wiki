@@ -80,7 +80,8 @@ There are 3 common reasons for that:
 - for laptops: "function" mode is enabled
 
 Example keyboard with german physical keys layout:
-<img src="https://i.imgur.com/LVl2h7D.jpg" width="400">
+
+<img src="https://i.imgur.com/LVl2h7D.jpg" width="450">
 
 **Solutions:**
 - check if replacing "Z" and "Y" is enough - it's the most common difference between various keyboard layouts
