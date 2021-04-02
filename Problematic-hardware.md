@@ -80,6 +80,7 @@ There are 3 common reasons for that:
 - for laptops: "function" mode is enabled
 
 **Solutions:**
+- check if replacing "Z" and "Y" is enough - it's the most common difference between various keyboard layouts
 - replace the current keyboard with standard 101-keys PC USB keyboard
 - change your keyboard settings at OS level - use standard US keyboard layout
 - on laptops, try to look closer on key descriptions for alternate meanings, and try to enter these keys while holding "function" key (often located between left CTRL and left ALT)
