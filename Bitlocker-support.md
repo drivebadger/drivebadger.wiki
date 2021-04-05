@@ -28,3 +28,10 @@ Example `bitlocker.keys` file:
 # my laptop 2
 987654-321987-987654-321987-987654-321987-987654-321987
 ```
+
+## How the keys are matched to encrypted partitions
+
+As opposed to other encryption schemes, Bitlocker encrypted partitions are not detected by `systemd`/`udevd` and not accessible via UUID. Therefore, they are detected in a special way, after processing all partitions that have assigned UUID:
+
+- each UUID-less partition is checked against the concatenated list of recovery passwords from all `bitlocker.keys` files
+- when a matching key is found, it's saved into `bitlocker.key` file in the same path, where exfiltrated files are stolen - so it can be easily reused
