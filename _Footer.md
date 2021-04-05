@@ -1,1 +1,1 @@
-© Copyright 2020-2021 by Klim Baron Business Solutions Sp. o.o.
+© Copyright 2020-2021 by Tomasz Klim, Klim Baron Business Solutions Sp. o.o.
