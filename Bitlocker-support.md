@@ -7,7 +7,7 @@ See [bitlocker-demo](https://github.com/drivebadger/bitlocker-demo) repository. 
 You can configure multiple such repositories - each such repository should:
 
 - be cloned to `/opt/drivebadger/config/bitlocker-yourchosenname` local directory on your Drive Badger persistent partition
-- contain `bitlocker.keys` file with proper contents (see demo repository)
+- contain `bitlocker.keys` file with proper contents (see below)
 
 Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
 
