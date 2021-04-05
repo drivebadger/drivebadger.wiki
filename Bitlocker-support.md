@@ -10,3 +10,21 @@ You can configure multiple such repositories - each such repository should:
 - contain `bitlocker.keys` file with proper contents (see demo repository)
 
 Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
+
+## `bitlocker.keys` file format
+
+`bitlocker.keys` file can contain:
+
+- Bitlocker recovery keys, one per line
+- comments starting from `#` sign (without leading spaces)
+- empty lines
+
+Example `bitlocker.keys` file:
+
+```
+# my laptop 1
+123456-123456-123456-123456-123456-123456-123456-123456
+
+# my laptop 2
+987654-321987-987654-321987-987654-321987-987654-321987
+```
