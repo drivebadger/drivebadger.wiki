@@ -1,1 +1,1 @@
-test
+© Copyright 2020-2021 by Klim Baron Business Solutions Sp. o.o.
