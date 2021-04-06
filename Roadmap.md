@@ -11,6 +11,7 @@
 
 - VeraCrypt
 - LUKS
+- HFS+
 
 ## Fixes for known problems
 
