@@ -1,4 +1,4 @@
-## Standalone version
+## Separate standalone version
 
 - without Kali Linux
 - text-only bootloader and further boot process
