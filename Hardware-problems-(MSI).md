@@ -9,7 +9,7 @@ This is a very common behavior for MSI hardware with Boot mode set to UEFI - unl
 
 ## Drive Badger works very slow or doesn't start at all, being stuck at:
 
-- `ISOLINUX 6.04` error on black screen
+- `ISOLINUX 6.04` message on black screen
 - lots of `uas_eb_abort_handler` errors during Linux kernel boot
 - lots of other startup errors suggesting problems with storage
 
