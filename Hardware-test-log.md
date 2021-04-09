@@ -10,3 +10,6 @@ Tested in March 2021. Found problems:
 ### MSI Omen GL75 9SC (Core i7-9750H)
 
 Tested in April 2021. Found problems:
+
+- both USB 3.0 ports on the right side work improperly with USB Storage devices under Linux and cannot be used to boot Drive Badger, this is a [known problem](Hardware-problems-(MSI)#drive-badger-works-very-slow-or-doesnt-start-at-all-being-stuck-at)
+- in graphical mode, built-in touchpad doesn't work (this is a common issue for MSI laptops)
