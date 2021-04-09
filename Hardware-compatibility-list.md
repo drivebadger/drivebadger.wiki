@@ -2,7 +2,7 @@
 
 You will find the list of our recommended hardware [here](Recommended-hardware).
 
-And [here](Problematic-hardware) you will find the list of hardware, that we don't recommend for some particular reason.
+And [here](Hardware-problems-(universal)) you will find the list of hardware, that we don't recommend for some particular reason.
 
 ## Our test equipment
 
