@@ -1,6 +1,6 @@
 ## Overview
 
-This page describes lists common problems related to Dell hardware (mostly laptops and servers). Note that some problems affecting **also** Dell are more universal, and listed on [this page](Common-hardware-problems-(universal)).
+This page describes lists common problems related to Dell hardware (mostly laptops and servers). Note that some problems affecting **also** Dell are more universal, and listed on [this page](Hardware-problems-(universal)).
 
 
 ## Problems with 32-bit Kali Linux
