@@ -1,3 +1,12 @@
+## Overview
+
+Drive Badger is developed and periodically retested on [our own hardware](Hardware-compatibility-list).
+
+Additionally, we are sometimes permitted to test it on other hardware. Below you can find logs from such tests.
+
+
+## Hardware list
+
 ### Dell PowerEdge R710 server (2009 model, Xeon E5504, LSI MegaRAID SAS 1078)
 
 Tested in March 2021. Found problems:
