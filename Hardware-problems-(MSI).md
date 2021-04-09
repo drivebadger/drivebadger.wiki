@@ -1,3 +1,8 @@
+## Overview
+
+This page describes lists common problems related to MSI hardware. Note that some problems affecting **also** MSI are more universal, and listed on [this page](Hardware-problems-(universal)).
+
+
 ## My MSI laptop/desktop doesn't show Drive Badger USB device in boot menu
 
 Go to BIOS (UEFI) settings and see, if it detects your USB device. If not, check the device, cable etc.
