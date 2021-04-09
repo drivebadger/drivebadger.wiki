@@ -1,0 +1,39 @@
+## Overview
+
+This page describes lists common problems related to Dell hardware (mostly laptops and servers). Note that some problems affecting **also** Dell are more universal, and listed on [this page](Common-hardware-problems-(universal)).
+
+
+## Problems with 32-bit Kali Linux
+
+Some early-[UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (2013 and older) Dell PowerEdge servers don't work properly with 32-bit version of Kali Linux.
+
+**Solution:** always have both versions of Drive Badger: 32-bit and 64-bit.
+
+
+## Kali Linux shows black screen instead of booting
+
+**the whole screen is black** and there is no blue boot menu.
+
+
+## Kali Linux shows black frame on top of boot menu, and hangs during boot
+
+<img src="https://preview.redd.it/nm8ciwu9no941.jpg?width=1024&auto=webp&s=a2de8fab9538a7810f9d9f507242505fcb7db571" width="550">
+
+This error is very commonly confused with the previous one. In this scenario, boot menu is properly displayed - user can even switch between standard view and boot details for each menu entry. However right after trying to boot anything, computer hangs with black frame.
+
+It happens exclusively on 64-bit Dell hardware that supports UEFI.
+
+**Solutions:**
+
+- always have both versions of Drive Badger: 32-bit and 64-bit
+- try to enable Legacy boot mode in UEFI configuration (disabling Secure Boot)
+- try to combine various boot modes with both 32/64-bit modes - for some hardware models it really helps
+
+Don't forget to restore previous settings after finishing exfiltration.
+
+
+## Kingston DataTraveler G3/G4 pen drives are not recognized in boot stage by Dell PowerEdge servers
+
+Some Dell PowerEdge servers (at least T- and R- series) don't recognize Kingston DataTraveler G3/G4 pen drives properly - and can't boot from them, even in USB 2.0 mode.
+
+**Solution:** consider using the [recommended USB drives](Recommended-hardware).
