@@ -2,7 +2,7 @@
 
 This page describes lists some hardware-related problems, that affect more than 1 brand.
 
-Some of these problems affect [Dell](Common-hardware-problems:-Dell) hardware, but not only - if you have problem particularly with Dell, go through this page and [Dell](Common-hardware-problems:-Dell).
+Some of these problems affect [Dell](Common-hardware-problems:-Dell) hardware, but not only - if you have problem particularly with Dell, go through this page and the linked one.
 
 
 ## Problems with LUKS encryption
