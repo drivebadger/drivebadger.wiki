@@ -13,4 +13,6 @@ This is a very common behavior for MSI hardware with Boot mode set to UEFI - unl
 - lots of `uas_eb_abort_handler` errors during Linux kernel boot
 - lots of other startup errors suggesting problems with storage
 
-Particular MSI hardware, 
+Particular MSI hardware, at least MSI GL75 laptops, are confirmed to have problems with USB ports on the right side (the side of power connector). These ports work properly with non-storage devices, but cause problems under Linux with USB Storage devices.
+
+**Solution:** connect Drive Badger USB device to one of ports on the left side (MSI GL75 should have 1 USB 3.0 + 1 USB-C ports on the left side).
