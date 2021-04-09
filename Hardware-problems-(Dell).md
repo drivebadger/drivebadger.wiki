@@ -12,7 +12,7 @@ Some early-[UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Inte
 
 ## Kali Linux shows black screen instead of booting
 
-**The whole screen is black** and there is no blue boot menu (unlike on the below picture). The see [this problem description](Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting).
+**The whole screen is black** and there is no blue boot menu (unlike on the below picture). See [this problem description](Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting).
 
 
 ## Kali Linux shows black frame on top of boot menu, and hangs during boot
