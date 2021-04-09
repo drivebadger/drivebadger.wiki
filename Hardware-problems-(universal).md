@@ -16,6 +16,18 @@ These hardware models don't work with LUKS-encrypted Kali Linux persistent parti
 **Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit).
 
 
+## Problems with booting from USB 3.0 port
+
+These models don't boot from USB 3.0 port:
+
+- Acer Aspire ES1-131
+- Dell PowerEdge T-series, eg. T310 (depending on firmware version)
+- Dell PowerEdge R-series made at least before 2012, eg. R710
+- Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar, eg. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
+
+**Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
+
+
 ## Kali Linux shows black screen instead of booting
 
 This is a very common problem, affecting computers with certain graphics cards: **the whole screen is black** and there is no blue boot menu.
@@ -29,18 +41,6 @@ This is a very common problem, affecting computers with certain graphics cards: 
 - check if Ctrl+Alt+F2 keyboard combination works on black screen
 
 Don't forget to restore previous settings after finishing exfiltration.
-
-
-## Problems with booting from USB 3.0 port
-
-These models don't boot from USB 3.0 port:
-
-- Acer Aspire ES1-131
-- Dell PowerEdge T-series, eg. T310 (depending on firmware version)
-- Dell PowerEdge R-series made at least before 2012, eg. R710
-- Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar, eg. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
-
-**Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
 
 
 ## My LUKS password doesn't work, but I'm 100% sure it's valid
