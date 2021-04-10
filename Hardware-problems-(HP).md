@@ -1,0 +1,23 @@
+## Kali Linux can't detect any drives except itself and possibly DVD reader
+
+This problem is very common to HP Smart Array P410 controller. Fortunately, this controller is used almost exclusively for RAID1.
+
+**Solution:** open the server front panel and remove the drive(s). Connect them to normal desktop computer and run Drive Badger there:
+
+- drives being part of P410-managed RAID1 should be seen as normal standalone drives
+- drives being part of P410-managed RAID0 should be also seen, when both are connected - also manual RAID rescan using `mdadm` tool may be required
+- drives being part of other configuration may require additional. manual reconfiguration, which would prevent them from working with P410 anymore - so instead of trying to exfiltrate them in-field, better just make block copies of them, and reassemble into working RAID later
+
+## My console on HP ProLiant ML110 G7 is flooded with lots of error messages:
+
+```
+DMAR: [DMA Read] Request device [01:00.2] PASID ffffffff fault addr f1fe4000 [fault reason 06] PTE Read access is not set
+DMAR: DRHD: handling fault status reg 2
+dmar_fault: 18311 callbacks suppressed
+```
+
+**Solution:** switch to root on console, and run:
+
+`sysctl -w kernel.printk="3 4 1 3"`
+
+This won't fix the source problem, but should avoid further flooding the console.
