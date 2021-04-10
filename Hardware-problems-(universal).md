@@ -18,11 +18,12 @@ These hardware models don't work with LUKS-encrypted Kali Linux persistent parti
 
 ## Problems with booting from USB 3.0 port
 
-These models don't boot from USB 3.0 port:
+These models have USB 3.0 ports, but without booting functionality:
 
 - Acer Aspire ES1-131
 - Dell PowerEdge T-series, eg. T310 (depending on firmware version)
 - Dell PowerEdge R-series made at least before 2012, eg. R710
+- HP Microserver G8
 - Sandy Bridge motherboards with Asmedia 104x USB controllers (or similar, eg. [Asus P8H67-M PRO](https://www.komputronik.pl/product/119637/asus-p8h67-m-pro-rev-3-0.html))
 
 **Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
