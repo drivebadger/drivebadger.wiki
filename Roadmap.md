@@ -13,6 +13,16 @@
 - LUKS
 - HFS+
 
+## New hooks (if described functionality is possible)
+
+- look for 802.1X certificate files and passwords, try to connect to protected networks
+- look for Windows password files
+- look for user passwords saved in browsers
+- look for ftp/sftp passwords from other programs
+- is it possible to extract SMB share credentials from Windows?
+    - how about AD environment?
+    - how about standalone Windows + Samba server?
+
 ## Fixes for known problems
 
 - properly recognize drive serial numbers behind RAID controllers
