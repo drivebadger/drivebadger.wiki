@@ -4,7 +4,7 @@ This problem is very common to HP Smart Array P410 controller. Fortunately, this
 
 **Solution:** open the server front panel and remove the drive(s). Connect them to normal desktop computer and run Drive Badger there:
 
-- drives being part of P410-managed RAID1 should be seen as normal standalone drives
+- drives being part of P410-managed RAID1 should be seen as normal standalone drives (if you connect both of them, data will be exfiltrated twice)
 - drives being part of P410-managed RAID0 should be also seen, when both are connected - also manual RAID rescan using `mdadm` tool may be required
 - drives being part of other configuration may require additional. manual reconfiguration, which would prevent them from working with P410 anymore - so instead of trying to exfiltrate them in-field, better just make block copies of them, and reassemble into working RAID later
 
