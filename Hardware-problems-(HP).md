@@ -1,3 +1,14 @@
+## USB ports in HP ProLiant server are not working (or not bootable)
+
+HP servers (all except HP Microserver G7 and G10) have the option to either completely disable all external USB ports, or disable the option to boot server from them.
+
+**Solution:** go to BIOS settings (press F9 during boot) and check these 2 options:
+
+<img src="https://payload.pl/wp-content/uploads/2021/04/hp-g8-usb1.jpg" width="350">
+
+<img src="https://payload.pl/wp-content/uploads/2021/04/hp-g8-usb2.jpg" width="350">
+
+
 ## Kali Linux can't detect any drives except itself and possibly DVD reader
 
 This problem is very common to HP Smart Array P410 controller. Fortunately, this controller is used almost exclusively for Windows+RAID1 configurations.
