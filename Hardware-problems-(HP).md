@@ -1,6 +1,6 @@
 ## Kali Linux can't detect any drives except itself and possibly DVD reader
 
-This problem is very common to HP Smart Array P410 controller. Fortunately, this controller is used almost exclusively for RAID1.
+This problem is very common to HP Smart Array P410 controller. Fortunately, this controller is used almost exclusively for Windows+RAID1 configurations.
 
 **Solution:** open the server front panel and remove the drive(s). **Connect them to normal desktop computer** and run Drive Badger there:
 
