@@ -8,6 +8,9 @@ This problem is very common to HP Smart Array P410 controller. Fortunately, this
 - drives being part of P410-managed RAID0 should be also seen, when both are connected - also manual RAID rescan using `mdadm` tool may be required
 - drives being part of other configuration may require additional. manual reconfiguration, which would prevent them from working with P410 anymore - so instead of trying to exfiltrate them in-field, better just make block copies of them, and reassemble into working RAID later
 
+Alternatively, you can download and install the latest version of `ssacli` package from [this page](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/) (latest version [here](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/ssacli-4.17-6.0_amd64.deb))
+
+
 ## My console on HP ProLiant ML110 G7 is flooded with lots of error messages:
 
 ```
@@ -21,3 +24,8 @@ dmar_fault: 18311 callbacks suppressed
 `sysctl -w kernel.printk="3 4 1 3"`
 
 This won't fix the source problem, but should stop further flooding the console.
+
+
+
+
+
