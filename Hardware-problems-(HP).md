@@ -20,4 +20,4 @@ dmar_fault: 18311 callbacks suppressed
 
 `sysctl -w kernel.printk="3 4 1 3"`
 
-This won't fix the source problem, but should avoid further flooding the console.
+This won't fix the source problem, but should stop further flooding the console.
