@@ -4,9 +4,9 @@ HP servers (all except HP Microserver G7 and G10) have the option to either comp
 
 **Solution:** go to BIOS settings (press F9 during boot) and check these 2 options:
 
-<img src="https://payload.pl/wp-content/uploads/2021/04/hp-g8-usb1.jpg" height="250">
-
 <img src="https://payload.pl/wp-content/uploads/2021/04/hp-g8-usb2.jpg" height="250">
+&nbsp;
+<img src="https://payload.pl/wp-content/uploads/2021/04/hp-g8-usb1.jpg" height="250">
 
 
 ## Kali Linux can't detect any drives except itself and possibly DVD reader
