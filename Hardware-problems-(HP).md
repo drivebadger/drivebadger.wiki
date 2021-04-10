@@ -11,7 +11,7 @@ This problem is very common to HP Smart Array P410 controller. Fortunately, this
 Alternatively, you can download and install the latest version of `ssacli` package from [this page](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/) (latest version [here](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/ssacli-4.17-6.0_amd64.deb)), and try to assemble the original RAID manually (**don't try this, if you don't know this tool**).
 
 
-## My console on HP ProLiant ML110 G7 is flooded with lots of error messages:
+## My console on HP ProLiant ML110 G7 gets flooded with lots of error messages:
 
 ```
 DMAR: [DMA Read] Request device [01:00.2] PASID ffffffff fault addr f1fe4000 [fault reason 06] PTE Read access is not set
@@ -24,8 +24,3 @@ dmar_fault: 18311 callbacks suppressed
 `sysctl -w kernel.printk="3 4 1 3"`
 
 This won't fix the source problem, but should stop further flooding the console.
-
-
-
-
-
