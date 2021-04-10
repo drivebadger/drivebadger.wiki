@@ -11,7 +11,7 @@ HP servers (all except HP Microserver G7 and G10) have the option to either comp
 
 ## Kali Linux can't detect any drives except itself and possibly DVD reader
 
-This problem is very common to HP Smart Array P410 controller. Fortunately, this controller is used almost exclusively for Windows+RAID1 configurations.
+This problem is related mostly to HP Smart Array P410 RAID controller. Fortunately, this controller is used almost exclusively for Windows+RAID1 configurations.
 
 **Solution:** open the server front panel and remove the drive(s). **Connect them to normal desktop computer** and run Drive Badger there:
 
