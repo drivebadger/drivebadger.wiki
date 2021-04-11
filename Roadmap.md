@@ -10,7 +10,6 @@
 ## Support for drive encryption
 
 - VeraCrypt
-- LUKS
 - HFS+
 
 ## New hooks (if described functionality is possible)
@@ -22,6 +21,8 @@
 - is it possible to extract SMB share credentials from Windows?
     - how about AD environment?
     - how about standalone Windows + Samba server?
+    - either mapped to drive letter or not, but still available to open without password
+    - mapped to drive letter using separate credentials
 
 ## Fixes for known problems
 
