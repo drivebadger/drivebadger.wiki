@@ -22,3 +22,11 @@ Tested in April 2021. Found problems:
 
 - both USB 3.0 ports on the right side work improperly with USB Storage devices under Linux and cannot be used to boot Drive Badger, this is a [known problem](Hardware-problems-(MSI)#drive-badger-works-very-slow-or-doesnt-start-at-all-being-stuck-at)
 - in graphical mode, built-in touchpad doesn't work (this is a common issue for MSI laptops)
+
+### HP ProLiant ML110 G7 server with front panel opened by force (without key)
+
+Tested in April 2021. Found problems:
+
+- drives were not spinning, most probably there was no power in the drive cage (effect of breaking in to the case?)
+- P410 controller reported itself empty
+- however 2 RAID1 devices were visible in `/dev/disk/by-path`, but inaccessible when trying to access them
