@@ -9,6 +9,7 @@ Drive Badger was tested with the below operating systems:
     - Mac OS Catalina
 - Windows
     - Windows 7 Starter, Professional
+    - Windows 8 Pro
     - Windows 8.1
     - Windows 10 Professional, Enterprise
 - Windows Server
