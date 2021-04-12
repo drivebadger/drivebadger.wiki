@@ -18,7 +18,7 @@ Drive Badger is developed and periodically retested on the following hardware:
   - Lenovo Z50-70 (Core i5)
   - MSI Apache Pro GE62 (Core i7)
 - thin clients
-  - Asus Eee Box (Atom N270; see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
+  - Asus Eee Box B202 (Atom N270; see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
   - Dell OptiPlex FX160 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
   - HP ThinClient T510 (VIA Eden X2)
   - HP ThinClient T5740 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
