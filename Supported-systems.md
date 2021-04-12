@@ -12,5 +12,6 @@ Drive Badger was tested with the below operating systems:
     - Windows 8.1
     - Windows 10 Professional, Enterprise
 - Windows Server
+    - Windows Server 2003
     - Windows Server 2016 version 1607
 - Windows Embedded
