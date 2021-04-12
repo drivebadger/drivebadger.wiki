@@ -15,6 +15,7 @@ Drive Badger is developed and periodically retested on the following hardware:
   - Dell Latitude 5400
   - Fujitsu LifeBook A512
   - Intel Classmate PC (Atom N450)
+  - Lenovo Z50-70 (Core i5)
   - MSI Apache Pro GE62
 - thin clients
   - Dell OptiPlex FX160 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
