@@ -8,6 +8,7 @@ Drive Badger was tested with the below operating systems:
     - Mac OS Yosemite
     - Mac OS Catalina
 - Windows
+    - Windows XP Home for Asus Eee PC
     - Windows 7 Starter, Professional
     - Windows 8 Pro
     - Windows 8.1
