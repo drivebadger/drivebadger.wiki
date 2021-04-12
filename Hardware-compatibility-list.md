@@ -28,7 +28,7 @@ Drive Badger is developed and periodically retested on the following hardware:
   - Mac Mini A1347
 - entry servers (with desktop-grade internals)
   - HP Microserver G8
-  - HP Microserver G10
+  - HP Microserver G10 (AMD Opteron X3421 APU)
   - HP Microserver G10+
 
 ### Additional tests
