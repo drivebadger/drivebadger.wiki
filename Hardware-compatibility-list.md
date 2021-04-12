@@ -11,7 +11,7 @@ Drive Badger is developed and periodically retested on the following hardware:
 - laptops
   - Acer Aspire ES1-131
   - Acer Aspire One D270 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
-  - Dell Inspiron 1545
+  - Dell Inspiron 1545 (Pentium T4400)
   - Dell Latitude 5400
   - Fujitsu LifeBook A512
   - Intel Classmate PC (Atom N450)
