@@ -18,7 +18,7 @@ Drive Badger is developed and periodically retested on the following hardware:
   - MSI Apache Pro GE62
 - thin clients
   - Dell OptiPlex FX160 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
-  - HP ThinClient T510
+  - HP ThinClient T510 (VIA Eden X2)
   - HP ThinClient T5740 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
 - desktop computers
   - Dell OptiPlex 780
