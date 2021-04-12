@@ -10,6 +10,7 @@ Some of these problems affect [Dell](Hardware-problems-(Dell)) hardware, but not
 These hardware models don't work with LUKS-encrypted Kali Linux persistent partitions ([see details](LUKS-performance)):
 
 - Acer Aspire One D270
+- Asus Eee Box
 - Dell OptiPlex FX160
 - HP ThinClient T5740
 
