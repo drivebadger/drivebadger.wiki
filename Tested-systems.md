@@ -2,8 +2,9 @@ Drive Badger was tested with the below operating systems:
 
 - Linux
     - Debian 8, 9, 10
-    - Mint 19
     - Ubuntu 16.04 LTS, 20.04 LTS
+    - Mint 19
+    - Arch Linux 32 (2021)
 - Mac OS
     - Mac OS Yosemite
     - Mac OS Catalina
