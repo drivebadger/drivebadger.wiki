@@ -27,7 +27,7 @@ Drive Badger is developed and periodically retested on the following hardware:
   - Dell OptiPlex 7010 (Core i3; tested less often)
   - Dell OptiPlex 7070 (Core i7)
   - Dell OptiPlex 9010 (Core i7)
-  - Mac Mini A1347
+  - Mac Mini A1347 (Core i5)
 - entry servers (with desktop-grade internals)
   - HP Microserver G8 (Celeron G1610T)
   - HP Microserver G10 (AMD Opteron X3421 APU)
