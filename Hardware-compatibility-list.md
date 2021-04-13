@@ -36,3 +36,5 @@ Drive Badger is developed and periodically retested on the following hardware:
 ### Additional tests
 
 Additionally to the above list, Drive Badger is occasionally [tested on other hardware](Hardware-test-log).
+
+If you're looking for tested operating systems list, please [see here](Tested-systems).
