@@ -12,7 +12,7 @@ Drive Badger is developed and periodically retested on the following hardware:
   - Acer Aspire ES1-131
   - Acer Aspire One D270 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
   - Dell Inspiron 1545 (Pentium T4400)
-  - Dell Latitude 5400 (Core i7)
+  - Dell Latitude 5400 (Core i7-8665U)
   - Fujitsu LifeBook A512 (Core i3)
   - Intel Classmate PC (Atom N450)
   - Lenovo Z50-70 (Core i5)
@@ -25,8 +25,8 @@ Drive Badger is developed and periodically retested on the following hardware:
 - desktop computers
   - Dell OptiPlex 780 (Core 2 Duo)
   - Dell OptiPlex 7010 (Core i3; tested less often)
-  - Dell OptiPlex 7070 (Core i7)
-  - Dell OptiPlex 9010 (Core i7)
+  - Dell OptiPlex 7070 (Core i7-9700)
+  - Dell OptiPlex 9010 (Core i7-3770)
   - Mac Mini A1347 (Core i5)
 - entry servers (with desktop-grade internals)
   - HP Microserver G8 (Celeron G1610T)
