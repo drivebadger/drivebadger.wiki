@@ -23,7 +23,7 @@ Drive Badger is developed and periodically retested on the following hardware:
   - HP ThinClient T510 (VIA Eden X2)
   - HP ThinClient T5740 (see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption))
 - desktop computers
-  - Dell OptiPlex 780 (Core 2 Duo)
+  - Dell OptiPlex 780 (Core 2 Duo E8400)
   - Dell OptiPlex 7010 (Core i3; tested less often)
   - Dell OptiPlex 7070 (Core i7-9700)
   - Dell OptiPlex 9010 (Core i7-3770)
