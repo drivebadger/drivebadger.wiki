@@ -11,13 +11,13 @@ then, special menu will appear and allow user to enter BIOS setup, Boot menu, ha
 
 2. Models without "Novo Button" are more complicated - some of them don't have Boot menu at all. Instead they require:
 
-- attaching USB drive
-- entering BIOS setup by pressing F2 during start
-- disabling Fast boot
-- permanent reordering drives, so Drive Badger USB drive is above internal hard drive (so it has to be already detected)
+- connecting USB drive (it has to be detected during entering setup)
+- entering BIOS setup by pressing F2 during laptop start
+- disabling "Fast boot" option in setup
+- permanent reordering drives, so Drive Badger USB drive is above internal hard drive
 - saving changes and exiting setup
 
-This may lead to accidentally running Windows - which in turn can have 2 consequences:
+When done too slow, this may lead to accidentally running Windows - which in turn can have 2 consequences:
 
 - Windows will see the connected USB device (without any filesystems) and register its model and serial number - so it can be proved later, that this particular USB device was connected to this particular computer
 - any security software running on this Windows can report multiple Windows reboots as "unusual event" or something similar - especially if it's done outside "office hours" (eg. at night)
