@@ -33,12 +33,4 @@ Tested in April 2021. Found problems:
 
 ### Lenovo V14-IIL (Core i5-1035G1)
 
-Tested in April 2021. Lenovo laptops have a few different ways of entering boot menu ([see here](https://pcsupport.lenovo.com/us/en/products/laptops-and-netbooks/lenovo-v-series-laptops/v14-iil/solutions/ht500216-recommended-way-to-enter-bios-ideapad)) - this particular model uses the first way:
-
-- attaching USB drive
-- entering BIOS setup by pressing F2 during start
-- disabling Fast boot
-- permanent reordering drives, so Drive Badger USB drive is above internal hard drive
-- saving and exiting setup
-
-This may lead to accidentally running Windows - which in turn will see the connected USB device (without any filesystems) and register its model and serial number, which is mostly unwanted.
+Tested in April 2021. The only found problem is the one [descibed here](Hardware-problems-(Lenovo)) (V14-IIL is an Ideapad model without Novo Button, without classic boot menu).
