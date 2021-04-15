@@ -10,6 +10,6 @@
 
 ## Articles in polish media
 
-- [Niebezpiecznik, Webinar: Secrets of Spy Communication](https://sklep.niebezpiecznik.pl/opis/17) - Drive Badger was discussed on internal chat, as modern espionage tool:
+- [Niebezpiecznik, Webinar: Secrets of Spy Communication](https://sklep.niebezpiecznik.pl/opis/17) - Drive Badger was a part of discussion on internal chat about modern espionage tools:
 
 <img src="https://payload.pl/wp-content/uploads/2021/04/niebezpiecznik-webinar.png" width="500">
