@@ -22,3 +22,13 @@ Drive Badger was tested with the below operating systems:
     - Windows Server 2016 Standard (version 1607)
 - Windows Embedded
     - Windows Embedded Standard 7
+
+
+## Incompatible systems
+
+- systems for mobile phones and tablets:
+    - Android
+    - Apple iOS (iPhone), iPadOS
+    - Windows Phone 7/8/10
+    - Windows Mobile 6 and older
+    - QNX (Blackberry)
