@@ -31,4 +31,5 @@ Drive Badger was tested with the below operating systems:
     - Apple iOS (iPhone), iPadOS
     - Windows Phone 7/8/10
     - Windows Mobile 6 and older
-    - QNX (Blackberry)
+    - Blackberry
+    - Symbian
