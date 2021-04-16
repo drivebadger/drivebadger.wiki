@@ -20,3 +20,22 @@ The purpose of Drive Badger is to **change the economics of covert data exfiltra
 
 - [news](News)
 - [project roadmap](Roadmap)
+
+
+## Legal information
+
+This software was written and is meant to be **used only by eligible entities**, eg:
+
+- police officers
+- special agents
+- intelligence officers
+- military forces
+- private investigators
+- corporate red teams
+- diplomats or other people with personal immunity
+
+Its usage is always a subject to local legislation, and the user is solely responsible for all potential law infringements
+and/or misfeasances of duties.
+
+Intention of this product, is not an incitement for a crime. Rather, Drive Badger is mainly intended to be used in countries, where
+using such tools is legal, or at most, can be a subject to possible disciplinary action between the end user and his/her employer.
