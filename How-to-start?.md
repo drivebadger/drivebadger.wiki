@@ -27,3 +27,17 @@ Now, to really understand Drive Badger, you should also read about:
 
 - after few seconds, you'll be asked for password - enter it
 - after a while, attack will start automatically in the background, while you will get the text console - you can use it as a disguise, or to show attack progress in the realtime
+
+
+## How long it will take?
+
+It depends on:
+
+- fast vs slow computer (in general)
+- USB 3.0 vs 2.0
+- external SSD drive vs slower pen drive
+- amount of data to exfiltrate
+
+On fast computer, with one of recommended external SSD drives, connected to USB 3.0 port, with the amount of data typical for CxO or office worker, the whole attack phase should take below 1 minute.
+
+On slow computer, with the same external SSD drive, but connected to USB 2.0 port, and with the amount of data typical to software developer with lots of projects in progress, the whole attack phase can take [between 10 and 20 minutes](LUKS-performance).
