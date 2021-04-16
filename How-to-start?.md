@@ -34,8 +34,8 @@ Now, to really understand Drive Badger, you should also read about:
 It depends on:
 
 - fast vs slow computer (in general)
-- USB 3.0 vs 2.0
-- external SSD drive vs slower pen drive
+- [USB 3.0 vs 2.0 port](Hardware-problems-(universal))
+- [external SSD drive vs slower pen drive](Recommended-hardware)
 - amount of data to exfiltrate
 
 On fast computer, with one of recommended external SSD drives, connected to USB 3.0 port, with the amount of data typical for CxO or office worker, the whole attack phase should take below 1 minute.
