@@ -33,6 +33,7 @@
     - RAID 5/6/...
     - ZFS/btrfs, possibly with encryption support
     - MooseFS, Ceph, GlusterFS etc.
+- look for remote MySQL/Postgres/Mongo/other credentials, to "backup" them similarly to [sf-backup](https://github.com/serverfarmer/sf-backup)
 
 ## Fixes for known problems
 
