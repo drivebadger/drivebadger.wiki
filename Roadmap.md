@@ -3,7 +3,7 @@
 - without Kali Linux
 - text-only bootloader and further boot process
 - **avoid graphical mode problems** with several Dell hardware, and some incompatible graphics cards
-- allow **full headless & keyboardless exfiltration**
+- allow **full headless & keyboardless exfiltration** (at least since bootloader stage)
 - possibly **editions for NAS devices** (based on Debian headless installer for QNAP)
 - probably at the cost of no LUKS encryption of target partition
 
