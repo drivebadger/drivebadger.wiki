@@ -6,7 +6,7 @@ The purpose of Drive Badger is to **change the economics of covert data exfiltra
 
 ## Got more questions?
 
-- [overview for CEO](Frequently-Asked-Questions-(beginner))
+- [general overview](Frequently-Asked-Questions-(beginner))
 - [legal and risk-related questions](Frequently-Asked-Questions-(legal))
 
 ## Ok, I'm interested, what should I read first?
