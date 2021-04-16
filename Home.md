@@ -13,4 +13,10 @@ The purpose of Drive Badger is to **change the economics of covert data exfiltra
 
 - [recommended hardware](Recommended-hardware) - before you buy anything
 - [how to start?](How-to-start%3F)
+- [how to configure encryption keys?](How-to-configure-encryption-keys%3F)
 - [troubleshooting](Troubleshooting)
+
+## Stay current
+
+- [news](News)
+- [roadmap](Project roadmap)
