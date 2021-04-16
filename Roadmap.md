@@ -12,6 +12,12 @@
 - VeraCrypt
 - HFS+
 
+## Support for more operating systems
+
+- FreeBSD
+- possibly other *BSD
+- AIX
+
 ## New hooks (if described functionality is possible)
 
 - look for 802.1X certificate files and passwords, try to connect to protected networks
