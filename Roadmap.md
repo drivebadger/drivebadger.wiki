@@ -29,7 +29,7 @@
     - how about standalone Windows + Samba server?
     - either mapped to drive letter or not, but still available to open without password
     - mapped to drive letter using separate credentials
-- is it possible to assemble filesystems spanning multiple drives/hosts, based on discovered data?
+- is it possible to assemble and exfiltrate filesystems spanning multiple drives/hosts, based on discovered data?
     - RAID 5/6/...
     - ZFS/btrfs, possibly with encryption support
     - MooseFS, Ceph, GlusterFS etc.
