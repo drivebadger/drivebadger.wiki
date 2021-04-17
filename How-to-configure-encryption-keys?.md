@@ -4,9 +4,27 @@
 
 Just for sure: do you represent the eligible entity? Please read [this page](Frequently-Asked-Questions-(legal)), **before** you go any further.
 
-### Choose the proper hardware
+### Plan the whole operation.
 
 Exfiltrating ~1700 computers is a big challenge. Technically, but also physically, to handle all these computers, not forgetting something etc.
+
+To handle such large operation, you will need:
+
+- more than one Drive Badger USB drive (see below)
+- more than one attack operator involved (probably including many specializations)
+- good plan
+
+
+- floors, departments
+- types of computers: Windows vs Mac, servers etc.
+- how many computers on which floor (around)
+- where software developers, graphics specialists, marketings etc. are sitting (more data)
+- where are key computers (most important targets)
+- cameras and how to avoid (area vs maintenance people)
+
+
+
+### Choose the proper hardware
 
 1. At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](Recommended-hardware), but forget sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
 
