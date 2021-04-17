@@ -41,6 +41,6 @@ Since you paralellize the operation, you don't always need 2 TB drives. In real 
     - Thunderbolt drives - to speed up exfiltration of Macs (2019 and older models)
 - additionally you will probably need:
     - Mac M1 drives (Thunderbolt or plain USB, not NVMe) - to exfiltrate the newest [M1-based Macs](https://www.apple.com/mac/m1/)
-    - standard 32-bit drives - to exfiltrate computers that can't run 64-bit software
+    - standard 32-bit drives - to exfiltrate computers that can't run 64-bit software (mostly Dell
 
 ### further
