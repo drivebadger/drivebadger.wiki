@@ -15,7 +15,7 @@ Exfiltrating ~5000 computers is a big challenge. Demanding technically, but also
 
 Let's start from gathering information. What you need to know before starting planning, are:
 
-- physical locations: buildings, floors, locations of interesting departments (obviously **you need to know, where to find the interesting computers**, instead of just exfiltrating everything found in the building)
+- physical locations: buildings, floors, locations of interesting departments (obviously **you need to know, where to find the interesting computers**, instead of just exfiltrating everything randomly found in the building)
 - how many interesting computers there are on which floor / building segment?
 - types of computers: desktops vs laptops vs servers, Windows vs Linux vs Mac
 - where software developers, graphics and marketing specialists are located (or other positions, that typically have faster computers, but store much more data on them)
