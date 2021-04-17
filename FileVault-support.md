@@ -33,7 +33,7 @@ MyFancyPassword
 
 APFS partition has different structure than most other partition types: it has multiple separate filesystems (usually 4 or 5) stored as single partition, with a single UUID. All these filesystems are then mounted and seen as consecutive layers of the same logic filesystem. Drive Badger tries to exfiltrate only 1 or 2 of such filesystems: those containing user data.
 
-Similar to other partition types (except only [Bitlocker](Bitlocker-support)), APFS partitions are detected by `systemd`/`udevd` during system boot phase. Drive Badger relies on that, and just iterates over all detected partition UUIDs, trying to mount them one by one. For APFS this behavior is however a bit different:
+Similar to other partition types (except only [Bitlocker](Bitlocker-support)), APFS partitions are detected by `systemd`/`udevd` during system boot phase. Drive Badger relies on that, and just iterates over all detected partition UUIDs, trying to mount and exfiltrate them one by one. For APFS this behavior is however a bit different:
 
 - first it gets the list of internal filesystems (only ones with user data)
 - then it iterates over them, trying to mount each one:
