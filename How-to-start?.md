@@ -29,7 +29,7 @@ Now, to really understand Drive Badger, you should also read about:
 - after a while, attack will start automatically in the background, while you will get the text console - you can use it as a disguise, or to show attack progress in the realtime
 
 
-## How long it will take?
+## How long the attack will take?
 
 It depends on:
 
