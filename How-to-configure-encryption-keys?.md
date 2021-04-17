@@ -30,10 +30,16 @@ so don't be afraid to mix many USB drive models. Also, particularly Samsung Port
 
 Because of the last reason, it is much safer to operate only on multiple drive models and colors, than write **anything** on them.
 
-### Choose proper drives capacity
+### Choose proper capacities and speeds
 
-Since you paralellize the operation
+Since you paralellize the operation, you don't always need 2 TB drives. In real life scenarios, it's better to have **more smaller** drives, than just a few biggest ones:
 
-
+- the more drives, the faster the attack (the rule of thumb: each involved person should have at least 3 "standard" drives + 1 32-bit drive)
+- both risk and cost impact of losing one of the drives is smaller
+- most computers will need "standard" 64-bit version of Drive Badger - however for others you may need:
+    - NVMe drives
+    - Thunderbolt drives
+    - Mac M1 drives
+    - 32-bit drives
 
 ### further
