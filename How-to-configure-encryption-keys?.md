@@ -34,13 +34,15 @@ Because of the last reason, it is much safer to operate only on multiple drive m
 
 Since you paralellize the operation, you don't always need 2 TB drives. In real life scenarios, it's better to have **more smaller** drives, than just a few biggest ones:
 
-- the more drives, the faster the attack (the rule of thumb: each involved person should have at least 3 "standard" drives + 1 32-bit drive)
+- the more drives, the faster the attack
 - both risk and cost impact of losing one of the drives is smaller
 - for most computers, "standard" 64-bit version of Drive Badger will be enough - however you may also need:
     - NVMe drives - to speed up exfiltration of newer computers
     - Thunderbolt drives - to speed up exfiltration of Macs (2019 and older models)
 - additionally you will probably need:
     - Mac M1 drives (Thunderbolt or plain USB, not NVMe) - to exfiltrate the newest [M1-based Macs](https://www.apple.com/mac/m1/)
-    - standard 32-bit drives - to exfiltrate computers that can't run 64-bit software (mostly Dell
+    - standard 32-bit drives - to exfiltrate older computers that can't run 64-bit software (mostly [Dell](Hardware-problems-(Dell)#kali-linux-shows-black-screen-instead-of-booting))
+
+**General advice**: each involved attack operator should have **at least 3 standard drives** (where "standard" refers to his/her part of the attack - eg. operator A can be responsible for exfiltrating Windows computers in HR department, while operator B for Board floor with 90% of Macs) **+ 1 32-bit drive** (for unexpected cases).
 
 ### further
