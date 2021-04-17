@@ -1,4 +1,4 @@
-## I want to attack company X, and I already have a list of ~1700 recovery keys for encrypted drives in employees' computers, bought from IT employee. What should I do next?
+## I want to attack company X, that has eg. 5000 employees. How should I start?
 
 ### Legal aspects
 
@@ -6,7 +6,7 @@ Just for sure: do you represent the eligible entity? Please read [this page](Fre
 
 ### Plan the whole operation.
 
-Exfiltrating ~1700 computers is a big challenge. Demanding technically, but also physically. To properly execute attack of this size, you will need:
+Exfiltrating ~5000 computers is a big challenge. Demanding technically, but also physically. To properly execute attack of this size, you will need:
 
 - more than one Drive Badger USB drive (see below)
 - more than one attack operator involved (probably including many specializations)
@@ -21,8 +21,11 @@ Let's start from gathering information. What you need to know before starting pl
 - where software developers, graphics and marketing specialists are located (or other positions, that typically have faster computers, but store much more data on them)
 - which computers are "interesting" and why? which aren't? are there any "conditionally interesting" computers?
 - from "interesting" computers, which are the most important ones?
+- what about their drive encryption policies? do the encrypt drives in computers that are left in the office? or just in laptops that are taken home?
+- are you able to get (eg. buy from IT employee) recovery codes for encrypted drives? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
 - are you looking for something particular? or just for anything useful/valuable?
-- what about cameras and other forms of physical security? how to circumvent them? are there many physical routes? which ones are unprotected?
+- what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
+- are there multiple physical routes between important locations? which ones are unprotected? what about fire exits?
 - what about people? this is often the weakest point of all security plans, but you still to work on the details
 
 Having all this information, you can start thinking about a plan (planning is however far beyond the scope of this page).
