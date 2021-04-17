@@ -36,10 +36,10 @@ Since you paralellize the operation, you don't always need 2 TB drives. In real 
 
 - the more drives, the faster the attack (the rule of thumb: each involved person should have at least 3 "standard" drives + 1 32-bit drive)
 - both risk and cost impact of losing one of the drives is smaller
-- most computers will need "standard" 64-bit version of Drive Badger - however for others you may need:
-    - NVMe drives
-    - Thunderbolt drives
-    - Mac M1 drives
-    - 32-bit drives
+- for most computers, "standard" 64-bit version of Drive Badger will be enough - however you may also need:
+    - NVMe drives - to speed up exfiltration of newer computers
+    - Thunderbolt drives - to speed up exfiltration of Macs (2019 and older models)
+    - Thunderbolt Mac M1 drives - again, for the newest [M1-based Macs](https://www.apple.com/mac/m1/)
+    - standard 32-bit drives
 
 ### further
