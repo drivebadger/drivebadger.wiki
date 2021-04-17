@@ -34,14 +34,14 @@ Having all this information, you can start thinking about a plan (planning is ho
 
 2. To exfiltrate such big number of computers, you will need many USB devices:
 
+    - because you need to parallelize the whole operation - eg. each floor or building segment done simultaneously
     - because you need to exfiltrate [both 32-bit and 64-bit](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux) computers, including Macs, possibly including the newest Mac M1 CPUs
-    - because you need to parallelize the whole operation
 
 so don't be afraid to mix many USB drive models. Also, particularly Samsung Portable SSD T5 is available in different colors:
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
-### Think about potential consequences - and how to avoid them
+### Think about personal security
 
 **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
 
@@ -50,7 +50,9 @@ so don't be afraid to mix many USB drive models. Also, particularly Samsung Port
 - you use the non-encrypted persistent partition
 - someone finds any form of "documentation" of the attack (eg. instructions written on individual drives)
 
-Because of the last reason, it is much safer to operate only on multiple drive models and colors, than write **anything** on them.
+Because of the last reason, it is much safer to operate only on multiple drive models and colors, than write **anything** on them. As part of risk mitigation plan, all USB devices and other equipment should look as generic as possible: no personalizing, no instructions, no numbers etc.
+
+**The rule of thumb: any device used for the attack, in case of being lost (left or found during search) should not suggest, that there are more devices, or there is some plan etc.**
 
 ### Choose proper capacities and speeds
 
