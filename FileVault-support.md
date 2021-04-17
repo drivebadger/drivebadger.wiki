@@ -1,4 +1,4 @@
-Drive Badger is able to automatically detect and decrypt Apple FileVault-encrypted APFS partitions, using both **user passwords** and **recovery keys**.
+Drive Badger is able to automatically detect and decrypt Apple FileVault-encrypted APFS partitions, using both **user passwords and recovery keys**.
 
 ## How to provide decryption keys?
 
