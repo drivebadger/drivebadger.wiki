@@ -15,6 +15,8 @@ To handle such large operation, you will need:
 - good plan
 
 
+##### Work in progress:
+
 - floors, departments
 - types of computers: Windows vs Mac, servers etc.
 - how many computers on which floor (around)
