@@ -12,7 +12,28 @@ Exfiltrating ~1700 computers is a big challenge. Technically, but also physicall
 
 2. To exfiltrate such big number of computers, you will need many USB devices:
 
-- because you need to exfiltrate [both 32-bit and 64-bit](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux) computers, including Macs, possibly including the newest Mac M1 CPUs
-- because you need to parallelize the whole operation
+    - because you need to exfiltrate [both 32-bit and 64-bit](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux) computers, including Macs, possibly including the newest Mac M1 CPUs
+    - because you need to parallelize the whole operation
+
+so don't be afraid to mix many USB drive models. Also, particularly Samsung Portable SSD T5 is available in different colors:
+
+<img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
+
+### Think about potential consequences - and how to avoid them
+
+**There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
+
+- someone knows the proper LUKS password to your persistent partitions
+- it is caught in the act (including after the attack has finished, but Kali Linux is still working)
+- you use the non-encrypted persistent partition
+- someone finds any form of "documentation" of the attack (eg. instructions written on individual drives)
+
+Because of the last reason, it is much safer to operate only on multiple drive models and colors, than write **anything** on them.
+
+### Choose proper drives capacity
+
+Since you paralellize the operation
+
+
 
 ### further
