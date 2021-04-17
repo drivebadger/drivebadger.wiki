@@ -1,10 +1,10 @@
-## I want to attack company X, that has eg. 5000 employees. How should I start?
+# I want to attack company X, that has eg. 5000 employees. How should I start?
 
-### Legal aspects
+## Legal aspects
 
 Just for sure: do you represent the eligible entity? Please read [this page](Frequently-Asked-Questions-(legal)), **before** you go any further.
 
-### Plan the whole operation.
+## Plan the whole operation.
 
 Exfiltrating ~5000 computers is a big challenge. Demanding technically, but also physically. To properly execute attack of this size, you will need:
 
@@ -31,7 +31,7 @@ Let's start from gathering information. What you need to know before starting pl
 Having all this information, you can start thinking about a plan (planning is however far beyond the scope of this page).
 
 
-### Choose the proper hardware
+## Choose the proper hardware
 
 1. At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](Recommended-hardware), but forget sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
 
@@ -44,7 +44,7 @@ so don't be afraid to mix many USB drive models. Also, particularly Samsung Port
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
-### Think about personal security
+## Think about personal security
 
 **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
 
@@ -57,7 +57,7 @@ Because of the last reason, it is much safer to operate only on multiple drive m
 
 **The rule of thumb: any device used for the attack, in case of being lost (left or found during search) should not suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
 
-### Choose proper capacities and speeds
+## Choose proper capacities and speeds
 
 Since you paralellize the operation, you don't always need 2 TB drives. In real life scenarios, it's better to have **more smaller** drives, than just a few biggest ones:
 
@@ -72,4 +72,4 @@ Since you paralellize the operation, you don't always need 2 TB drives. In real 
 
 **General advice**: each involved attack operator should have **at least 3 standard drives** (where "standard" refers to his/her part of the attack - eg. operator A can be responsible for exfiltrating Windows computers in HR department, while operator B for Board floor with 90% of Macs) **+ 1 32-bit drive** (for unexpected cases).
 
-### further
+## further
