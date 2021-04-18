@@ -63,9 +63,9 @@ Because of the last reason, it is much safer to operate only on multiple drive m
 
 ## Choose proper capacities and speeds
 
-Since you paralellize the operation, you don't always need 2 TB drives. In real life scenarios, it's better to have **more smaller** drives, than just a few biggest ones:
+Since you paralellize the operation, you don't always need 2 TB drives. In real life scenarios, it's better to have **more smaller** drives, than **fewer biggest** ones:
 
-- the more drives, the faster the attack
+- the more drives, the faster the attack (more computers can be exfiltrated at once)
 - both risk and cost impact of losing one of the drives is smaller
 - for most computers, "standard" 64-bit version of Drive Badger will be enough - however you may also need:
     - NVMe drives - to speed up exfiltration of newer computers
