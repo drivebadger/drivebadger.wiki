@@ -146,4 +146,4 @@ Remember that attack has several phases, and some of them [differ between comput
 
 - the more people you have, the more parallel attack streams you can run to finish everything sooner (and reduce risk)
 - on the other hand, each another person involved, increases the overall risk
-- depending on various details, each attack operator reaches his maximum performance, having between 2-3 to 6-8 computers to handle at the same time
+- depending on various details, each attack operator reaches his maximum performance, having between 2-3 and 6-8 computers to handle at the same time
