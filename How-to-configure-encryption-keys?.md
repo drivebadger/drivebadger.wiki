@@ -8,3 +8,14 @@ Just for sure: do you represent the eligible entity? Please read [this page](Fre
 
 Exfiltrating so many computers is a big challenge. And it requires a plan. Make sure that you read also [this page](Planning-the-big-attack), about gathering information and calculating drive capacities required for a successful attack.
 
+### Ok, let's start
+
+Currently Drive Badger supports the following drive encryption schemes:
+
+- [Bitlocker](Bitlocker-support) (using recovery keys)
+- [Apple FileVault](FileVault-support) (using recovery keys and user passwords)
+- [LUKS](LUKS-support) (using passwords for all 8 key slots)
+
+All these encryption schemes have one thing in common: the "encrypted key", from user perspective, has a form of 1-line text (instead of binary keyfiles, PEM encoded files etc.):
+
+- for Bitlocked, example key looks like this: `123456-123456-123456-123456-123456-123456-123456-123456`
