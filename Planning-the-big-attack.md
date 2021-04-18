@@ -34,7 +34,7 @@ Having all this information, you can start thinking about a plan (planning is ho
 
 ## Choose the proper hardware
 
-1. At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](Recommended-hardware), but forget sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
+1. At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](Recommended-hardware), but skip sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
 
 2. To exfiltrate such big number of computers, you will need many USB devices:
 
