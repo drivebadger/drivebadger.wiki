@@ -115,15 +115,22 @@ So, for 8th floor you need:
 - 19 * 64-bit USB drives with no special capacity requirements - this can all fit on a single 2 TB drive
 - 1 * ARM64 Thunderbolt drive with moderate/high requirements - typical storage in 2020 M1 Macs is up to 512 GB, so a single Samsung Portable SSD X5 Thunderbolt 3 500 GB will be enough
 
-However it still would be good to parallelize exfiltration from these 19 laptops - eg. to 3-4 drives, 500 GB each.
+However it still would be good to parallelize exfiltration from these 19 laptops, just to reduce risk - eg. to 4 drives, 500 GB each.
 
 And for 7th floor you need:
 
 - 1 64-bit USB drive without special capacity requirements (500 GB should be enough) to exfiltrate first 2 laptops
 - 1 32-bit USB drive, just in case these laptops have problems with [64-bit Kali Linux](Hardware-problems-(universal)) (especially if these are [Dell](Hardware-problems-(Dell)) laptops)
-- 14 * 64-bit NVMe drives at least 1 TB each - and this part needs to parallelized, so the recommended quantity would be:
+- 14 * 64-bit NVMe drives, at least 1 TB each - and this part needs to parallelized, so the recommended quantity would be:
     - 7 * NVMe 2 TB - so each drive will handle 2 computers (5-8 drives per involved attack operator is usually maximum number, that 1 person is able to effectively handle - there is no point in giving 14 drives to a single person)
     - 2 * USB 2 TB - just for sure, if something fails with NVMe (compatibility issues between particular motherboards and particular SSD controllers), to have additional space for the most important data
+
+### Required drives
+
+- 6 * USB 500 GB
+- 2 * USB 2 TB
+- 7 * NVMe 2 TB
+- 1 * Thunderbolt 500 GB
 
 
 
