@@ -56,7 +56,7 @@ so don't be afraid to mix many USB drive models. Also, particularly Samsung Port
 
 Because of the last reason, it is much safer to operate only on multiple drive models and colors, than write **anything** on them. As part of risk mitigation plan, all USB devices and other equipment should look as generic as possible: no personalizing, no instructions, no numbers etc.
 
-**The rule of thumb: any device used for the attack, in case of being lost (left or found during search) should not suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
+**The rule of thumb: any device used for the attack, in case of being lost (left or found during search) should NOT suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
 
 ## Choose proper capacities and speeds
 
