@@ -132,7 +132,7 @@ And for 7th floor you need:
 - 7 * NVMe 2 TB
 - 1 * Thunderbolt 500 GB
 
-**The rule of thumb: the more precise information you gather during preparation stage, the less capacity overhead you need to buy.**
+**The rule of thumb: the more precise information you gather during early preparation stage, the less capacity overhead you need to buy.**
 
 ## The real target
 
@@ -140,9 +140,10 @@ You should be able to split your target company in similar way, into buildings, 
 
 **Warning: trying to execute such attack despite not having all required information, carries a very high risk of the required improvisation (eg. risk of leaving unnecesary traces). Think twice before going this way.**
 
+## Final advices regarding performance
 
+Remember that attack has several phases, and some of them [differ between computer models](Understanding-the-attack-phases) - understanding these phases and differences is crucial to choosing the most effective number of people involved into the attack:
 
-
-**General advice**: each involved attack operator should have **at least 3 standard drives** (where "standard" refers to his/her part of the attack - eg. operator A can be responsible for exfiltrating Windows computers in HR department, while operator B for Board floor with 90% of Macs) **+ 1 32-bit drive** (for unexpected cases).
-
-## further
+- the more people you have, the more parallel attack streams you can run to finish everything sooner (and reduce risk)
+- on the other hand, each another person involved, increases the overall risk
+- depending on various details, each attack operator reaches his maximum performance, having between 2-3 to 6-8 computers to handle at the same time
