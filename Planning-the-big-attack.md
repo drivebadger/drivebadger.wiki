@@ -23,7 +23,7 @@ Let's start from gathering information. What you need to know before starting pl
 - from "interesting" computers, which are the most important ones?
 - what about their drive encryption policies? do the encrypt drives in computers that are left in the office? or just in laptops that are taken home?
 - are you able to get (eg. buy from IT employee) recovery codes for encrypted drives? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
-- are you able to calculate the possible schemes of generating recovery codes from serial number, and safely verify it on a few different computers before going any further with the attack?
+- are you able to calculate the possible schemes of generating recovery codes from serial number, and safely verify them on a few different computers before going any further with the attack?
 - are you looking for something particular? or just for anything useful/valuable?
 - what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
 - are there multiple physical routes between important locations? which ones are unprotected? what about fire exits?
