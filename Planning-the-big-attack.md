@@ -61,7 +61,7 @@ For example, Samsung Portable SSD T5 is available in different colors:
 
 **The rule of thumb: any device used for the attack, in case of being lost (left or found during search) should NOT suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
 
-## Calculate proper capacities and speeds
+## Calculate required drive capacities and speeds
 
 Since you paralellize the operation, you don't always need 2 TB drives. In real life scenarios, it's better to have **more smaller** drives, than **fewer biggest** ones:
 
