@@ -88,6 +88,12 @@ Floor | Position | Hardware | Expected amount of data | Quantity
 7 | Administration Specialist | Windows laptop (unknown, so USB) | Moderate | 2
 7 | CAD Engineer | Windows high-performance workstation, most probably NVMe-compatible | Very high | 14
 
+You should be able to split your target company in similar way, into buildings, floors, departments, and amounts/types of interesting computers within each of them. If you can't plan something similar, it means that you don't have enough information about your target.
+
+**Warning: trying to execute such attack despite not having all required information, carries a very high risk. Think twice before going any further.**
+
+
+
 
 **General advice**: each involved attack operator should have **at least 3 standard drives** (where "standard" refers to his/her part of the attack - eg. operator A can be responsible for exfiltrating Windows computers in HR department, while operator B for Board floor with 90% of Macs) **+ 1 32-bit drive** (for unexpected cases).
 
