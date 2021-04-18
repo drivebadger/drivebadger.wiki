@@ -34,26 +34,15 @@ Having all this information, you can start thinking about a plan (planning is ho
 
 ## Choose the proper hardware
 
-1. At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](Recommended-hardware), but skip sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
+At this size of attack, you definitely need fast and rock solid hardware. Look at our curated list of [recommended hardware](Recommended-hardware), but skip sections about pen drives and magnetic drives. Start reading from "Samsung Portable SSD T5" and consider only models listed there.
 
-2. To exfiltrate such big number of computers, you will need many USB devices:
+You will need the following combinations of hardware architectures and device ports:
 
-    - because you need to parallelize the whole operation - eg. each floor or building segment done simultaneously
-    - because you need to exfiltrate 3 different hardware architectures:
-        - 64-bit, known as `x86_64` or `amd64` - later referred as "standard", since most hardware in use at 2021 have this architecture
-        - [32-bit](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux), known as `i386`, `i586`, `i686`, `ix86` or simply "Intel" - older computers (before 2010), but also small computers with Intel Atom CPU
-        - `ARM64` - used in the newest [Mac M1 CPUs](https://www.apple.com/mac/m1/)
-    - and you need to combine these architectures with:
-        - NVME drives - to speed up data transfers (but only on computers that support NVMe)
-        - Thunderbolt drives (to speed up transfers on Mac models with Thunderbolt 3)
-
-3. This gives you from 3 to 6 drive configurations, that you need to prepare before the attack:
-
-    - 64-bit Kali Linux on USB drive (this configuration will probably handle 80-95% of computers)
-    - 32-bit Kali Linux on USB drive (only as a backup for old/small computers with 32-bit CPU)
-    - ARM64 Kali Linux on Thunderbolt drive (to handle Mac M1 computers)
-    - 64-bit Kali Linux on NVMe drive (**optional**, to speed up the exfiltration process on computers with lots of data)
-
+Kali Linux version | USB 3.x | NVMe | Thunderbolt 3
+--- | --- | --- | ---
+64-bit | **this configuration typically handles 80-95% computers** | to speed up the exfiltration process on NVMe-compatible computers with lots of data (**optional**) | to speed up the exfiltration process on older Macs (2016-2020, **optional**)
+32-bit | only as a backup for old/small computers with 32-bit CPU |  | 
+ARM64 |  |  | only for [Mac M1](https://www.apple.com/mac/m1/) computers
 
 therefore, don't be afraid to mix many USB drive brands, models, capacities and colors. For example, Samsung Portable SSD T5 is available in different colors:
 
