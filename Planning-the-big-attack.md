@@ -53,7 +53,7 @@ ARM64 |  |  | only for [Mac M1](https://www.apple.com/mac/m1/) computers
 - you use the non-encrypted persistent partition
 - someone finds any form of "documentation" of the attack (eg. instructions written on individual drives)
 
-Because of the last reason, it is much safer to operate only on multiple drive brands, models, capacities and colors, than write **anything** on them. As part of risk mitigation plan, all USB devices and other equipment should look as generic as possible: no personalizing, no instructions, no numbers etc.
+Because of the last reason, it is much safer to operate only on multiple drive brands, models, capacities and colors, than to **write anything** on them. As part of risk mitigation plan, all USB devices and other equipment should look as generic as possible: no personalizing, no instructions, no numbers etc.
 
 For example, Samsung Portable SSD T5 is available in different colors:
 
