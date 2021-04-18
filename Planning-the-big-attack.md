@@ -59,7 +59,7 @@ For example, Samsung Portable SSD T5 is available in different colors:
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
-**The rule of thumb: any device used for the attack, in case of being lost (left or found during search) should NOT suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
+**IMPORTANT: any device used for the attack, in case of being lost (left or found during search) should NOT suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
 
 ## Calculate required drive capacities and speeds
 
@@ -132,11 +132,13 @@ And for 7th floor you need:
 - 7 * NVMe 2 TB
 - 1 * Thunderbolt 500 GB
 
+**The rule of thumb: the more precise information you gather during preparation stage, the less capacity overhead you need to buy.**
 
+## The real target
 
-You should be able to split your target company in similar way, into buildings, floors, departments, and amounts/types of interesting computers within each of them. If you can't plan something similar, it means that you don't have enough information about your target.
+You should be able to split your target company in similar way, into buildings, floors, departments, and amounts/types of interesting computers within each of them. If you can't plan something similar to the above example, it means that you don't have enough information about your target.
 
-**Warning: trying to execute such attack despite not having all required information, carries a very high risk. Think twice before going any further.**
+**Warning: trying to execute such attack despite not having all required information, carries a very high risk of the required improvisation (eg. risk of leaving unnecesary traces). Think twice before going this way.**
 
 
 
