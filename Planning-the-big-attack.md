@@ -44,7 +44,7 @@ Having all this information, you can start thinking about a plan (planning is ho
         - [32-bit Intel](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux), known as `i386`, `i586`, `i686` or `ix86` - older computers (before 2010), but also small computers with Intel Atom CPU
         - 64-bit ARM - used in the newest [Mac M1 CPUs](https://www.apple.com/mac/m1/)
 
-therefore, don't be afraid to mix many USB drive models and colors. For example, Samsung Portable SSD T5 is available in different colors:
+therefore, don't be afraid to mix many USB drive brands, models, capacities and colors. For example, Samsung Portable SSD T5 is available in different colors:
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
