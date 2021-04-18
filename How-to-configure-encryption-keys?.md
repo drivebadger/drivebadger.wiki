@@ -12,12 +12,6 @@ Exfiltrating so many computers is a big challenge. And it requires a plan. Make 
 
 Currently Drive Badger supports the following drive encryption schemes:
 
-- [Bitlocker](Bitlocker-support) (using recovery keys)
-- [Apple FileVault](FileVault-support) (using recovery keys and user passwords)
-- [LUKS](LUKS-support) (using passwords for all 8 key slots)
-
-All these encryption schemes have one thing in common: the "encrypted key", from user perspective, has a form of 1-line text (instead of binary keyfiles, PEM encoded files etc.):
-
-- for Bitlocker, example recovery key looks like this: `123456-123456-123456-123456-123456-123456-123456-123456`
-- for FileVault, example recovery key looks like this: `ABCD-1234-5678-90AB-CDEF-1234`
-- for FileVault and LUKS, example passwords are created by user and can have different forms, eg. `R3c0ve4y_p@sSw0rd`
+- [Bitlocker](Bitlocker-support) - with recovery keys looking like this: `123456-123456-123456-123456-123456-123456-123456-123456`
+- [Apple FileVault](FileVault-support) - with recovery keys looking like this: `ABCD-1234-5678-90AB-CDEF-1234` and user supplied passwords
+- [LUKS](LUKS-support) - with user supplied passwords, eg. `R3c0ve4y_p@sSw0rd`
