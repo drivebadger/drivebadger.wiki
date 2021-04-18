@@ -92,7 +92,7 @@ Floor | Position | Hardware | Expected amount of data | Quantity
 
 And, to keep things simple, let's say that you have 10 hours for the operation. So don't worry about the time yet.
 
-### Required drives and their capacities
+### Let's analyze the requirements
 
 Now, let's count the required capacities:
 
@@ -125,7 +125,7 @@ And for 7th floor you need:
     - 7 * NVMe 2 TB - so each drive will handle 2 computers (5-8 drives per involved attack operator is usually maximum number, that 1 person is able to effectively handle - there is no point in giving 14 drives to a single person)
     - 2 * USB 2 TB - just for sure, if something fails with NVMe (compatibility issues between particular motherboards and particular SSD controllers), to have additional space for the most important data
 
-### Required drives
+### Required drives and their capacities
 
 - 6 * USB 500 GB
 - 2 * USB 2 TB
