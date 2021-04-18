@@ -63,7 +63,7 @@ For example, Samsung Portable SSD T5 is available in different colors:
 
 ## Calculate required drive capacities and speeds
 
-Since you paralellize the operation, you don't always need 2 TB drives. In real life scenarios, it's better to have **more smaller** drives, than **fewer biggest** ones:
+Since you paralellize the operation, you don't always need 2 TB per drive. In real life scenarios, it's better to have **more smaller** drives, than **fewer biggest** ones:
 
 - the more drives, the faster the attack (more computers can be exfiltrated at once)
 - both risk factor and cost impact of losing one of the drives are smaller
@@ -75,6 +75,18 @@ Now, to go further, you need to:
 - have at least some initial estimations about interesting computers: how many in total, how many per building/segment/floor, where are Macs (especially new M1 models) vs Windows (vs Linux) etc. - the more precise the better
 - understand the [attack timing](Understanding-the-attack-phases) (how long it will take to execute each phase: some phases depend on hardware brand and BIOS settings, while others on the amount of data to be exfiltrated, CPU/overall performance)
 
+At this stage, it's useful to make a detailed capacity plan - its form (Excel list, graphical floor projection etc.) is not important, as it's only for you. The goal is to allow you to quickly update computer types and quantities per location.
+
+For example, let's count the required capacity for a part of fictional company, for 2 example floors:
+
+Floor | Position | Hardware | Expected amount of data | Quantity
+--- | --- | --- | --- | ---
+8 | HR Department reception | Windows laptop (unknown, so USB) | Low to moderate | 2
+8 | HR/Recruitment Specialist | Macbook Air, year unknown (again USB) | Moderate | 11
+8 | Payroll Specialist | Macbook Pro, Space Gray (probably models with Thunderbolt 3) | Moderate | 8
+8 | HR Director | Macbook Pro, newest M1 model (with Thunderbolt 3) | Moderate/high | 1
+7 | Administration Specialist | Windows laptop (unknown, so USB) | Moderate | 2
+7 | CAD Engineer | Windows high-performance workstation, most probably NVMe-compatible | Very high | 14
 
 
 **General advice**: each involved attack operator should have **at least 3 standard drives** (where "standard" refers to his/her part of the attack - eg. operator A can be responsible for exfiltrating Windows computers in HR department, while operator B for Board floor with 90% of Macs) **+ 1 32-bit drive** (for unexpected cases).
