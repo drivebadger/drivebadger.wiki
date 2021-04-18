@@ -44,11 +44,7 @@ Kali Linux version | USB 3.x | NVMe | Thunderbolt 3
 32-bit | only as a backup for old/small computers with 32-bit CPU |  | 
 ARM64 |  |  | only for [Mac M1](https://www.apple.com/mac/m1/) computers
 
-therefore, don't be afraid to mix many USB drive brands, models, capacities and colors. For example, Samsung Portable SSD T5 is available in different colors:
-
-<img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
-
-## Think about personal security
+## Think about personal security, avoid leaving traces
 
 **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
 
@@ -57,7 +53,11 @@ therefore, don't be afraid to mix many USB drive brands, models, capacities and 
 - you use the non-encrypted persistent partition
 - someone finds any form of "documentation" of the attack (eg. instructions written on individual drives)
 
-Because of the last reason, it is much safer to operate only on multiple drive models and colors, than write **anything** on them. As part of risk mitigation plan, all USB devices and other equipment should look as generic as possible: no personalizing, no instructions, no numbers etc.
+Because of the last reason, it is much safer to operate only on multiple drive brands, models, capacities and colors, than write **anything** on them. As part of risk mitigation plan, all USB devices and other equipment should look as generic as possible: no personalizing, no instructions, no numbers etc.
+
+For example, Samsung Portable SSD T5 is available in different colors:
+
+<img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
 **The rule of thumb: any device used for the attack, in case of being lost (left or found during search) should NOT suggest, that there are more devices to be found, or there is some plan, action in progress etc.**
 
