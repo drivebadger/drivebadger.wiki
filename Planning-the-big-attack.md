@@ -40,9 +40,20 @@ Having all this information, you can start thinking about a plan (planning is ho
 
     - because you need to parallelize the whole operation - eg. each floor or building segment done simultaneously
     - because you need to exfiltrate 3 different hardware architectures:
-        - 64-bit Intel/AMD, known as `x86_64` or `amd64` - later referred as "standard", since most hardware in use at 2021 have this architecture
-        - [32-bit Intel](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux), known as `i386`, `i586`, `i686` or `ix86` - older computers (before 2010), but also small computers with Intel Atom CPU
-        - 64-bit ARM - used in the newest [Mac M1 CPUs](https://www.apple.com/mac/m1/)
+        - 64-bit, known as `x86_64` or `amd64` - later referred as "standard", since most hardware in use at 2021 have this architecture
+        - [32-bit](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux), known as `i386`, `i586`, `i686`, `ix86` or simply "Intel" - older computers (before 2010), but also small computers with Intel Atom CPU
+        - `ARM64` - used in the newest [Mac M1 CPUs](https://www.apple.com/mac/m1/)
+    - and you need to combine these architectures with:
+        - NVME drives - to speed up data transfers (but only on computers that support NVMe)
+        - Thunderbolt drives (to speed up transfers on Mac models with Thunderbolt 3)
+
+3. This gives you from 3 to 6 drive configurations, that you need to prepare before the attack:
+
+    - 64-bit Kali Linux on USB drive (this configuration will probably handle 80-95% of computers)
+    - 32-bit Kali Linux on USB drive (only as a backup for old/small computers with 32-bit CPU)
+    - ARM64 Kali Linux on Thunderbolt drive (to handle Mac M1 computers)
+    - 64-bit Kali Linux on NVMe drive (**optional**, to speed up the exfiltration process on computers with lots of data)
+
 
 therefore, don't be afraid to mix many USB drive brands, models, capacities and colors. For example, Samsung Portable SSD T5 is available in different colors:
 
@@ -67,6 +78,9 @@ Since you paralellize the operation, you don't always need 2 TB drives. In real 
 
 - the more drives, the faster the attack (more computers can be exfiltrated at once)
 - both risk and cost impact of losing one of the drives is smaller
+- remember about 3 different hardware architectures?
+
+
 - for most computers, "standard" 64-bit version of Drive Badger will be enough - however you may also need:
     - NVMe drives - to speed up exfiltration of newer computers
     - Thunderbolt drives - to speed up exfiltration of Macs (2019 and older models)
