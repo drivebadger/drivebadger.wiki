@@ -145,5 +145,5 @@ You should be able to split your target company in similar way, into buildings, 
 Remember that attack has several phases, and some of them [differ between computer models](Understanding-the-attack-phases) - understanding these phases and differences is crucial to choosing the most effective number of people involved into the attack:
 
 - the more people you have, the more parallel attack streams you can run to finish everything sooner (and reduce risk)
-- on the other hand, each another person involved, increases the overall risk
+- on the other hand, each another person involved, increases the overall risk - so in general you should rather try to reduce the attack team, than to expand it
 - depending on various details, each attack operator reaches his maximum performance, having between 2-3 and 6-8 computers to handle at the same time
