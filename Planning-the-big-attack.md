@@ -39,9 +39,12 @@ Having all this information, you can start thinking about a plan (planning is ho
 2. To exfiltrate such big number of computers, you will need many USB devices:
 
     - because you need to parallelize the whole operation - eg. each floor or building segment done simultaneously
-    - because you need to exfiltrate [both 32-bit and 64-bit](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux) computers, including Macs, possibly including the newest Mac M1 CPUs
+    - because you need to exfiltrate 3 different hardware architectures:
+        - 64-bit Intel/AMD, known as `x86_64` or `amd64` - later referred as "standard", since most hardware in use at 2021 have this architecture
+        - [32-bit Intel](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux), known as `i386`, `i586`, `i686` or `ix86` - older computers (before 2010), but also small computers with Intel Atom CPU
+        - 64-bit ARM - used in the newest Mac M1 CPUs
 
-so don't be afraid to mix many USB drive models. Also, particularly Samsung Portable SSD T5 is available in different colors:
+therefore, don't be afraid to mix many USB drive models and colors. For example, Samsung Portable SSD T5 is available in different colors:
 
 <img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
 
