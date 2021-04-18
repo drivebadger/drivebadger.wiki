@@ -85,8 +85,24 @@ Floor | Position | Hardware | Expected amount of data | Quantity
 8 | HR/Recruitment Specialist | Macbook Air, year unknown (again USB) | Moderate | 11
 8 | Payroll Specialist | Macbook Pro, Space Gray (probably models with Thunderbolt 3) | Moderate | 8
 8 | HR Director | Macbook Pro, newest M1 model (with Thunderbolt 3) | Moderate/high | 1
-7 | Administration Specialist | Windows laptop (unknown, so USB) | Moderate | 2
+7 | Administration Specialist | Windows laptop, looking quite old (USB) | Moderate | 2
 7 | CAD Engineer | Windows high-performance workstation, most probably NVMe-compatible | Very high | 14
+
+And, to keep things simple, let's say that you have 10 hours for the operation. So don't worry about the time yet. Now, let's count the required capacities:
+
+1. On 8th floor, you have:
+
+- 19 Windows/Mac laptops that can be exfiltrated using USB port, with low to moderate expected amount of data (where typical attack should take below 10 minutes per computer)
+- 1 Mac M1 with Thunderbolt 3 with moderate/high expected amount of data (where typical attack, due to Thunderbolt speed also should take below 10 minutes)
+
+2. On 7th floor, you have:
+
+- 2 old Windows laptops that can be exfiltrated using USB port, with moderate expected amount of data (where typical attack should take below 20 minutes per computer)
+- 14 high-performance workstations with NVMe support (assuming that you managed to verify exact models), with hundreds of gigabytes of expected data per computer (where typical attack even with NVMe drive should take between 0.5 and 1.5 hours per computers)
+
+
+
+
 
 You should be able to split your target company in similar way, into buildings, floors, departments, and amounts/types of interesting computers within each of them. If you can't plan something similar, it means that you don't have enough information about your target.
 
