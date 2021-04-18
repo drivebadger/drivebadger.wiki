@@ -77,6 +77,8 @@ Now, to go further, you need to:
 
 At this stage, it's useful to make a detailed capacity plan - its form (Excel list, graphical floor projection etc.) is not important, as it's only for you. The goal is to allow you to quickly update computer types and quantities per location.
 
+#### Example input data
+
 For example, let's count the required capacity for a part of fictional company, for 2 example floors:
 
 Floor | Position | Hardware | Expected amount of data | Quantity
@@ -88,7 +90,11 @@ Floor | Position | Hardware | Expected amount of data | Quantity
 7 | Administration Specialist | Windows laptop, looking quite old (USB) | Moderate | 2
 7 | CAD Engineer | Windows high-performance workstation, most probably NVMe-compatible | Very high | 14
 
-And, to keep things simple, let's say that you have 10 hours for the operation. So don't worry about the time yet. Now, let's count the required capacities:
+And, to keep things simple, let's say that you have 10 hours for the operation. So don't worry about the time yet.
+
+#### Required drives and their capacities
+
+Now, let's count the required capacities:
 
 1. On 8th floor, you have:
 
@@ -100,7 +106,7 @@ And, to keep things simple, let's say that you have 10 hours for the operation. 
 - 2 old Windows laptops that can be exfiltrated using USB port, with moderate expected amount of data (where typical attack should take below 20 minutes per computer)
 - 14 high-performance workstations with NVMe support (assuming that you managed to verify exact models), with hundreds of gigabytes of expected data per computer (where typical attack even with NVMe drive should take between 0.5 and 1.5 hours per computers)
 
-
+#### Final calculations
 
 
 
