@@ -38,6 +38,11 @@ If you did it properly, you'll be able to pull all future changes just by execut
 
 ### Final notes
 
+You can split your keys in whatever order and number of individual repositories you want - for example you can split these keys into buildings and floors, and then 
+
+
+
+
 Note that you can have multiple such files on a single drive, eg. you can have:
 
 - `/opt/drivebadger/config/bitlocker-hr/bitlocker.keys`
