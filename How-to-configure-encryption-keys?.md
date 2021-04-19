@@ -22,7 +22,15 @@ So, first of all, you need to check your list of keys and, looking at their leng
 - [`filevault.keys`](https://github.com/drivebadger/filevault-demo)
 - [`luks.keys`](https://github.com/drivebadger/luks-demo)
 
-Next, you should put these files into some Git repository. You can simply fork repositories linked above, add your keys to them, and then clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives. This way you'll be able to keep your drives in sync, just by executing `/opt/drivebadger/update.sh` script.
+Next, you should put these files into Git repositories:
+
+- create 3 or more private Git repositories (follow the structure of demo repositories linked above)
+- using `/opt/drivebadger/internal/git/key.sh` script create ssh keys named after created repositories
+- register generated public keys as deployment keys for associated repositories
+- look at the end of `/opt/drivebadger/internal/git/pull.sh` script, at first `git pull` command (with variables) - assemble the similar `git clone` commands for your repositories and clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives
+
+
+. You can simply fork repositories linked above, add your keys to them, and then clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives. This way you'll be able to keep your drives in sync, just by executing `/opt/drivebadger/update.sh` script.
 
 Note that you can have multiple such files on a single drive, eg. you can have:
 
