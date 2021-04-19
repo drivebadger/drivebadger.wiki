@@ -18,9 +18,10 @@ Currently Drive Badger supports the following drive encryption schemes:
 
 So, first of all, you need to check your list of keys and, looking at their length and structure, divide them into Bitlocker, FileVault, LUKS, and possibly other keys/passwords.
 
-Now, put all of them into proper files, into forked repositories (see the below links):
+Now, put all of them into proper files:
 
 - [`bitlocker.keys`](https://github.com/drivebadger/bitlocker-demo)
 - [`filevault.keys`](https://github.com/drivebadger/filevault-demo)
 - [`luks.keys`](https://github.com/drivebadger/luks-demo)
 
+Next, you should put these files into some Git repository. You can simply fork repositories linked above, add your keys to them, and then clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives. This way you'll be able to keep your drives in sync, just by executing `/opt/drivebadger/update.sh` script.
