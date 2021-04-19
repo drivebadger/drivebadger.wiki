@@ -38,14 +38,10 @@ If you did it properly, you'll be able to pull all future changes just by execut
 
 ### Protections against untrustworthy attack operators
 
-1. You can split your key lists into any number of individual repositories you want - for example you can split them into buildings and floors, so that attack operator assigned to floors 7 and 8 will receive Drive Badger devices with deployed only "his" keys, instead of all.
+Choosing the right people for the attack operator roles is beyond the scope of this page. However, the below advices can help you reduce impact of choosing the wrong person:
 
-2. It is wise to register separate deployment keys for each Drive Badger device - this way you will be able to "disconnect" any device from future changes in case when it falls into the wrong hands.
+1. You can split your key lists into any number of individual repositories you want - for example you can split all Bitlocker keys into separate `bitlocker.keys` files for each building and floor. This way, attack operator assigned to floors 7 and 8 will receive Drive Badger devices with deployed only "his" keys, instead of all.
 
-3. Finally, you can totally skip the deployment using Git repositories and write your own process oF deploying particular keys to particular devices.
+2. It is wise to register separate deployment keys for each Drive Badger device - this way you will be able to "disconnect" any device from future updates in case when it falls into the wrong hands.
 
-
-Note that you can have multiple such files on a single drive, eg. you can have:
-
-- `/opt/drivebadger/config/bitlocker-hr/bitlocker.keys`
-- `/opt/drivebadger/config/bitlocker-administration/bitlocker.keys`
+3. Finally, you can totally skip the deployment using Git repositories and write your own process oF deploying particular keys to particular devices - just make sure to visit [this page](Configuration-repositories) to see, what configuration files do you need, and how they should be organized.
