@@ -39,3 +39,11 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 2. Comments are NOT allowed.
 3. Duplicated rules are allowed.
 4. All rules are case sensitive.
+
+## Writing your own `*.keys` files
+
+1. Empty lines are allowed.
+2. Comments are allowed.
+3. Comments must start from `#` as the first character in line (no leading spaces allowed).
+4. All keys/passwords can be split into multiple `*.keys` files.
+5. Duplicated keys/passwords are allowed, both in the same file and across the files.
