@@ -38,7 +38,7 @@ If you did it properly, you'll be able to pull all future changes just by execut
 
 ### Protections against untrustworthy attack operators
 
-Choosing the right people for the attack operator roles is beyond the scope of this page. However, the below advices can help you reduce impact of choosing the wrong person:
+Choosing the right people for the attack operator role is beyond the scope of this page. However, the below advices can help you reduce impact of choosing the wrong person:
 
 1. You can split your key lists into any number of individual repositories you want - for example you can split all Bitlocker keys into separate `bitlocker.keys` files for each building and floor. This way, attack operator assigned to floors 7 and 8 will receive Drive Badger devices with deployed only "his" keys, instead of all.
 
