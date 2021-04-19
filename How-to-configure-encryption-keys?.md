@@ -36,8 +36,7 @@ If you did it properly, you'll be able to pull all future changes just by execut
 - if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
 - it it just prints "Already up to date." for each repository, everything is ok
 
-
-. You can simply fork repositories linked above, add your keys to them, and then clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives. This way you'll be able to keep your drives in sync, just by executing `/opt/drivebadger/update.sh` script.
+### Final notes
 
 Note that you can have multiple such files on a single drive, eg. you can have:
 
