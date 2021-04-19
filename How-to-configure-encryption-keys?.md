@@ -16,12 +16,15 @@ Currently Drive Badger supports the following drive encryption schemes:
 - [Apple FileVault](FileVault-support) - with recovery keys looking like this: `ABCD-1234-5678-90AB-CDEF-1234` and user supplied passwords
 - [LUKS](LUKS-support) - with user supplied passwords, eg. `R3c0ve4y_p@sSw0rd`
 
-So, first of all, you need to check your list of keys and, looking at their length and structure, divide them into Bitlocker, FileVault, LUKS, and possibly other keys/passwords.
-
-Now, put all of them into proper files:
+So, first of all, you need to check your list of keys and, looking at their length and structure, split them into Bitlocker, FileVault, LUKS, and possibly other keys/passwords, putting them into proper files:
 
 - [`bitlocker.keys`](https://github.com/drivebadger/bitlocker-demo)
 - [`filevault.keys`](https://github.com/drivebadger/filevault-demo)
 - [`luks.keys`](https://github.com/drivebadger/luks-demo)
 
 Next, you should put these files into some Git repository. You can simply fork repositories linked above, add your keys to them, and then clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives. This way you'll be able to keep your drives in sync, just by executing `/opt/drivebadger/update.sh` script.
+
+Note that you can have multiple such files on a single drive, eg. you can have:
+
+- `/opt/drivebadger/config/bitlocker-hr/bitlocker.keys`
+- `/opt/drivebadger/config/bitlocker-administration/bitlocker.keys`
