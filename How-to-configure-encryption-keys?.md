@@ -36,11 +36,13 @@ If you did it properly, you'll be able to pull all future changes just by execut
 - if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
 - it it just prints "Already up to date." for each repository, everything is ok
 
-### Final notes
+### Protections against untrustworthy attack operators
 
-You can split your keys in whatever order and number of individual repositories you want - for example you can split these keys into buildings and floors, and then 
+1. You can split your key lists into any number of individual repositories you want - for example you can split them into buildings and floors, so that attack operator assigned to floors 7 and 8 will receive Drive Badger devices with deployed only "his" keys, instead of all.
 
+2. It is wise to register separate deployment keys for each Drive Badger device - this way you will be able to "disconnect" any device from future changes in case when it falls into the wrong hands.
 
+3. Finally, you can totally skip the deployment using Git repositories and write your own process oF deploying particular keys to particular devices.
 
 
 Note that you can have multiple such files on a single drive, eg. you can have:
