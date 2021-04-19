@@ -29,12 +29,12 @@ Next, you should put these files into Git repositories:
 - register generated public keys as deployment keys for associated repositories
 - look at the end of `/opt/drivebadger/internal/git/pull.sh` script, at first `git pull` command (with variables):
     - assemble the similar `git clone` commands for your repositories
-    - clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives
+    - clone them into `/opt/drivebadger/config` directory on all your Drive Badger devices
 
 If you did it properly, you'll be able to pull all future changes just by executing `/opt/drivebadger/update.sh` script. You can test it now by executing it and:
 
 - if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
-- it it just prints "Already up to date." for each repository, your Drive Badger drive is ready
+- it it just prints "Already up to date." for each repository, your Drive Badger device is ready
 
 ### Protections against untrustworthy attack operators
 
@@ -42,6 +42,6 @@ Choosing the right people for the attack operator role is beyond the scope of th
 
 1. You can split your key lists into any number of individual repositories you want - for example you can split all Bitlocker keys into separate `bitlocker.keys` files for each building and floor. This way, attack operator assigned to floors 7 and 8 will receive Drive Badger devices with deployed only "his" keys, instead of all.
 
-2. It is wise to register separate deployment keys for each Drive Badger device - this way you will be able to "disconnect" any device from future updates in case when it falls into the wrong hands.
+2. It is wise to register separate Git deployment keys for each Drive Badger device - this way you will be able to "disconnect" any device from future updates in case when it falls into the wrong hands.
 
 3. Finally, you can totally skip the deployment using Git repositories and write your own process oF deploying particular keys to particular devices - just make sure to visit [this page](Configuration-repositories) to see, what configuration files do you need, and how they should be organized.
