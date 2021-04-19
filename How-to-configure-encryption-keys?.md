@@ -27,7 +27,14 @@ Next, you should put these files into Git repositories:
 - create 3 or more private Git repositories (follow the structure of demo repositories linked above)
 - using `/opt/drivebadger/internal/git/key.sh` script create ssh keys named after created repositories
 - register generated public keys as deployment keys for associated repositories
-- look at the end of `/opt/drivebadger/internal/git/pull.sh` script, at first `git pull` command (with variables) - assemble the similar `git clone` commands for your repositories and clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives
+- look at the end of `/opt/drivebadger/internal/git/pull.sh` script, at first `git pull` command (with variables):
+    - assemble the similar `git clone` commands for your repositories
+    - clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives
+
+If you did it properly, you'll be able to pull all future changes just by executing `/opt/drivebadger/update.sh` script. You can test it now: execute this command and:
+
+- if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
+- it it just prints "Already up to date." for each repository, everything is ok
 
 
 . You can simply fork repositories linked above, add your keys to them, and then clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives. This way you'll be able to keep your drives in sync, just by executing `/opt/drivebadger/update.sh` script.
