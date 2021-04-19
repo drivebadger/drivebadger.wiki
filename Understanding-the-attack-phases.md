@@ -1,5 +1,12 @@
+## TL;DR so how long the attack will take?
 
-## How long the attack will take?
+On fast computer, using one of [recommended external SSD drives](Recommended-hardware), connected to USB 3.0 port, with the amount of data typical for CEO/COO/CFO, HR/payroll specialist or average office worker, **the whole attack phase should take below 2 minutes**.
+
+But on [slow computer](LUKS-performance), and with the amount of data typical to software developer, graphics designer, CAD designer etc., it can take even over 1 hour.
+
+
+
+### work in progress
 
 It depends on:
 
@@ -9,6 +16,3 @@ It depends on:
 - amount of local data to exfiltrate
 - are there any network shares available to exfiltrate?
 
-On fast computer, with one of recommended external SSD drives, connected to USB 3.0 port, with the amount of data typical for CxO or office worker, **the whole attack phase should take below 1 minute**.
-
-On slow computer, with the same external SSD drive, but connected to USB 2.0 port, and with the amount of data typical to software developer with lots of projects in progress, the whole attack phase takes usually [between 10 and 20 minutes](LUKS-performance).
