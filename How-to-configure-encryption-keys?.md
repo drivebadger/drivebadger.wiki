@@ -16,4 +16,9 @@ Currently Drive Badger supports the following drive encryption schemes:
 - [Apple FileVault](FileVault-support) - with recovery keys looking like this: `ABCD-1234-5678-90AB-CDEF-1234` and user supplied passwords
 - [LUKS](LUKS-support) - with user supplied passwords, eg. `R3c0ve4y_p@sSw0rd`
 
-So you need to start with checking, what encryption keys do you actually have (by looking at their length and structure).
+So, first of all, you need to check your list of keys and, looking at their length and structure, divide them into Bitlocker, FileVault, LUKS, and possibly other keys/passwords. Put all of them into proper files:
+
+- `bitlocker.keys`
+- `filevault.keys`
+- [`luks.keys`](https://github.com/drivebadger/luks-demo)
+
