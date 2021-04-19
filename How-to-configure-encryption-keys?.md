@@ -31,10 +31,10 @@ Next, you should put these files into Git repositories:
     - assemble the similar `git clone` commands for your repositories
     - clone them into `/opt/drivebadger/config` directory on all your Drive Badger drives
 
-If you did it properly, you'll be able to pull all future changes just by executing `/opt/drivebadger/update.sh` script. You can test it now: execute this command and:
+If you did it properly, you'll be able to pull all future changes just by executing `/opt/drivebadger/update.sh` script. You can test it now by executing it and:
 
 - if it asks you for password, or print something like "Permission denied", then you did something wrong with deployment key(s)
-- it it just prints "Already up to date." for each repository, everything is ok
+- it it just prints "Already up to date." for each repository, your Drive Badger drive is ready
 
 ### Protections against untrustworthy attack operators
 
