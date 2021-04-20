@@ -30,18 +30,16 @@ MBR and loading GRUB menu | You should see the blue graphical Kali Linux screen 
 GRUB menu | The [blue menu screen](How-to-start%3F) will wait indefinitely for your action - you need to choose Live USB Encrypted Persistence. | 
 Configuring initial graphics mode, loading kernel and initrd, booting kernel | After you choose any option, depending on hardware type, either screen will go back to text mode, or a black frame will be opened on top of blue screen. On many [Dell](Hardware-problems-(Dell)) computers, the black frame hangs and your only option is to use Power button. | 
 Waiting for password for LUKS-encrypted persistent partition | As above, you can be asked on top of Kali Linux dragon logo, or in text console. Both ways, it will wait indefinitely for user to enter the password. | 
-PBKDF2 is executed on given password | Depending on [chosen hash algorithm, number of iterations](Installing) and CPU performance, this can take from single seconds to even a few minutes. | 
- |  | 
- |  | 
+[PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) is calculated on given password | Depending on [chosen hash algorithm, number of iterations](Installing) and CPU performance, this can take from single seconds to even a few minutes. | 
+Opening LUKS drive | It given password was invalid, skip to "Waiting for password" phase. | 
+Loading systemd, Kali Linux initial configuration |  | 
+Starting system services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode) |  | 
+Starting physical console |  | 
+Drive Badger waits 15 seconds in the background |  | 
+Drive Badger waits another 20 seconds if `Xorg` was started in the meantime (either automatically, or by user) |  | 
  |  | 
 
 
-- PBKDF2(password)
-- opening LUKS drive (on failure skip to waiting for password)
-- loading systemd
-- starting services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode)
-- starting physical console
-- Drive Badger waits 15 seconds in the background + another 20 if Xorg is running until then
 - Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
     - for encrypted partitions, each configured key/password is checked
     - it is mounted, passed through hook scripts, and rsync-ed using 340+ exclude rules
