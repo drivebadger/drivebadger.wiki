@@ -9,7 +9,7 @@ But on [slow computer](LUKS-performance), and with the amount of data typical to
 
 This page explains, how to calculate the rough time required for attack on the given computer, based on more or less detailed assumptions.
 
-As you could expect, attack speed depends mainly on computer CPU performance and external SSD drive write performance. But when you look at the details, these is a second most important factor: attack operator. And his/her reaction speed.
+As you could expect, **attack performance depends mainly on computer CPU performance and external SSD drive write performance**. But when you look at the details, these is a second most important factor: attack operator. And his/her reaction speed.
 
 
 ## Before the actual attack starts: The Boot Process
