@@ -18,10 +18,9 @@ When you run the data exfiltration attack (using either Drive Badger or any othe
 
 
 Phase | Waits for | Comment
---- | --- | ---
-*Still* | `renders` | **nicely**
-shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close - now, if you configured Outlook to purge Deleted items on shutdown, it will try to show question dialog (invisible to user at this point), and wait until   | 
- |  | 
+:--- | --- | ---
+Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you configured Outlook to purge Deleted items on shutdown, it will try to show question dialog (invisible to user at this point), and wait until   | 
+ACPI restart |  | 
  |  | 
 
 
