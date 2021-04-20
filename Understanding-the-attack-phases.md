@@ -19,7 +19,7 @@ When you run the data exfiltration attack (using either Drive Badger or any othe
 
 Phase | Waits for | Comment
 :--- | --- | ---
-Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart for 2 minutes. | 
+Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart usually by 2 minutes. | 
 ACPI computer restart |  | 
  |  | 
  |  | 
