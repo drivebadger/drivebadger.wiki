@@ -5,7 +5,7 @@ This page describes lists common problems related to Dell hardware (mostly lapto
 
 ## Dell OptiPlex USFF is not booting
 
-Some Dell OptiPlex models in USFF case (mainly with Core 2 Duo CPU, eg. OptiPlex 780 USFF) have problems with recognizing drives in pre-boot stage, when USB ports are overloaded. In effect, such computer won't start until some USB devices are disconnected.
+Some Dell OptiPlex models in USFF cases (mainly with Core 2 Duo CPU, eg. OptiPlex 780 USFF, possibly also others) have problems with recognizing drives in pre-boot stage, when USB ports are overloaded. In effect, such computer seems to freeze just before detecting drive(s) and booting - problem repeats until some USB devices are disconnected.
 
 **Solutions:**
 
