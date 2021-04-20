@@ -3,6 +3,17 @@
 This page describes lists common problems related to Dell hardware (mostly laptops and servers). Note that some problems affecting **also** Dell are more universal, and listed on [this page](Hardware-problems-(universal)).
 
 
+## Dell OptiPlex USFF is not booting
+
+Some Dell OptiPlex models in USFF case (mainly with Core 2 Duo CPU, eg. OptiPlex 780 USFF) have problems with recognizing drives in pre-boot stage, when USB ports are overloaded. In effect, such computer won't start until some USB devices are disconnected.
+
+**Solutions:**
+
+- avoid connecting unneeded devices to USFF models
+- use USB hubs with external power
+- during boot(/reboot) stage, disconnect everything except drives required to boot desired OS - if you don't want to repeat this with each reboot, try if moving connected USB devices from front panel to back helps (depending on power usage, it might be enough)
+
+
 ## Problems with 32-bit Kali Linux
 
 Some early-[UEFI](https://en.wikipedia.org/wiki/Unified_Extensible_Firmware_Interface) (2013 and older) Dell PowerEdge servers don't work properly with 32-bit version of Kali Linux.
