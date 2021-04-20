@@ -31,7 +31,7 @@ GRUB menu | The [blue menu screen](How-to-start%3F) will wait indefinitely for y
 Configuring initial graphics mode, loading kernel and initrd, booting kernel | After you choose any option, depending on hardware type, either screen will go back to text mode, or a black frame will be opened on top of blue screen. On many [Dell](Hardware-problems-(Dell)) computers, the black frame hangs and your only option is to use Power button.
 Waiting for password for LUKS-encrypted persistent partition | As above, you can be asked on top of Kali Linux dragon logo, or in text console. Both ways, it will wait indefinitely for user to enter the password.
 [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) is calculated on given password | Depending on [chosen hash algorithm, number of iterations](Installing) and CPU performance, this can take from single seconds to even a few minutes.
-Opening LUKS drive | It given password was invalid, skip to "Waiting for password" phase.
+Opening [LUKS persistent partition](LUKS-performance) | It given password was invalid, skip to "Waiting for password" phase.
 Loading systemd, Kali Linux initial configuration | 
 Starting system services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode) | 
 Starting physical console | Since now, you can use the console to run some disguise, or to show system processes and follow the attack.
