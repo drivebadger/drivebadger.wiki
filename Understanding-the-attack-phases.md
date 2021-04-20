@@ -14,13 +14,15 @@ As you could expect, **attack performance depends mainly on computer CPU perform
 
 ## Before the actual attack starts: The Boot Process
 
-For most computer users, [the boot process](https://neosmart.net/wiki/mbr-boot-process/) is a simple thing. This is mostly because most of them are using from 1 to 3 computer brands and simply don't know about all the slight differences.
+For most computer users, [the boot process](https://neosmart.net/wiki/mbr-boot-process/) is a simple thing. This is mostly because most users are using from 1 to 3 computer brands and simply aren't aware of all small but annoying differences in the boot process between brands.
 
-When you work on a single computer, you are used to its strange behaviors - eg.:
+When you work on a single computer, you are used to its strange behaviors, and **you no longer find them strange** - eg.:
 - if you use [Lenovo laptop with "Novo Button"](Hardware-problems-(Lenovo)#i-cant-get-into-bios-setup-or-boot-menu-on-lenovo-laptop), you probably know, that going go UEFI setup requires just pushing it instead of Power button
 - if you use [MSI gaming laptop](Hardware-problems-(MSI)#drive-badger-works-very-slow-or-doesnt-start-at-all-being-stuck-at), you probably know, that some USB ports can be used to boot other OS, while others not
 
-All such behaviors are at least "non-standard". In fact, almost all hardware vendors have their own non-standard behaviors. And someone who always used only HP laptops, will have to spend some time, until he finds out the cause of some problem. That unfortunately affects also Drive Badger - so **the below table explains the whole boot process, with possible non-standard behaviors - so attack operator don't have to be an expect in computer hardware**.
+All such behaviors are at least "non-standard". In fact, almost all hardware vendors have their own non-standard behaviors. And someone who always used only HP laptops, will have to spend some time, until he finds out, how to enter boot menu on Lenovo Ideapad laptop.
+
+That unfortunately affects also Drive Badger - so **the below table explains the whole boot process, with possible non-standard behaviors - so attack operator don't have to be an expect in computer hardware**.
 
 Phase | Waits for
 :--- | ---
