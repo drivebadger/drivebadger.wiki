@@ -37,10 +37,11 @@ Automatic hardware shutdown or reboot relies on receiving proper ACPI events fro
 - OS don't have proper drivers installed
 - OS runs in ACPI-disabled mode (Windows "safe boot", Linux "acpi=off")
 - Windows Update is installing updates that require reboot, and there was no reboot since last Intel drivers update
+- Windows Update has just installed some specific update that breaks ACPI until reboot (this mostly affects very recent hardware - but not always)
 
 **Solutions:**
 
-- if this happens from time to time and always during upgrade, you can't do anything else except manually pushing Power button to force cold reboot
+- if this happens from time to time and mostly after installing updates, you can't do anything else except manually pushing Power button to force hardware shutdown, and again to power on again
 - if this happens each shutdown/reboot, try to reinstall all Intel drivers
 - if reinstalling drivers didn't help, this may be a hardware failure
 
