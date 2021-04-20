@@ -12,7 +12,7 @@ This page explains, how to calculate the rough time required for attack on the g
 As you could expect, attack speed depends mainly on computer CPU performance and external SSD drive write performance. But when you look at the details, these is a second most important factor: attack operator. And his/her reaction speed.
 
 
-## Attack phases
+## Before the actual attack starts
 
 When you run the data exfiltration attack (using either Drive Badger or any other tool/ad-hoc script), there are several phases - it important to be aware, that **each phase can stuck and stop the attack**.
 
@@ -41,6 +41,7 @@ Drive Badger starts processing partition UUID list (**the actual attack begins**
 Attack finishes, when last related task finishes (there is nothing waiting and notifying, you have to check manually) | Physical console still works, you can shutdown the computer or continue working on Kali Linux.
 
 
+## Attack performance factors
 
 
 - Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
