@@ -14,7 +14,7 @@ As you could expect, attack speed depends mainly on computer CPU performance and
 
 ## Before the actual attack starts: The Boot Process
 
-For most computer users, the boot process is a simple thing. This is mostly because most of them are using from 1 to 3 computer brands and simply don't know about all the slight differences.
+For most computer users, [the boot process](https://neosmart.net/wiki/mbr-boot-process/) is a simple thing. This is mostly because most of them are using from 1 to 3 computer brands and simply don't know about all the slight differences.
 
 When you work on a single computer, you are used to its strange behaviors - eg.:
 - if you use [Lenovo laptop with "Novo Button"](Hardware-problems-(Lenovo)#i-cant-get-into-bios-setup-or-boot-menu-on-lenovo-laptop), you probably know, that going go UEFI setup requires just pushing it instead of Power button
