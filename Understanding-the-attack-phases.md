@@ -24,14 +24,14 @@ ACPI computer restart | Usually happens without any problems, but [sometimes ACP
 BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, server management card etc.) |  | 
 Detecting RAID/storage configuration |  | 
 Detecting DHCP servers / PXE boot by network interface | This can take up to several minutes, if LAN cable is connected, and no DHCP server responds (despite of the reason). Usually you can skip that by pressing Esc, when you see messages about DHCP/PXE. | 
- |  | 
+Entering boot menu | Shows only if you pressed F9/F11/F12/F10/F8/F2/Del key during previous phases (except [Lenovo](Hardware-problems-(Lenovo)), where it is different). | 
+Boot menu | Shows devices available to boot from. If you don't see your Drive Badger device here, first try to use different USB port (on [MSI](Hardware-problems-(MSI))), then go to BIOS/UEFI settings and disable Boot mode to Legacy. | 
+MBR and loading GRUB menu | After Boot menu stage, you should see the blue graphical Kali Linux screen with a list of boot modes. | 
  |  | 
  |  | 
 
 
 
-- 
-- MBR and loading GRUB menu
 - GRUB - waiting for user decision
 - configuring initial graphics mode, loading kernel and initrd, booting kernel
 - waiting for password for LUKS-encrypted persistent partition
