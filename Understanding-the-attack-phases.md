@@ -33,19 +33,21 @@ Waiting for password for LUKS-encrypted persistent partition | As above, you can
 [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) is calculated on given password | Depending on [chosen hash algorithm, number of iterations](Installing) and CPU performance, this can take from single seconds to even a few minutes. | 
 Opening LUKS drive | It given password was invalid, skip to "Waiting for password" phase. | 
 Loading systemd, Kali Linux initial configuration |  | 
-Starting system services, including\n- detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode) |  | 
+Starting system services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode) |  | 
 Starting physical console |  | 
 Drive Badger waits 15 seconds in the background |  | 
 Drive Badger waits another 20 seconds if `Xorg` was started in the meantime (either automatically, or by user) |  | 
- |  | 
+Drive Badger starts processing partition UUID list (**the actual attack begins**) |  | 
+Attack finishes, when last related task finishes (there is nothing waiting and notifying, you have to check manually) |  | 
+Physical console still works, you can shutdown the computer or continue working on Kali Linux |  | 
+
+
 
 
 - Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
     - for encrypted partitions, each configured key/password is checked
     - it is mounted, passed through hook scripts, and rsync-ed using 340+ exclude rules
     - rsync works synchronically (partition by partition), but hooks can create additional background tasks
-- attack finishes, when last related task finishes (there is nothing waiting and notifying, user has to check himself)
-- physical console still works, user can shutdown the computer or continue working on Kali Linux
 
 
 
