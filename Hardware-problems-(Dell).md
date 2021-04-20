@@ -9,7 +9,7 @@ Some Dell OptiPlex models in USFF case (mainly with Core 2 Duo CPU, eg. OptiPlex
 
 **Solutions:**
 
-- avoid connecting unneeded USB devices to USFF models (printers, scanners, LED lamps, fans, phone charge cables - whatever can be connected somewhere else)
+- avoid connecting unneeded USB devices to USFF models (especially power-only devices eg. LED lamps, fans, phone charge cables etc., that can be connected to external USB charger)
 - use USB hubs with external power
 - avoid using USB ports on front panel - these are much more sensitive to overload than ports in the back
 - if all above solutions are not enough, then:
