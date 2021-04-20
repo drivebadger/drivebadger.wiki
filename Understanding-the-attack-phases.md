@@ -30,7 +30,7 @@ MBR and loading GRUB menu | You should see the blue graphical Kali Linux screen 
 GRUB menu | The [blue menu screen](How-to-start%3F) will wait indefinitely for your action - you need to choose Live USB Encrypted Persistence. | 
 Configuring initial graphics mode, loading kernel and initrd, booting kernel | After you choose any option, depending on hardware type, either screen will go back to text mode, or a black frame will be opened on top of blue screen. On many [Dell](Hardware-problems-(Dell)) computers, the black frame hangs and your only option is to use Power button. | 
 Waiting for password for LUKS-encrypted persistent partition | As above, you can be asked on top of Kali Linux dragon logo, or in text console. Both ways, it will wait indefinitely for user to enter the password. | 
-PBKDF2 is executed on given password | Depending on chosen hash method, number of iteration and CPU performance, this can take from single seconds to even a few minutes. | 
+PBKDF2 is executed on given password | Depending on [chosen hash algorithm, number of iterations](Installing) and CPU performance, this can take from single seconds to even a few minutes. | 
  |  | 
  |  | 
  |  | 
