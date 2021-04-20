@@ -14,11 +14,13 @@ As you could expect, attack speed depends mainly on computer CPU performance and
 
 ## Before the actual attack starts: The Boot Process
 
-For most computer users, the boot process is a simple thing. This is mostly because most users are using from 1 to 3 computer brands and simply don't know about all the slight differences.
+For most computer users, the boot process is a simple thing. This is mostly because most of them are using from 1 to 3 computer brands and simply don't know about all the slight differences.
 
+When you work on a single computer, you are used to its strange behaviors - eg.:
+- if you use [Lenovo laptop with "Novo Button"](Hardware-problems-(Lenovo)#i-cant-get-into-bios-setup-or-boot-menu-on-lenovo-laptop), you probably know, that going go UEFI setup requires pushing it
+- if you use [MSI gaming laptop](Hardware-problems-(MSI)#drive-badger-works-very-slow-or-doesnt-start-at-all-being-stuck-at), you probably know, that some USB ports can be used to boot other OS, while others not
 
-When you run the data exfiltration attack (using either Drive Badger or any other tool/ad-hoc script), there are several phases - it important to be aware, that **each phase can stuck and stop the attack**.
-
+In fact, all such behaviors are at least "non-standard". And someone who always used only HP laptops, will have to spend some time, until he finds out the cause of some problem. That unfortunately affects also Drive Badger - so **the below table explains the whole boot process, with possible non-standard behaviors - so attack operator don't have to be an expect in computer hardware**.
 
 Phase | Waits for
 :--- | ---
