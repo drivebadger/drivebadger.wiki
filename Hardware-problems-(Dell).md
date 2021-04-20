@@ -11,8 +11,10 @@ Some Dell OptiPlex models in USFF case (mainly with Core 2 Duo CPU, eg. OptiPlex
 
 - avoid connecting unneeded devices to USFF models
 - use USB hubs with external power
-- during boot(/reboot) stage, disconnect everything except drives required to boot desired OS (eg. keyboard and mouse)
-    - if you don't want to repeat this with each reboot, try if moving connected USB devices from front panel to back helps (depending on power usage, it might be enough)
+- avoid using USB ports on front panel - these are much more sensitive to overload than ports in the back
+- if all above solutions are not enough, then:
+    - during each boot, disconnect everything except drives required to boot desired OS (eg. keyboard and mouse), and connect them again once you see that Windows is booting
+    - consider replacing capacitors in power section of your motherboard (or replacing the whole machine with something newer and much more power-efficient)
 
 
 ## Problems with 32-bit Kali Linux
