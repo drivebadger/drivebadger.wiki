@@ -38,8 +38,7 @@ Starting physical console | Since now, you can use the console to run some disgu
 Drive Badger waits 15 seconds in the background | Wait for possible DHCP network configuration. | 
 Drive Badger waits another 20 seconds if `Xorg` was started in the meantime (either automatically, or by user) | Let's give the graphical interface additional 20 seconds to load everything smoothly. | 
 Drive Badger starts processing partition UUID list (**the actual attack begins**) |  | 
-Attack finishes, when last related task finishes (there is nothing waiting and notifying, you have to check manually) |  | 
-Physical console still works, you can shutdown the computer or continue working on Kali Linux |  | 
+Attack finishes, when last related task finishes (there is nothing waiting and notifying, you have to check manually) | Physical console still works, you can shutdown the computer or continue working on Kali Linux. | 
 
 
 
