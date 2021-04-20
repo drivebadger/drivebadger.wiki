@@ -27,7 +27,7 @@ That unfortunately affects also Drive Badger - so **the below table explains the
 Phase | Waits for
 :--- | ---
 Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart usually by 2 minutes.
-ACPI computer restart | Usually happens without any problems, but [sometimes ACPI fails](Hardware-problems-(universal)#my-computer-stops-indefinitely-just-before-shutdownreboot) - just be ready to manually push Power button.
+ACPI computer restart | Usually happens without any problems, but [sometimes ACPI fails](Hardware-problems-(universal)#my-computer-freezes-just-before-shutdownreboot) - just be ready to manually push Power button.
 BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, server management card etc.) | 
 Detecting RAID/storage configuration | 
 Detecting DHCP servers / PXE boot by network interface | This can take up to several minutes, if LAN cable is connected, and no DHCP server responds (despite of the reason). Usually you can skip that by pressing Esc, when you see messages about DHCP/PXE.
