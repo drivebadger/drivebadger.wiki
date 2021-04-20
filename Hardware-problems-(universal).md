@@ -30,6 +30,20 @@ These models have USB 3.0 ports, but without booting functionality:
 **Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
 
 
+## Computer is stuck just before shutdown/reboot phase
+
+Automatic hardware shutdown or reboot relies on receiving proper ACPI events from the operating system. This may not happen, if:
+
+- OS don't have proper drivers installed
+- in some circumstances, OS is upgrading drivers
+
+**Solutions:**
+
+- if this happens from time to time and always during upgrade, you can't do anything else except manually pushing Power button to force cold reboot
+- if this happens each shutdown/reboot, try to reinstall all Intel drivers
+- if reinstalling drivers didn't help, this may be a hardware failure
+
+
 ## Kali Linux shows black screen instead of booting
 
 This is a very common problem, affecting computers with certain graphics cards: **the whole screen is black** and there is no blue boot menu.
