@@ -50,12 +50,14 @@ Attack finishes, when last related task finishes (there is nothing waiting and n
 
 ## Attack performance factors
 
-As you see, nearly all the above table is related to events that happen before the actual attack:
+As you see, nearly all the above table is related to events that happen **before** the actual attack:
 
-- some of them can delay the attack, Windows needs to close the background programs, maybe even install updates
-- others will stop the attack permanently, until the operator will do something (mainly: enter the password to encrypted persistent partition)
+- some of them can delay the attack (Windows needs to close the background programs, maybe even install updates etc.)
+- others will stop the attack permanently, until the operator will react (eg. by entering the password to encrypted persistent partition)
 
-Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky and your victim will have the easy hardware, you will pass through all this table in just seconds. Otherwise (eg. Lenovo Ideapad laptops, various Dell laptops and servers etc.), you can spend hours fighting strange problems with certain problems.
+Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky enough and your victim will have the easy hardware, you will pass through the boot process literally in seconds. Otherwise, you can spend even hours fighting strange problems with certain hardware.
+
+However **on most hardware, booting Drive Badger should not exceed** 15 minutes (between shutting down Windows and starting services on Kali Linux).
 
 
 
@@ -77,12 +79,3 @@ The general performance of the attack itself depends on:
 - amount of local data to exfiltrate
 - are there any network shares available to exfiltrate?
 
-
-
-# Basic conditions
-
-
-
-
-
-It depends on:
