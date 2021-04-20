@@ -43,6 +43,16 @@ Attack finishes, when last related task finishes (there is nothing waiting and n
 
 ## Attack performance factors
 
+As you see, nearly all the above table is related to events that happen before the actual attack:
+
+- some of them can delay the attack, Windows needs to close the background programs, maybe even install updates
+- others will stop the attack permanently, until the operator will do something (mainly: enter the password to encrypted persistent partition)
+
+Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky and your victim will have the easy hardware, you will pass through all this table in just seconds. Otherwise (eg. Lenovo Ideapad laptops, various Dell laptops and servers etc.), you can spend hours fighting strange problems with certain problems.
+
+
+
+
 
 - Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
     - for encrypted partitions, each configured key/password is checked
@@ -68,30 +78,4 @@ The general performance of the attack itself depends on:
 
 
 
-### work in progress
-
 It depends on:
-
-
-
-# Stages
-
-- BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, sound card, server management interfaces etc.)
-- detecting RAID/storage configuration
-- detecting DHCP servers / PXE boot by network interface
-- MBR and loading GRUB menu
-- GRUB - waiting for user decision
-- configuring initial graphics mode, loading kernel and initrd, booting kernel
-- waiting for password for LUKS-encrypted persistent partition
-- PBKDF2(password)
-- opening LUKS drive (on failure skip to waiting for password)
-- loading systemd
-- starting services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode)
-- starting physical console
-- Drive Badger waits 15 seconds in the background + another 20 if Xorg is running until then
-- Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
-    - for encrypted partitions, each configured key/password is checked
-    - it is mounted, passed through hook scripts, and rsync-ed using 340+ exclude rules
-    - rsync works synchronically (partition by partition), but hooks can create additional background tasks
-- attack finishes, when last related task finishes (there is nothing waiting and notifying, user has to check himself)
-- physical console still works, user can shutdown the computer or continue working on Kali Linux
