@@ -43,7 +43,7 @@ Automatic hardware shutdown or reboot relies on receiving proper ACPI events fro
 
 - if this happens from time to time and mostly after installing updates, you can't do anything else except manually pushing Power button to force hardware shutdown, and again to power on again
 - if this happens each shutdown/reboot, try to reinstall all Intel drivers
-- if reinstalling drivers didn't help, this may be a hardware failure, or conflict with some other driver - you can check it by trying to move the OS drive to a different computer (with different graphics card etc.)
+- if reinstalling drivers didn't help, this may be a hardware failure, or conflict with some other driver - you can check it by trying to move the OS drive to a different computer (with different CPU/motherboard, graphics card etc.)
 
 
 ## Kali Linux shows black screen instead of booting
