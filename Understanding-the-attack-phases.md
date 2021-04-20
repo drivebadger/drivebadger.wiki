@@ -34,9 +34,9 @@ Waiting for password for LUKS-encrypted persistent partition | As above, you can
 Opening LUKS drive | It given password was invalid, skip to "Waiting for password" phase. | 
 Loading systemd, Kali Linux initial configuration |  | 
 Starting system services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode) |  | 
-Starting physical console |  | 
-Drive Badger waits 15 seconds in the background |  | 
-Drive Badger waits another 20 seconds if `Xorg` was started in the meantime (either automatically, or by user) |  | 
+Starting physical console | Since now, you can use the console to run some disguise, or to show system processes and follow the attack. | 
+Drive Badger waits 15 seconds in the background | Wait for possible DHCP network configuration. | 
+Drive Badger waits another 20 seconds if `Xorg` was started in the meantime (either automatically, or by user) | Let's give the graphical interface additional 20 seconds to load everything smoothly. | 
 Drive Badger starts processing partition UUID list (**the actual attack begins**) |  | 
 Attack finishes, when last related task finishes (there is nothing waiting and notifying, you have to check manually) |  | 
 Physical console still works, you can shutdown the computer or continue working on Kali Linux |  | 
