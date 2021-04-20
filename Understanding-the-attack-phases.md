@@ -16,7 +16,17 @@ As you could expect, attack speed depends mainly on computer CPU performance and
 
 When you run the data exfiltration attack (using either Drive Badger or any other tool/ad-hoc script), there are several phases - it important to be aware, that **each phase can stuck and stop the attack**.
 
-- shutting down the installed operating system
+
+Phase | Waits for | Comment
+--- | --- | ---
+*Still* | `renders` | **nicely**
+shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close - now, if you configured Outlook to purge Deleted items on shutdown, it will try to show question dialog (invisible to user at this point), and wait until   | 
+ |  | 
+ |  | 
+
+
+
+- 
 - BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, sound card, server management interfaces etc.)
 - detecting RAID/storage configuration
 - detecting DHCP servers / PXE boot by network interface
