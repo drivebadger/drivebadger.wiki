@@ -26,17 +26,16 @@ Detecting RAID/storage configuration |  |
 Detecting DHCP servers / PXE boot by network interface | This can take up to several minutes, if LAN cable is connected, and no DHCP server responds (despite of the reason). Usually you can skip that by pressing Esc, when you see messages about DHCP/PXE. | 
 Entering boot menu | Shows only if you pressed F9/F11/F12/F10/F8/F2/Del key during previous phases (except [Lenovo](Hardware-problems-(Lenovo)), where it is different). | 
 Boot menu | Shows devices available to boot from. If you don't see your Drive Badger device here, first try to use different USB port (on [MSI](Hardware-problems-(MSI))), then go to BIOS/UEFI settings and disable Boot mode to Legacy. | 
-MBR and loading GRUB menu | You should see the [blue graphical Kali Linux screen](How-to-start%3F) with a list of boot modes. Sometimes you can get a [black screen](Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting), or text screen with just 1 line starting from `SYSLINUX`. Try changing graphics related settings in BIOS/UEFI. | 
-GRUB menu | The blue menu screen will wait indefinitely for your action - you need to choose Live USB Encrypted Persistence. | 
+MBR and loading GRUB menu | You should see the blue graphical Kali Linux screen with a list of boot modes. Sometimes you can get a [black screen](Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting), or text screen with just 1 line starting from `SYSLINUX`. Try changing graphics related settings in BIOS/UEFI. | 
+GRUB menu | The [blue menu screen](How-to-start%3F) will wait indefinitely for your action - you need to choose Live USB Encrypted Persistence. | 
+Configuring initial graphics mode, loading kernel and initrd, booting kernel | After you choose any option, depending on hardware type, either screen will go back to text mode, or a black frame will be opened on top of blue screen. On many [Dell](Hardware-problems-(Dell)) computers, the black frame hangs and your only option is to use Power button. | 
+Waiting for password for LUKS-encrypted persistent partition | As above, you can be asked on top of Kali Linux dragon logo, or in text console. Both ways, it will wait indefinitely for user to enter the password. | 
+PBKDF2 is executed on given password | Depending on chosen hash method, number of iteration and CPU performance, this can take from single seconds to even a few minutes. | 
  |  | 
  |  | 
  |  | 
 
 
-
-
-- configuring initial graphics mode, loading kernel and initrd, booting kernel
-- waiting for password for LUKS-encrypted persistent partition
 - PBKDF2(password)
 - opening LUKS drive (on failure skip to waiting for password)
 - loading systemd
