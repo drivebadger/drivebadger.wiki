@@ -33,7 +33,7 @@ Waiting for password for LUKS-encrypted persistent partition | As above, you can
 [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) is calculated on given password | Depending on [chosen hash algorithm, number of iterations](Installing) and CPU performance, this can take from single seconds to even a few minutes. | 
 Opening LUKS drive | It given password was invalid, skip to "Waiting for password" phase. | 
 Loading systemd, Kali Linux initial configuration |  | 
-Starting system services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode) |  | 
+Starting system services, including\n- detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode) |  | 
 Starting physical console |  | 
 Drive Badger waits 15 seconds in the background |  | 
 Drive Badger waits another 20 seconds if `Xorg` was started in the meantime (either automatically, or by user) |  | 
