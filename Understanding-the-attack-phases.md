@@ -57,11 +57,11 @@ As you see, nearly all the above table is related to events that happen **before
 
 Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky enough and your victim will have the easy hardware, you will pass through the boot process literally in seconds. Otherwise, you can spend even hours fighting strange problems with certain hardware.
 
-However **on most hardware, booting Drive Badger should not exceed** 15 minutes (between shutting down Windows and starting services on Kali Linux).
+However **on most hardware, booting Drive Badger should not exceed 15 minutes** (between shutting down Windows and starting services on Kali Linux) per computer, and this time should drastically decrease with each .
 
 
 
-
+# work in progress
 
 - Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
     - for encrypted partitions, each configured key/password is checked
