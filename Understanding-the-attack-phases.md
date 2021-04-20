@@ -1,8 +1,56 @@
-## TL;DR so how long the attack will take?
+# TL;DR so how long the attack will take?
 
 On fast computer, using one of [recommended external SSD drives](Recommended-hardware), connected to USB 3.0 port, with the amount of data typical for CEO/COO/CFO, HR/payroll specialist or average office worker, **the whole attack phase should take below 2 minutes**.
 
 But on [slow computer](LUKS-performance), and with the amount of data typical to software developer, graphics designer, CAD designer etc., it can take even over 1 hour.
+
+
+# Overview
+
+This page explains, how to calculate the rough time required for attack on the given computer, based on more or less detailed assumptions.
+
+As you could expect, attack speed depends mainly on computer CPU performance and external SSD drive write performance. But when you look at the details, these is a second most important factor: attack operator. And his/her reaction speed.
+
+
+## Attack phases
+
+- shutting down the installed operating system
+- BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, sound card, server management interfaces etc.)
+- detecting RAID/storage configuration
+- detecting DHCP servers / PXE boot by network interface
+- MBR and loading GRUB menu
+- GRUB - waiting for user decision
+- configuring initial graphics mode, loading kernel and initrd, booting kernel
+- waiting for password for LUKS-encrypted persistent partition
+- PBKDF2(password)
+- opening LUKS drive (on failure skip to waiting for password)
+- loading systemd
+- starting services, including detecting hardware by systemd+udevd, system-level DHCP client and Drive Badger (in background-waiting mode)
+- starting physical console
+- Drive Badger waits 15 seconds in the background + another 20 if Xorg is running until then
+- Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
+    - for encrypted partitions, each configured key/password is checked
+    - it is mounted, passed through hook scripts, and rsync-ed using 340+ exclude rules
+    - rsync works synchronically (partition by partition), but hooks can create additional background tasks
+- attack finishes, when last related task finishes (there is nothing waiting and notifying, user has to check himself)
+- physical console still works, user can shutdown the computer or continue working on Kali Linux
+
+
+
+
+The general performance of the attack itself depends on:
+
+- fast vs slow computer (in general)
+- [USB 3.0 vs 2.0 port](Hardware-problems-(universal))
+- [external SSD drive vs slower pen drive](Recommended-hardware)
+- amount of local data to exfiltrate
+- are there any network shares available to exfiltrate?
+
+
+
+# Basic conditions
+
+
 
 
 
@@ -10,11 +58,6 @@ But on [slow computer](LUKS-performance), and with the amount of data typical to
 
 It depends on:
 
-- fast vs slow computer (in general)
-- [USB 3.0 vs 2.0 port](Hardware-problems-(universal))
-- [external SSD drive vs slower pen drive](Recommended-hardware)
-- amount of local data to exfiltrate
-- are there any network shares available to exfiltrate?
 
 
 # Stages
