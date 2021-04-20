@@ -30,7 +30,7 @@ These models have USB 3.0 ports, but without booting functionality:
 **Solution:** boot Drive Badger from USB 2.0 port. Make sure that you use [UASP-enabled USB device](Recommended-hardware), otherwise data transfer will be very slow.
 
 
-## My computer stops indefinitely just before shutdown/reboot
+## My computer freezes just before shutdown/reboot
 
 Automatic hardware shutdown or reboot relies on receiving proper ACPI events from the operating system. This may fail, if:
 
