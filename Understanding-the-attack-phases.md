@@ -22,7 +22,7 @@ When you work on a single computer, you are used to its strange behaviors, and *
 
 All such behaviors are at least "non-standard". In fact, almost all hardware vendors have their own non-standard behaviors. And someone who always used only HP laptops, will have to spend some time, until he finds out, how to enter boot menu on Lenovo Ideapad laptop.
 
-That unfortunately affects also Drive Badger - so **the below table explains the whole boot process, with possible non-standard behaviors - so attack operator don't have to be an expect in computer hardware**.
+That unfortunately affects also Drive Badger - so **the below table explains the whole boot process, with possible non-standard behaviors - so attack operator no longer needs to be an expect in computer hardware**.
 
 Phase | Waits for
 :--- | ---
