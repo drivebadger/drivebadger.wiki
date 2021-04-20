@@ -14,6 +14,8 @@ As you could expect, attack speed depends mainly on computer CPU performance and
 
 ## Attack phases
 
+When you run the data exfiltration attack (using either Drive Badger or any other tool/ad-hoc script), there are several phases - it important to be aware, that **each phase can stuck and stop the attack**.
+
 - shutting down the installed operating system
 - BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, sound card, server management interfaces etc.)
 - detecting RAID/storage configuration
