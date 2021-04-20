@@ -32,10 +32,11 @@ These models have USB 3.0 ports, but without booting functionality:
 
 ## My computer stops indefinitely just before shutdown/reboot
 
-Automatic hardware shutdown or reboot relies on receiving proper ACPI events from the operating system. This may not happen, if:
+Automatic hardware shutdown or reboot relies on receiving proper ACPI events from the operating system. This may fail, if:
 
 - OS don't have proper drivers installed
-- in some circumstances, OS is upgrading drivers
+- OS runs in ACPI-disabled mode (Windows "safe boot", Linux "acpi=off")
+- Windows Update is installing updates that require reboot, and there was no reboot since last Intel drivers update
 
 **Solutions:**
 
