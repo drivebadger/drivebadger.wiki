@@ -91,14 +91,7 @@ Drive Badger was written to be readable and easy to understand in the first plac
 
 4. In a second pass, Drive Badger looks for partitions without UUID: unformatted or possibly encrypted by Bitlocker. Such partitions are processed like UUID-ones, just in another stage.
 
-### Hooks:
+### Differences between `rsync` and hooks:
 
-# work in progress
-
-- Drive Badger starts processing partition UUID list (the actual attack begins) - for each partition:
-    - for encrypted partitions, each configured key/password is checked
-    - it is mounted, passed through hook scripts, and rsync-ed using 340+ exclude rules
-    - rsync works synchronically (partition by partition), but hooks can create additional background tasks
-
-
-
+- `rsync` works synchronically, copying one partition at a time
+- hooks are also executed synchronically, just before `rsync`, but create additional background tasks (that work parallel to `rsync`)
