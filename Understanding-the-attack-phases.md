@@ -101,5 +101,5 @@ Drive Badger was written to be readable and easy to understand in the first plac
 
 - decrypting [LUKS password to persistent partition](LUKS-performance)
 - scanning encrypted partitions for a valid key (especially for [LUKS](LUKS-support)) - the more possible keys are loaded, the longer they will be scanned
-- rsync from local drives/partitions
-- rsync from network shares / FTP
+- `rsync` from local drives/partitions
+- `rsync` from network shares / FTP
