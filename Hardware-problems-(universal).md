@@ -35,7 +35,7 @@ These models have USB 3.0 ports, but without booting functionality:
 Automatic hardware shutdown or reboot relies on receiving proper ACPI events from the operating system. This may fail, if:
 
 - OS don't have proper drivers installed
-- OS runs in ACPI-disabled mode (Windows "safe boot", Linux "acpi=off")
+- OS runs in ACPI-disabled mode (Linux "acpi=off" - used eg. to avoid problems with Noveau Xorg driver on computers with Nvidia+Intel dual graphics)
 - Windows Update is installing updates that require reboot, and there was no reboot since last Intel drivers update
 - Windows Update has just installed some specific update that breaks ACPI until reboot (this mostly affects very recent hardware - but not always)
 
