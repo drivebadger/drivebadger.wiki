@@ -95,3 +95,15 @@ Drive Badger was written to be readable and easy to understand in the first plac
 
 - `rsync` works synchronically, copying one partition at a time
 - hooks are also executed synchronically, just before `rsync` for each partition, but are expected to create additional tasks in the background (that will work parallel to `rsync`)
+
+
+## Most time-consuming phases
+
+- decrypting [LUKS password to persistent partition](LUKS-performance)
+- scanning encrypted partitions for a valid key (especially for [LUKS](LUKS-support))
+- rsync from local drives/partitions
+- rsync from network shares / FTP
+
+
+## Phases waiting for user
+
