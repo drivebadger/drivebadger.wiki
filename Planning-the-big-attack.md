@@ -42,7 +42,7 @@ Kali Linux version | USB 3.x | NVMe | Thunderbolt 3
 --- | --- | --- | ---
 64-bit | **this configuration typically handles 80-95% computers** | to speed up the exfiltration process on NVMe-compatible computers with lots of data (**optional**) | to speed up the exfiltration process on older Macs (2016-2020, **optional**)
 32-bit | only as a backup for old/small computers with 32-bit CPU |  | 
-ARM64 |  |  | only for [Mac M1](https://www.apple.com/mac/m1/) computers
+ARM64 |  |  | only for [Mac M1](https://www.tomsguide.com/reviews/macbook-pro-m1) computers
 
 ## Think about personal security, avoid leaving traces
 
