@@ -70,16 +70,28 @@ The other performance factors of the attack are much more linear:
 
 ## Phases of the actual attack
 
-Drive Badger was written to be readable and easy to understood in the first place. That's why:
+Drive Badger was written to be readable and easy to understand in the first place:
 
 - it was written almost entirely in Unix Shell
-- the whole main logic is contained in just 1 script: [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh)
+- the whole main logic is just ~120 lines in 1 script: [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh)
 - all operations called from this script are moved to separate scripts, which wrap all possible complications
 
+### How exactly it works:
 
+1. Drive Badger recognizes, where to save the exfiltrated data, and which drives/partitions to skip.
 
+2. It gets the list of partition UUIDs (from `/dev/disk/by-uuid` directory - so it relies entirely on work done by `systemd`+`udev`).
 
+3. Each partition is:
 
+- [decrypted](Encryption-support) (if needed and if the proper key is found)
+- mounted
+- [processed by hooks](Hook-repositories)
+- exfiltrated using `rsync` program with a set of [exclusion rules](Configuration-repositories)
+
+4. In a second pass, Drive Badger looks for partitions without UUID: unformatted or possibly encrypted by Bitlocker. Such partitions are processed like UUID-ones, just in another stage.
+
+### Hooks:
 
 # work in progress
 
