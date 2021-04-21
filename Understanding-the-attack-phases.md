@@ -59,6 +59,15 @@ Also, various hardware can be easier or harder to get into boot menu and run Dri
 
 However **on most hardware, booting Drive Badger should not exceed 15 minutes** (between shutting down Windows and starting services on Kali Linux) per computer, and this time should drastically decrease with each computer of the same brand and similar model.
 
+The other performance factors of the attack are much more linear:
+
+- fast vs slow computer (in general)
+- [USB 3.0 vs 2.0 port](Hardware-problems-(universal)#problems-with-booting-from-usb-30-port)
+- [external SSD drive vs slower pen drive](Recommended-hardware)
+- amount of local data to exfiltrate
+- are there any network shares available to exfiltrate?
+
+
 
 
 # work in progress
@@ -69,13 +78,4 @@ However **on most hardware, booting Drive Badger should not exceed 15 minutes** 
     - rsync works synchronically (partition by partition), but hooks can create additional background tasks
 
 
-
-
-The general performance of the attack itself depends on:
-
-- fast vs slow computer (in general)
-- [USB 3.0 vs 2.0 port](Hardware-problems-(universal))
-- [external SSD drive vs slower pen drive](Recommended-hardware)
-- amount of local data to exfiltrate
-- are there any network shares available to exfiltrate?
 
