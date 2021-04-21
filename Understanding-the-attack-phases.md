@@ -26,7 +26,7 @@ That unfortunately affects also Drive Badger - so **the below table explains the
 
 Phase | Waits for
 :--- | ---
-Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart usually by 2 minutes.
+Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart by up to 2 minutes.
 ACPI computer restart | Mostly happens without any problems, but [sometimes ACPI fails](Hardware-problems-(universal)#my-computer-freezes-just-before-shutdownreboot), especially when Windows Update was in progress of applying updates - just be ready to manually push Power button.
 BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, server management card etc.) | 
 Detecting RAID/storage configuration | 
@@ -55,9 +55,9 @@ As you see, nearly all the above table is related to events that happen **before
 - some of them can delay the attack (Windows needs to close the background programs, maybe even install updates etc.)
 - others will stop the attack permanently, until the operator will react (eg. by entering the password to encrypted persistent partition)
 
-Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky enough and your victim will have the easy hardware, you will pass through the boot process literally in seconds. Otherwise, you can spend even hours fighting strange problems with certain hardware.
+Also, various hardware can be easier or harder to get into boot menu and run Drive Badger. If you're lucky enough and your victim will have the easy hardware, you will go through the boot process literally in seconds. Otherwise, you can spend even hours fighting strange problems with certain hardware.
 
-However **on most hardware, booting Drive Badger should not exceed 15 minutes** (between shutting down Windows and starting services on Kali Linux) per computer, and this time should drastically decrease with each .
+However **on most hardware, booting Drive Badger should not exceed 15 minutes** (between shutting down Windows and starting services on Kali Linux) per computer, and this time should drastically decrease with each computer of the same brand and similar model.
 
 
 
