@@ -94,4 +94,4 @@ Drive Badger was written to be readable and easy to understand in the first plac
 ### Differences between `rsync` and hooks:
 
 - `rsync` works synchronically, copying one partition at a time
-- hooks are also executed synchronically, just before `rsync`, but create additional background tasks (that work parallel to `rsync`)
+- hooks are also executed synchronically, just before `rsync` for each partition, but are expected to create additional tasks in the background (that will work parallel to `rsync`)
