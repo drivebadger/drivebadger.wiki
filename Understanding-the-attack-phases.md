@@ -68,6 +68,17 @@ The other performance factors of the attack are much more linear:
 - are there any network shares available to exfiltrate?
 
 
+## Phases of the actual attack
+
+Drive Badger was written to be readable and easy to understood in the first place. That's why:
+
+- it was written almost entirely in Unix Shell
+- the whole main logic is contained in just 1 script: [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh)
+- all operations called from this script are moved to separate scripts, which wrap all possible complications
+
+
+
+
 
 
 # work in progress
