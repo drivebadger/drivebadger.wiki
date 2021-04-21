@@ -103,7 +103,3 @@ Drive Badger was written to be readable and easy to understand in the first plac
 - scanning encrypted partitions for a valid key (especially for [LUKS](LUKS-support))
 - rsync from local drives/partitions
 - rsync from network shares / FTP
-
-
-## Phases waiting for user
-
