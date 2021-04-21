@@ -13,4 +13,4 @@
 Kali Linux currently supports several architectures, and [provides ready to use Live ISO images](https://www.kali.org/downloads/) for 3 main architectures:
 
 - 32-bit and 64-bit - standard Intel architectures
-- ARM64 - for [Mac M1](https://www.apple.com/mac/m1/) computers (2020 models)
+- ARM64 - for [Mac M1](https://www.tomsguide.com/reviews/macbook-pro-m1) computers (2020 models)
