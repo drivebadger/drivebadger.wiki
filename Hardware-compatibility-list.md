@@ -11,17 +11,17 @@ Drive Badger is developed and periodically retested on the following hardware:
 | Class   | Model   | CPU           | Comments  |
 | ------- | ------- | ------------- | --------- |
 | laptop  | Acer Aspire ES1-131 |  |  |
-|  | Acer Aspire One D270 |  | see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption) |
+|  | Acer Aspire One D270 |  | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | Dell Inspiron 1545 | Pentium T4400 |  |
 |  | Dell Latitude 5400 | Core i7-8665U |  |
 |  | Fujitsu LifeBook A512 | Core i3 |  |
 |  | Intel Classmate PC | Atom N450 |  |
 |  | Lenovo Z50-70 | Core i5-4210U |  |
 |  | MSI Apache Pro GE62 | Core i7 |  |
-| thin client | Asus Eee Box B202 | Atom N270 | see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption) |
-|  | Dell OptiPlex FX160 | Atom 230 | see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption) |
+| thin client | Asus Eee Box B202 | Atom N270 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
+|  | Dell OptiPlex FX160 | Atom 230 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | HP ThinClient T510 | VIA Eden X2 |  |
-|  | HP ThinClient T5740 |  | see [hardware problems](Hardware-problems-(universal)#problems-with-luks-encryption) |
+|  | HP ThinClient T5740 |  | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 | desktop computer | Dell OptiPlex 780 | Core 2 Duo E8400 |  |
 |  | Dell OptiPlex 7010 | Core i3 | tested less often |
 |  | Dell OptiPlex 7070 | Core i7-9700 |  |
@@ -30,6 +30,7 @@ Drive Badger is developed and periodically retested on the following hardware:
 | entry server | HP Microserver G8 | Celeron G1610T |  |
 |  | HP Microserver G10 | AMD Opteron X3421 APU |  |
 |  | HP Microserver G10+ | Xeon E-2224 |  |
+| server | Dell PowerEdge R710 | Xeon E5504 | LSI MegaRAID SAS 1078; [no USB 3.0](Hardware-test-log#dell-poweredge-r710-server-2009-model-xeon-e5504-lsi-megaraid-sas-1078) |
 
 ### Additional tests
 
