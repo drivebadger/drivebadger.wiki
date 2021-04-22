@@ -12,7 +12,7 @@ These hardware models don't work with LUKS-encrypted Kali Linux persistent parti
 - Acer Aspire One D270
 - Asus Eee Box B202
 - Dell OptiPlex FX160
-- HP ThinClient T5740
+- HP ThinClient T5740 (affects only older firmware "T5000 series")
 
 **Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit).
 
