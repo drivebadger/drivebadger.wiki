@@ -54,4 +54,4 @@ There is no solution for that - to exfiltrate data in such cases you need to use
 1. Acer Aspire One D270
 2. Asus Eee Box B202
 3. Dell OptiPlex FX160 (possibly also FX170)
-4. HP ThinClient T5740 (however model T510 supports LUKS properly)
+4. HP ThinClient T5740 (affects only older firmware "T5000 series")
