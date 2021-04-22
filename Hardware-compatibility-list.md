@@ -4,9 +4,9 @@ You will find the list of our recommended hardware [here](Recommended-hardware).
 
 And [here](Hardware-problems-(universal)) you will find the list of hardware, that we don't recommend for some particular reason.
 
-## Our test equipment
+## Tested hardware
 
-Drive Badger is developed and periodically retested on the following hardware:
+Drive Badger was tested on the following hardware:
 
 | Class   | Model   | CPU           | Comments  |
 | ------- | ------- | ------------- | --------- |
@@ -16,14 +16,16 @@ Drive Badger is developed and periodically retested on the following hardware:
 |  | Dell Latitude 5400 | Core i7-8665U |  |
 |  | Fujitsu LifeBook A512 | Core i3 |  |
 |  | Intel Classmate PC | Atom N450 |  |
+|  | Lenovo V14-IIL | Core i5-1035G1 |  |
 |  | Lenovo Z50-70 | Core i5-4210U |  |
 |  | MSI Apache Pro GE62 | Core i7 |  |
+|  | MSI Omen GL75 9SC | Core i7-9750H | [some USB ports not bootable](Hardware-test-log#msi-omen-gl75-9sc-core-i7-9750h) |
 | thin client | Asus Eee Box B202 | Atom N270 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | Dell OptiPlex FX160 | Atom 230 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | HP ThinClient T510 | VIA Eden X2 |  |
 |  | HP ThinClient T5740 |  | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 | desktop computer | Dell OptiPlex 780 | Core 2 Duo E8400 |  |
-|  | Dell OptiPlex 7010 | Core i3 | tested less often |
+|  | Dell OptiPlex 7010 | Core i3 |  |
 |  | Dell OptiPlex 7070 | Core i7-9700 |  |
 |  | Dell OptiPlex 9010 | Core i7-3770 |  |
 |  | Mac Mini A1347 | Core i5 |  |
@@ -31,6 +33,7 @@ Drive Badger is developed and periodically retested on the following hardware:
 |  | HP Microserver G10 | AMD Opteron X3421 APU |  |
 |  | HP Microserver G10+ | Xeon E-2224 |  |
 | server | Dell PowerEdge R710 | Xeon E5504 | LSI MegaRAID SAS 1078; [no USB 3.0](Hardware-test-log#dell-poweredge-r710-server-2009-model-xeon-e5504-lsi-megaraid-sas-1078) |
+|  | HP ProLiant ML110 G7 |  | HP Smart Array P410 RAID |
 
 ### Additional tests
 
