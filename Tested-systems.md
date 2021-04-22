@@ -29,7 +29,7 @@ Drive Badger was tested with the below operating systems:
 
 ## Incompatible systems
 
-- systems for mobile phones and tablets:
+- systems for mobile phones, tablets and specialized handheld devices:
     - Android
     - Apple iOS (iPhone), iPadOS
     - Blackberry
