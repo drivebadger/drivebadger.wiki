@@ -35,8 +35,6 @@ Drive Badger was tested on the following hardware:
 | server | Dell PowerEdge R710 | Xeon E5504 | LSI MegaRAID SAS 1078; [no USB 3.0](Hardware-test-log#dell-poweredge-r710-server-2009-model-xeon-e5504-lsi-megaraid-sas-1078) |
 |  | HP ProLiant ML110 G7 |  | HP Smart Array P410 RAID |
 
-### Additional tests
-
-Additionally to the above list, Drive Badger is occasionally [tested on other hardware](Hardware-test-log).
+Some of these hardware are our own equipment, [others belong to our clients](Hardware-test-log).
 
 If you're looking for tested operating systems list, please [see here](Tested-systems).
