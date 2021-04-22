@@ -23,7 +23,8 @@ Drive Badger was tested on the following hardware:
 | thin client | Asus Eee Box B202 | Atom N270 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | Dell OptiPlex FX160 | Atom 230 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | HP ThinClient T510 | VIA Eden X2 |  |
-|  | HP ThinClient T5740 |  | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
+|  | HP ThinClient T5740 | Atom N280 | older firmware "T5000 series", [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
+|  | HP ThinClient T5740e | Atom N280 |  |
 | desktop computer | Dell OptiPlex 780 | Core 2 Duo E8400 |  |
 |  | Dell OptiPlex 7010 | Core i3 |  |
 |  | Dell OptiPlex 7070 | Core i7-9700 |  |
