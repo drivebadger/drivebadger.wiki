@@ -34,3 +34,10 @@ Tested in April 2021. Found problems:
 ### Lenovo V14-IIL (Core i5-1035G1)
 
 Tested in April 2021. The only found problem is the one [descibed here](Hardware-problems-(Lenovo)) (V14-IIL is an Ideapad model without Novo Button, without classic boot menu).
+
+### Fit-PC2 by CompuLab (Atom Z530)
+
+Tested in April 2021. Found several problems:
+
+- no LUKS support
+- [Intel GMA 950](https://www.techpowerup.com/gpu-specs/gma-950.c3127) has problems supporting WQHD monitors - HDMI signal is switching off right after loading `gma500` Linux kernel module (after boot, but before asking for LUKS password for persistent partition
