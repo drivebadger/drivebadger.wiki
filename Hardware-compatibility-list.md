@@ -22,7 +22,7 @@ Drive Badger was tested on the following hardware:
 |  | MSI Omen GL75 9SC | Core i7-9750H | [some USB ports not bootable](Hardware-test-log#msi-omen-gl75-9sc-core-i7-9750h) |
 | thin client | Asus Eee Box B202 | Atom N270 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | Dell OptiPlex FX160 | Atom 230 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
-|  | Fit-PC2 by CompuLab | Atom Z530 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption), other issues |
+|  | Fit-PC2 by CompuLab | Atom Z530 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption), [other issues](Hardware-test-log) |
 |  | HP ThinClient T510 | VIA Eden X2 |  |
 |  | HP ThinClient T5740 | Atom N280 | firmware "T5000 series", [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | HP ThinClient T5740e | Atom N280 |  |
