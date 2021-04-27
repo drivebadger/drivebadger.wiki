@@ -40,5 +40,4 @@ Tested in April 2021. The only found problem is the one [descibed here](Hardware
 Tested in April 2021. Found several problems:
 
 - [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption)
-- [Intel GMA 950](https://www.techpowerup.com/gpu-specs/gma-950.c3127) has problems supporting WQHD monitors - HDMI signal is switching off right after loading `gma500` Linux kernel module (after boot, but before asking for LUKS password for persistent partition)
-
+- [Intel GMA 950](https://www.techpowerup.com/gpu-specs/gma-950.c3127) has problems supporting WQHD and 4K monitors - HDMI signal is switching off right after loading `gma500` Linux kernel module (after boot, but before asking for LUKS password for persistent partition)
