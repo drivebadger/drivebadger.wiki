@@ -36,6 +36,7 @@ Drive Badger was tested with the below operating systems:
     - Apple iOS (iPhone), iPadOS
     - Blackberry
     - Symbian
+- Windows editions for hardware architectures other than `x86` (`i386` or Intel) and `x86_64` (`amd64`)
     - Windows Phone
     - Windows Mobile
     - Windows CE
