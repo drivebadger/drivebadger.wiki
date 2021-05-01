@@ -15,7 +15,7 @@ Drive Badger was tested on the following hardware:
 |  | Dell Inspiron 1545 | Pentium T4400 |  |
 |  | Dell Latitude 5400 | Core i7-8665U |  |
 |  | Fujitsu LifeBook A512 | Core i3 |  |
-|  | HP Compaq 8510p | Core 2 Duo T7700 | boots only 32-bit Kali |
+|  | HP Compaq 8510p | Core 2 Duo T7700 | [boots only 32-bit Kali Linux](Hardware-problems-(HP-Compaq)#kali-linux-hangs-in-boot-menu-after-choosing-option) |
 |  | Intel Classmate PC | Atom N450 |  |
 |  | Lenovo V14-IIL | Core i5-1035G1 |  |
 |  | Lenovo Z50-70 | Core i5-4210U |  |
