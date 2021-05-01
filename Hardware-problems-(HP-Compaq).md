@@ -1,4 +1,4 @@
-## Kali Linux hangs after boot
+## Kali Linux hangs in boot menu after choosing option
 
 Some HP Compaq laptops, while having 64-bit Intel CPU, can't boot 64-bit Kali Linux.
 
