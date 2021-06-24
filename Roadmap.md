@@ -4,8 +4,13 @@
 - text-only bootloader and further boot process
 - **avoid graphical mode problems** with several Dell hardware, and some incompatible graphics cards
 - allow **full headless & keyboardless exfiltration** (at least since bootloader stage)
-- possibly **editions for NAS devices** (based on Debian headless installer for QNAP)
 - probably at the cost of no LUKS encryption of target partition
+
+## Separate NAS version(s)
+
+- first version - based on Debian headless installer for QNAP
+- what next - research TBD
+- no LUKS encryption of target partition
 
 ## Support for disk encryption schemes
 
@@ -31,6 +36,13 @@
 - look for 802.1X certificate files and passwords
 - try to connect to protected networks
 - postpone executing all other hooks, until all drives are processed
+
+## Scripts for half-automated imaging of development versions
+
+- deploy test server
+- research: recognize multiple SSD drives (same model!) connected to test server - by serial or what?
+- script to translate given serial to currently assigned device id
+- TBD
 
 ## New hooks (if described functionality is possible)
 
