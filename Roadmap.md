@@ -40,9 +40,9 @@
 ## Scripts for half-automated imaging of development versions
 
 - deploy test server
-- research: recognize multiple SSD drives (same model!) connected to test server - by serial or what?
-- script to translate given serial to currently assigned device id
-- TBD
+- research: how to reliably recognize multiple SSD drives (same models!) connected to test server - by serial or what?
+- script to translate given serial or label to currently assigned device id
+- actual imaging script: dd image (if newer), create 3rd partition (if required), git checkout/pull repositories, chroot, minimal-provisioning, setup
 
 ## New hooks (if described functionality is possible)
 
