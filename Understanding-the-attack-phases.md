@@ -12,7 +12,7 @@ This page explains, how to calculate the rough time required for attack on the g
 As you could expect, **attack performance depends mainly on computer CPU performance and external SSD drive write performance**. But when you look at the details, these is a second most important factor: attack operator. And his/her reaction speed.
 
 
-## Before the actual attack starts: The Boot Process
+## Pre-boot non-standard behaviors
 
 For most computer users, [the boot process](https://neosmart.net/wiki/mbr-boot-process/) is a simple thing. This is mostly because most users are using from 1 to 3 computer brands and simply aren't aware of all small but annoying differences in the boot process between brands.
 
@@ -23,6 +23,8 @@ When you work on a single computer, you are used to its strange behaviors, and *
 All such behaviors are at least "non-standard". In fact, almost all hardware vendors have their own non-standard behaviors. And someone who always used only HP laptops, will have to spend some time, until he finds out, how to enter boot menu on Lenovo Ideapad laptop.
 
 That unfortunately affects also Drive Badger - so **the below table explains the whole boot process, with possible non-standard behaviors - so attack operator no longer needs to be an expert in computer hardware**.
+
+## Phases of the boot process
 
 Phase | Waits for
 :--- | ---
