@@ -26,14 +26,14 @@ That unfortunately affects also Drive Badger - so **the below table explains the
 
 ## Phases of the boot process
 
-Phase | Waits for
-:--- | ---
-Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart by up to 2 minutes.
-ACPI computer restart | Mostly happens without any problems, but [sometimes ACPI fails](Hardware-problems-(universal)#my-computer-freezes-just-before-shutdownreboot), especially when Windows Update was in progress of applying updates - just be ready to manually push Power button.
-BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, server management card etc.) | 
-Detecting RAID/storage configuration | 
-Detecting DHCP servers / PXE boot by network interface | This can take up to several minutes, if LAN cable is connected, and no DHCP server responds (despite of the reason). Usually you can skip that by pressing Esc, when you see messages about DHCP/PXE.
-Entering boot menu | Shows only if you pressed F9/F11/F12/F10/F8/F2/Del key during previous phases (except [Lenovo](Hardware-problems-(Lenovo)), where it is different).
+Id | Phase | Waits for
+:--- | :--- | ---
+S1 | Shutting down the installed operating system | Windows shuts down services automatically, and asks userspace programs, eg. Outlook, to close itself - now, if you [configured Outlook to purge Deleted items on close](https://superuser.com/questions/573703/how-to-have-outlook-emptying-trash-on-quit-without-asking), it will try to show question dialog (invisible to user at this point), and wait until Windows forces it to close. This can delay the restart by up to 2 minutes.
+S2 | ACPI computer restart | Mostly happens without any problems, but [sometimes ACPI fails](Hardware-problems-(universal)#my-computer-freezes-just-before-shutdownreboot), especially when Windows Update was in progress of applying updates - just be ready to manually push Power button.
+H1 | BIOS/UEFI start, internal tests, starting additional firmware (gigabit ethernet, RAID controller, graphics card, server management card etc.) | 
+H2 | Detecting RAID/storage configuration | 
+H3 | Detecting DHCP servers / PXE boot by network interface | This can take up to several minutes, if LAN cable is connected, and no DHCP server responds (despite of the reason). Usually you can skip that by pressing Esc, when you see messages about DHCP/PXE.
+H4 | Entering boot menu | Shows only if you pressed F9/F11/F12/F10/F8/F2/Del key during previous phases (except [Lenovo](Hardware-problems-(Lenovo)), where it is different).
 Boot menu | Shows devices available to boot from. If you don't see your Drive Badger device here, first try to use different USB port (on [MSI](Hardware-problems-(MSI))), then go to BIOS/UEFI settings and disable Boot mode to Legacy.
 MBR and loading GRUB menu | You should see the blue graphical Kali Linux screen with a list of boot modes. Sometimes you can get a [black screen](Hardware-problems-(universal)#kali-linux-shows-black-screen-instead-of-booting), or text screen with just 1 line starting from `SYSLINUX`. Try changing graphics related settings in BIOS/UEFI.
 GRUB menu | The [blue menu screen](How-to-start%3F) will wait indefinitely for your action - you need to choose Live USB Encrypted Persistence. | 
