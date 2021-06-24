@@ -7,23 +7,17 @@
 - possibly **editions for NAS devices** (based on Debian headless installer for QNAP)
 - probably at the cost of no LUKS encryption of target partition
 
-## Support for drive encryption
+## Support for disk encryption schemes
 
 - VeraCrypt
 - HFS+ (older Mac OS)
 - ESET Endpoint Encryption / FDE (Windows)
 
-## Support for more operating systems (and disk partition schemes)
+## Support for more disk partition schemes
 
 - FreeBSD
 - possibly other *BSD
 - AIX
-
-## Support for 802.1X
-
-- look for 802.1X certificate files and passwords
-- try to connect to protected networks
-- postpone executing all other hooks, until all drives are processed
 
 ## Support for RAID and network filesystems
 
@@ -31,6 +25,12 @@
 - RAID 5/6/...
 - ZFS/btrfs, possibly with encryption support
 - MooseFS, Ceph, GlusterFS etc.
+
+## Support for 802.1X
+
+- look for 802.1X certificate files and passwords
+- try to connect to protected networks
+- postpone executing all other hooks, until all drives are processed
 
 ## New hooks (if described functionality is possible)
 
