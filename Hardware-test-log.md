@@ -41,3 +41,7 @@ Tested in April 2021. Found several problems:
 
 - [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption)
 - [Intel GMA 950](https://www.techpowerup.com/gpu-specs/gma-950.c3127) has problems supporting WQHD and 4K monitors - HDMI signal is switching off right after loading `gma500` Linux kernel module (after boot, but before asking for LUKS password for persistent partition)
+
+### Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500)
+
+Tested in June 2021. All 3 USB 2.0 ports didn't allow booting from USB device (tried 3 different devices: SanDisk, PNY, Kingston), even when properly configured in BIOS, and the same devices were visible by preinstalled Windows 7.
