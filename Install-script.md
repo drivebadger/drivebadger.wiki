@@ -22,6 +22,7 @@ git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/e
 git clone https://github.com/drivebadger/exclude-user /opt/drivebadger/config/exclude-user
 git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
+git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 
 # make sure that these are all repositories you need, and then continue...
 
