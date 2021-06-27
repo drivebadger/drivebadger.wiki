@@ -7,6 +7,7 @@ There are several recognized file names:
 - `exclude.list` - contains rsync exclusion rules (see details below)
 - `bitlocker.keys` - such file should contain Bitlocker recovery keys, one per line (comments starting from # sign are allowed)
 - `filevault.keys` - such file should contain Apple FileVault recovery keys or user passwords, one per line (comments starting from # sign are allowed)
+- `veracrypt.keys` - such file should contain VeraCrypt passwords, one per line (comments starting from # sign are allowed)
 - `luks.keys` - such file should contain LUKS passwords, one per line (comments starting from # sign are allowed)
 
 Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all.
@@ -23,6 +24,7 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
 - [`bitlocker-demo`](https://github.com/drivebadger/bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
 - [`filevault-demo`](https://github.com/drivebadger/filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
+- [`veracrypt-demo`](https://github.com/drivebadger/veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
 - [`luks-demo`](https://github.com/drivebadger/luks-demo) - sample `luks.keys` file (meant to be forked, not installed directly)
 
 ## Installing
