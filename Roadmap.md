@@ -14,7 +14,6 @@
 
 ## Support for disk encryption schemes
 
-- VeraCrypt
 - HFS+ (older Mac OS)
 - ESET Endpoint Encryption / FDE (Windows)
 
