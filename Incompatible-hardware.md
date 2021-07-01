@@ -34,6 +34,6 @@ After logging in for the first time to offline (non-Microsoft) account:
 - it is no longer possible to synchronize the recovery password with any Microsoft account
 - there are no other option to get the recovery password, or change the user password
 
-Converting offline account into Microsoft account, or logging in to another Microsoft account, won't help. The only solution is to decrypt the drive. It solves the risk of TPM failure and allows Drive Badger to exfiltrate data - however, reencryption is not possible.
+Converting offline account into Microsoft account, or logging in to another Microsoft account, won't help. **The only solution is to decrypt the drive.** It solves the risk of TPM failure and allows Drive Badger to exfiltrate data - however, reencryption is not possible.
 
 Example: [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) series of cheap laptops with AMD Ryzen and Windows 10 Home.
