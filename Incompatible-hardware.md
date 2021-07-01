@@ -29,9 +29,11 @@ Required conditions:
 In such conditions, drive encryption is still enabled and requires data from TPM to boot. TPM failure or resetting its data from Windows TPM console, effectively destroys the Windows partition.
 
 After logging in for the first time to offline (non-Microsoft) account:
-- drive encryption is marked as "suspended"
+- drive is encrypted, but encryption is marked as "suspended"
 - it is no longer possible to synchronize the recovery password with any Microsoft account
 - there are no other option to get the recovery password, or change the user password
+
+The only solution is to decrypt the drive. It solves the risk of TPM failure and allows Drive Badger to exfiltrate data - however, reencryption is not possible.
 
 Example: [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) series of cheap laptops with AMD Ryzen and Windows 10 Home
 
