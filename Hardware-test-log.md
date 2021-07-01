@@ -27,7 +27,7 @@ Tested in April 2021. Found problems:
 
 Tested in April 2021. Found problems:
 
-- drives were not spinning, most probably there was no power in the drive cage (effect of breaking in to the case?) - this was probably related to [lots of errors](Hardware-problems-(HP-ProLiant-servers)#my-console-on-hp-proliant-ml110-g7-gets-flooded-with-lots-of-error-messages) referencing very similar device number, as topology visible in `/dev/disk/by-path`
+- drives were not spinning, most probably there was no power in the drive cage (effect of breaking in to the case?) - this was probably related to [lots of errors](Hardware-problems-(HP-ProLiant)#my-console-on-hp-proliant-ml110-g7-gets-flooded-with-lots-of-error-messages) referencing very similar device number, as topology visible in `/dev/disk/by-path`
 - P410 controller reported itself empty
 - however 2 RAID1 devices were visible in `/dev/disk/by-path`, but inaccessible when trying to access them
 
