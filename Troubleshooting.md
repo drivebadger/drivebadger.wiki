@@ -4,7 +4,7 @@ Any problems with Drive Badger? You will probably want to start troubleshooting 
 - [Hardware problems (universal)](Hardware-problems-(universal))
 - [Hardware problems (Dell)](Hardware-problems-(Dell))
 - [Hardware problems (HP laptops and desktops)](Hardware-problems-(HP))
-- [Hardware problems (HP servers)](Hardware-problems-(HP-ProLiant))
+- [Hardware problems (HP ProLiant servers)](Hardware-problems-(HP-ProLiant))
 - [Hardware problems (HP Compaq)](Hardware-problems-(HP-Compaq))
 - [Hardware problems (Lenovo)](Hardware-problems-(Lenovo))
 - [Hardware problems (MSI)](Hardware-problems-(MSI))
