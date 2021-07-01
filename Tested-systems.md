@@ -17,8 +17,9 @@ Drive Badger was tested with the below operating systems:
     - Windows 7 Ultimate
     - Windows 8 Pro
     - Windows 8.1
-    - Windows 10 Professional (versions from 1903)
-    - Windows 10 Enterprise (version 20H2)
+    - Windows 10 Home (versions from 20H2)
+    - Windows 10 Pro (versions from 1903)
+    - Windows 10 Enterprise (versions from 20H2)
 - Windows Server
     - Windows Server 2003
     - Windows Server 2008 / 2008 R2
