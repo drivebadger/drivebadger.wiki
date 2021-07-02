@@ -24,7 +24,7 @@ First of all, you should have a set of basic computer screwdrivers. Nothing spec
 
 <img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108520iD97D3FAF167A0FF4/image-size/original">
 
-<img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108520iD97D3FAF167A0FF4/image-size/original">
+<img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108516i76F71D29CF89B4FA/image-size/original">
 
 
 
