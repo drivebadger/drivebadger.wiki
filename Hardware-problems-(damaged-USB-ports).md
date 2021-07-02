@@ -28,11 +28,11 @@ What you're looking for, are **internal USB goldpin connectors**. Because of 2 m
 
 Now, there are 3 standards of USB goldpin connectors:
 
-- male 9-pin - double USB 2.0:
+##### male 9-pin - double USB 2.0:
 
 <img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108520iD97D3FAF167A0FF4/image-size/original">
 
-- male 4-pin (or 5-pin with last non-existing pin) - single USB 2.0:
+##### male 4-pin (or 5-pin with last non-existing pin) - single USB 2.0:
 
 <img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108516i76F71D29CF89B4FA/image-size/original">
 
