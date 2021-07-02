@@ -12,6 +12,9 @@ Most computer vendors allow to disable or restricts external USB ports for secur
 
 ## External USB ports are physically damaged, disconnected etc.
 
+If BIOS reconfiguration wasn't enough, it's time to open the computer case.
+
+
 For desktop computers and servers, check for USB ports on motherboard (4, 5, 9, 19 or 20-pin), eg.:
 
 - https://www.amazon.co.uk/dp/B08GQQ4WVT/ref=sspa_dk_detail_1
