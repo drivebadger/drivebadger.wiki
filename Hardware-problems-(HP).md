@@ -1,9 +1,9 @@
 ## On HP desktop/laptop with TPM 2.0, pre-installed Windows 10 boots without any passwords, but Drive Badger sees the drive as Bitlocker-encrypted
 
+New HP computers (at least since 2019) come with pre-installed Windows 10 and pre-enabled Bitlocker drive encryption in passwordless mode (the only authentication key is stored in TPM 2.0 module). So the computer boots without asking user for password, but when booted from external drive, Windows partition is encrypted.
 
-https://github.com/drivebadger/drivebadger/wiki/Incompatible-hardware#5-windows-10-home-with-tpm-20-and-pre-installed-passwordless-drive-encryption
+**The solution** is to obtain Bitlocked recovery key:
 
+1. Windows 10 Pro - there are [many methods](https://support.microsoft.com/en-us/windows/finding-your-bitlocker-recovery-key-in-windows-10-6b71ad27-0b89-ea08-f143-056f5ab347d6) to do this.
 
-1. Windows 10 Pro - 
-
-2. Windows 10 Home - 
+2. Windows 10 Home uses a simplified and restricted version of Bitlocker, with only one method to recover the key: [synchronize it with Microsoft account](https://account.microsoft.com/devices/recoverykey). However this requires proper initialization of the computer - when done wrong, it is no longer possible to reveal the recovery key. In such cases, [the only tested solution is to decrypt the drive](https://github.com/drivebadger/drivebadger/wiki/Incompatible-hardware#5-windows-10-home-with-tpm-20-and-pre-installed-passwordless-drive-encryption).
