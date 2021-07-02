@@ -1,6 +1,27 @@
+Computers with physically damaged all USB ports are rare - however they still exist in the real world. The below guide should help you choose proper cables, that could help you with such computer.
+
+But let's start from the simplest case.
+
+
+## USB ports are disabled in BIOS/UEFI (or only booting from them is disabled)
+
+Before trying to open your computer, check very carefully, if USB ports are enabled in BIOS or UEFI configuration.
+
+Most computer vendors allow to disable or restricts external USB ports for security reasons. Some of them, eg. newer models of Sony Vaio laptops, have 2 separate switches in BIOS configuration: to enable USB ports and to enable booting from USB ports.
+
+
+## External USB ports are physically damaged, disconnected etc.
+
 For desktop computers and servers, check for USB ports on motherboard (4, 5, 9, 19 or 20-pin), eg.:
 
 - https://www.amazon.co.uk/dp/B08GQQ4WVT/ref=sspa_dk_detail_1
 - https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html
 - https://www.newegg.com/black-en-lab-10-inch-25cm-usb-cable/p/181-01CY-00002
 - https://allegro.pl/oferta/adapter-konwertera-usb-2-0-9-pin-na-usb-3-0-19p-10504075959
+
+
+
+
+- przejściówka
+- USB 3.0 uszkodzone ale 2.0 działa
+- przełożenie dysku - jeśli 2.5 cala, to też na przejściówkę
