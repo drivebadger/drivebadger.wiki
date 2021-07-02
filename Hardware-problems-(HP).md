@@ -2,7 +2,7 @@
 
 New HP computers (at least since 2019), that are sold with pre-installed Windows 10, come with pre-enabled Bitlocker drive encryption in passwordless mode (the only authentication key is stored in TPM 2.0 module). So the computer boots without asking user for password, but when booted from external drive, Windows partition is encrypted.
 
-**The solution** is to obtain Bitlocker recovery key:
+**The solution** is to obtain Bitlocker recovery key, and [add it to Drive Badger Bitlocker keys configuration](Encryption-support-(Bitlocker)):
 
 1. Windows 10 Pro - there are many methods to do this, just follow [the instructions](https://support.microsoft.com/en-us/windows/finding-your-bitlocker-recovery-key-in-windows-10-6b71ad27-0b89-ea08-f143-056f5ab347d6).
 
