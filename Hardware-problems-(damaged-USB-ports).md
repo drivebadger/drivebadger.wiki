@@ -38,7 +38,14 @@ Recommended cables:
 - [female 4-pin to 1x female USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
 
 
-## Internal USB ports are dead too
+## Internal USB 3.0 ports also partially damaged
+
+From the electric perspective, USB 3.0 is much more complicated than USB 2.0. It is possible, that some signal lines from USB 3.0 are damaged, but port is still able to work in USB 2.0 mode.
+
+In such case, we also recommend this [female 19-pin to male 9-pin](https://www.amazon.co.uk/Diverse-Various-Inline-Adaptor-Cables/dp/B005N4Z65C/ref=psdc_949408031_t3_B079BLW9MF) cable.
+
+
+## Internal USB ports are completely dead
 
 If internal USB ports also don't work, you have to disconnect internal drive(s) and connect them to another computer:
 
