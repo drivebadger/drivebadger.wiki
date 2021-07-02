@@ -28,13 +28,13 @@ What you're looking for, are **internal USB goldpin connectors**. Because of 2 m
 
 Now, there are 3 standards of USB goldpin connectors:
 
-##### male 9-pin - double USB 2.0:
+- male single-side 4-pin - single USB 2.0
+- male double-side 9-pin - double USB 2.0
+- male double-side 19-pin - double USB 3.0
 
-<img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108520iD97D3FAF167A0FF4/image-size/original">
+In standard connectors, last pin on the right side is not connected, and last pin on the left side doesn't exist. So the example plug looks like:
 
-##### male 4-pin (or 5-pin with last non-existing pin) - single USB 2.0:
-
-<img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108516i76F71D29CF89B4FA/image-size/original">
+<img src="https://payload.pl/wp-content/uploads/2021/07/usb-9-pin.jpg" width="250">
 
 
 
