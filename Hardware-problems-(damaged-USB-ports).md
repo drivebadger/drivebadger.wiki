@@ -32,7 +32,7 @@ Now, there are 3 standards of USB goldpin connectors:
 - male double-side 9-pin - double USB 2.0
 - male double-side 19-pin - double USB 3.0
 
-In standard connectors, last pin on the right side is not connected, and last pin on the left side doesn't exist. So the example plug looks like the below example. Unfortunately, some motherboards use 5-pin, 10-pin or 20-pin (with 2 unconnected pins) connectors instead.
+In standard connectors, last pin on the right side is not connected, and last pin on the left side is blind (doesn't exist). So the example plug looks like the below example. Unfortunately, some motherboards use 5-pin, 10-pin or 20-pin (with 2 unconnected pins) connectors instead.
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/usb-9-pin.jpg" width="250">
 
