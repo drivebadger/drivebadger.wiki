@@ -22,6 +22,12 @@ First of all, you should have a set of basic computer screwdrivers. Nothing spec
 
 ### Internal USB ports (on motherboard or PCIe controller cards)
 
+<img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108520iD97D3FAF167A0FF4/image-size/original">
+
+<img src="https://h30434.www3.hp.com/t5/image/serverpage/image-id/108520iD97D3FAF167A0FF4/image-size/original">
+
+
+
 
 For desktop computers and servers, check for USB ports on motherboard (4, 5, 9, 19 or 20-pin), eg.:
 
