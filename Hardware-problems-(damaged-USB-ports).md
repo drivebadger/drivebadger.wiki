@@ -38,7 +38,7 @@ Recommended cables:
 - [female 4-pin to 1x female USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
 
 
-## Internal USB 3.0 ports also partially damaged
+## Internal USB 3.0 ports are partially damaged
 
 From the electric perspective, USB 3.0 is much more complicated than USB 2.0. It is possible, that some signal lines from USB 3.0 are damaged, but port is still able to work in USB 2.0 mode.
 
