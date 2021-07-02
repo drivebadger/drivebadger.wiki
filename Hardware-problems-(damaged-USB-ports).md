@@ -40,3 +40,9 @@ Recommended cables:
 
 ## Internal USB ports are dead too
 
+If internal USB ports also don't work, you have to disconnect internal drive(s) and connect them to another computer:
+
+- to native SATA interface
+- to USB, using SATA bridge (from [cheap one](https://cablematic.com/en/products/sata-cable-usb-20-data-and-power-DL031/) to [more advanced model](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html), with own power supply, that can handle also 3.5-inch drives)
+
+Unfortunately, moving the drive to another computer won't work with TPM chip.
