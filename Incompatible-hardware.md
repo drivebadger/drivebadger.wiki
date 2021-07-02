@@ -8,7 +8,7 @@ Example: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
 # 3. Booting from USB devices locked at CPU microcode level
 
-TODO: link for new Surface protection
+- https://niebezpiecznik.pl/post/bezpieczenstwo-danych-na-windows-10-urzadzenia-surface/
 
 # 4. USB ports physically disabled or damaged
 
