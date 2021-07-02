@@ -14,13 +14,9 @@ Most computer vendors allow to disable or restricts external USB ports for secur
 
 If BIOS reconfiguration wasn't enough, it's time to open the computer case.
 
-### Tools
-
 First of all, you should have a set of basic computer screwdrivers. Nothing special, unless you also want to deal with Apple hardware - just basic ones. For example, author of these words uses a very similar Chinese set, [bought in Poland for just $2](https://allegro.pl/oferta/wkretaki-precyzyjne-torx-imbus-srubokrety-31-sztuk-9858039586):
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/wkretaki-precyzyjne.jpg" width="250">
-
-### Internal USB ports (on motherboard or PCIe controller cards)
 
 What you're looking for, are **internal USB goldpin connectors**. Because of 2 main reasons:
 - internal USB connectors are often always-enabled regardless of BIOS settings (especially in laptops, to connect internal keyboard)
@@ -42,7 +38,5 @@ Recommended cables:
 - [female 4-pin to 1x female USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
 
 
+## Internal USB ports are dead too
 
-
-
-- przełożenie dysku - jeśli 2.5 cala, to też na przejściówkę
