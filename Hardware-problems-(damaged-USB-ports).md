@@ -22,7 +22,7 @@ What you're looking for, are **internal USB goldpin connectors**. Because of 2 m
 - internal USB connectors are often always-enabled regardless of BIOS settings (especially in laptops, to connect internal keyboard)
 - if someone intentionally damaged all external USB ports, there is still a chance, that internal ports are untouched
 
-Now, there are 6 common types of USB goldpin connectors:
+Now, there are 6 common types of goldpin USB motherboard connectors:
 
 - male single-side 4-pin (or 5-pin) - single USB 2.0
 - male double-side 9-pin (or 10-pin) - double USB 2.0
