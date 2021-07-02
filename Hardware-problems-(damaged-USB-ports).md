@@ -12,7 +12,9 @@ Most computer vendors allow to disable or restricts external USB ports for secur
 
 ## External USB ports are physically damaged, disconnected etc.
 
-If BIOS reconfiguration wasn't enough, it's time to open the computer case.
+If BIOS reconfiguration wasn't enough, it's time to open the computer case. First of all, you should have a set of basic computer screwdrivers. Nothing special, until you also want to deal with Apple hardware - just basic ones. For example, author of these words uses a very similar Chinese set, bought in Poland for ~$2:
+
+https://payload.pl/wp-content/uploads/2021/07/wkretaki-precyzyjne.jpg
 
 
 For desktop computers and servers, check for USB ports on motherboard (4, 5, 9, 19 or 20-pin), eg.:
