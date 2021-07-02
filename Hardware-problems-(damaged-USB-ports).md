@@ -12,7 +12,9 @@ Most computer vendors allow to disable or restricts external USB ports for secur
 
 ## External USB ports are physically damaged, disconnected etc.
 
-If BIOS reconfiguration wasn't enough, it's time to open the computer case. First of all, you should have a set of basic computer screwdrivers. Nothing special, until you also want to deal with Apple hardware - just basic ones. For example, author of these words uses a very similar Chinese set, bought in Poland for ~$2:
+If BIOS reconfiguration wasn't enough, it's time to open the computer case.
+
+First of all, you should have a set of basic computer screwdrivers. Nothing special, unless you also want to deal with Apple hardware - just basic ones. For example, author of these words uses a very similar Chinese set, [bought in Poland for just $2](https://allegro.pl/oferta/wkretaki-precyzyjne-torx-imbus-srubokrety-31-sztuk-9858039586):
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/wkretaki-precyzyjne.jpg" width="250">
 
