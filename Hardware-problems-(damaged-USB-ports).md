@@ -36,19 +36,13 @@ In standard connectors, last pin on the right side is not connected, and last pi
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/usb-9-pin.jpg" width="250">
 
-
-
-
-For desktop computers and servers, check for USB ports on motherboard (4, 5, 9, 19 or 20-pin), eg.:
-
-- https://www.amazon.co.uk/dp/B08GQQ4WVT/ref=sspa_dk_detail_1
-- https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html
-- https://www.newegg.com/black-en-lab-10-inch-25cm-usb-cable/p/181-01CY-00002
-- https://allegro.pl/oferta/adapter-konwertera-usb-2-0-9-pin-na-usb-3-0-19p-10504075959
+Recommended cables:
+- [female 9-pin to male 19-pin](https://www.amazon.co.uk/Female-Motherboard-Adapter-Housing-Converter/dp/B079BLW9MF/ref=psdc_949408031_t1_B08GQQ4WVT)
+- [female 19-pin to 2x female USB 3.0](https://www.newegg.com/black-en-lab-10-inch-25cm-usb-cable/p/181-01CY-00002)
+- [female 4-pin to 1x female USB 2.0](https://www.bhphotovideo.com/c/product/1060193-REG/hp_em165aa_hp_internal_usb_port.html)
 
 
 
 
-- przejściówka
-- USB 3.0 uszkodzone ale 2.0 działa
+
 - przełożenie dysku - jeśli 2.5 cala, to też na przejściówkę
