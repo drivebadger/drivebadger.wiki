@@ -4,6 +4,8 @@ Hardware so old, that their BIOS doesn't support booting from USB Storage device
 
 Example: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
+**Solution**: most probably, such hardware is so old and slow, that it doesn't run any centrally-managed protections. So you can almost certainly safely exfiltrate data manually from working Windows. Or pull out the internal drive and connect it to another computer.
+
 # 2. Booting from USB devices locked at BIOS/UEFI level + BIOS/UEFI password
 
 # 3. Booting from USB devices locked at CPU microcode level
