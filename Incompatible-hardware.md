@@ -20,7 +20,7 @@ More technical details [here](https://niebezpiecznik.pl/post/bezpieczenstwo-dany
 
 Currently we don't offer any solutions for this.
 
-If you want to donate a working (not necessarily new) Surface Pro X for us, please [contact us via mail](mailto:contact@drivebadger.com).
+**If you want to donate a working (not necessarily new) Surface Pro X** to allow us to work on some solution or workaround, please [contact us via mail](mailto:contact@drivebadger.com) to arrange the details.
 
 
 # 4. USB ports physically disabled or damaged
