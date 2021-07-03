@@ -8,6 +8,10 @@ Example: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
 # 2. Booting from USB devices locked at BIOS/UEFI level + BIOS/UEFI password
 
+You can try to open the device and disconnect the internal battery. However in most new computer models, this will only reset the internal clock and some basic settings, while passwords are kept in flash memory (non-volatile).
+
+Additionally, you won't be able to restore the previous settings, so rather don't try this, unless it's a last chance for you. Instead try to pull out the internal drive and connect it to another computer.
+
 # 3. Booting from USB devices locked at CPU microcode level
 
 Newer models of Microsoft Surface, that support [secured-core PC](https://www.microsoft.com/en-us/secured-corepc) architecture (eg. model [Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)), are protected against booting anything except pre-installed Windows 10. This mechanism is called Trust Boot.
