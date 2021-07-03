@@ -12,12 +12,16 @@ Example: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
 Newer models of Microsoft Surface, that support [secured-core PC](https://www.microsoft.com/en-us/secured-corepc) architecture (eg. model [Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)), are protected against booting anything except pre-installed Windows 10. This mechanism is called Trust Boot.
 
+Another mechanism, called Kernel DMA Protection, protects Windows from connecting M.2 drives (including through USB), that doesn't support DMA Remapping. Such devices won't be started, when connected without logged in user.
+
 <img src="https://niebezpiecznik.pl/wp-content/uploads/2021/06/surgace2.png" width="600">
 
+More technical details [here](https://niebezpiecznik.pl/post/bezpieczenstwo-danych-na-windows-10-urzadzenia-surface/) (in polish language).
 
+Currently we don't offer any solutions for this.
 
+If you want to donate a working (not necessarily new) Surface Pro X for us, please [contact us via mail](mailto:contact@drivebadger.com).
 
-- https://niebezpiecznik.pl/post/bezpieczenstwo-danych-na-windows-10-urzadzenia-surface/
 
 # 4. USB ports physically disabled or damaged
 
