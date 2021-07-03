@@ -11,3 +11,4 @@ Any problems with Drive Badger? You will probably want to start troubleshooting 
 - [Hardware problems (MSI)](Hardware-problems-(MSI))
 - [Common user mistakes](Common-user-mistakes)
 - [Hardware compatibility list](Hardware-compatibility-list)
+- [Incompatible hardware](Incompatible-hardware)
