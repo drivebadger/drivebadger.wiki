@@ -16,7 +16,7 @@ Drive Badger was tested on the following hardware:
 |  | Dell Latitude 5400 | Core i7-8665U |  |
 |  | Fujitsu LifeBook A512 | Core i3-3xxx |  |
 |  | HP Compaq 8510p | Core 2 Duo T7700 | [boots only 32-bit Kali Linux](Hardware-problems-(HP-Compaq)#kali-linux-hangs-in-boot-menu-after-choosing-option) |
-|  | HP 14s-fq0xxx | AMD Ryzen 7 4700U | [broken drive encryption in Windows Home editions](Hardware-problems-(HP)) |
+|  | HP 14s-fq0xxx | AMD Ryzen 7 4700U | [possible problem with Windows Home](Hardware-problems-(HP)) |
 |  | Intel Classmate PC | Atom N450 |  |
 |  | Lenovo V14-IIL | Core i5-1035G1 |  |
 |  | Lenovo Z50-70 | Core i5-4210U |  |
