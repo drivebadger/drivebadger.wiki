@@ -14,7 +14,7 @@ Drive Badger was tested on the following hardware:
 |  | Acer Aspire One D270 | Atom N2600 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
 |  | Dell Inspiron 1545 | Pentium T4400 |  |
 |  | Dell Latitude 5400 | Core i7-8665U |  |
-|  | Fujitsu LifeBook A512 | Core i3 |  |
+|  | Fujitsu LifeBook A512 | Core i3-3xxx |  |
 |  | HP Compaq 8510p | Core 2 Duo T7700 | [boots only 32-bit Kali Linux](Hardware-problems-(HP-Compaq)#kali-linux-hangs-in-boot-menu-after-choosing-option) |
 |  | Intel Classmate PC | Atom N450 |  |
 |  | Lenovo V14-IIL | Core i5-1035G1 |  |
