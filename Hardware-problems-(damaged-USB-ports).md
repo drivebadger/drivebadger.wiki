@@ -7,7 +7,7 @@ But let's start from the simplest case.
 
 Before trying to open your computer, check very carefully, if USB ports are enabled in BIOS or UEFI configuration.
 
-Most computer vendors allow to disable or restricts external USB ports for security reasons. Some of them, eg. newer models of Sony Vaio laptops, have 2 separate switches in BIOS configuration: to enable USB ports and to enable booting from USB ports.
+Most computer vendors allow to disable or restricts external USB ports for security reasons. Some of them, eg. newer models of Sony Vaio laptops, or many models of [HP ProLiant servers](Hardware-problems-(HP-ProLiant)), have 2 separate switches in BIOS configuration: to enable USB ports and to enable booting from USB ports.
 
 
 ## External USB ports are physically damaged, disconnected etc.
