@@ -10,6 +10,13 @@ Example: Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500).
 
 # 3. Booting from USB devices locked at CPU microcode level
 
+Newer models of Microsoft Surface, that support [secured-core PC](https://www.microsoft.com/en-us/secured-corepc) architecture (eg. model [Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)), are protected against booting anything except pre-installed Windows 10. This mechanism is called Trust Boot.
+
+<img src="https://niebezpiecznik.pl/wp-content/uploads/2021/06/surgace2.png" width="400">
+
+
+
+
 - https://niebezpiecznik.pl/post/bezpieczenstwo-danych-na-windows-10-urzadzenia-surface/
 
 # 4. USB ports physically disabled or damaged
