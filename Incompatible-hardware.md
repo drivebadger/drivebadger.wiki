@@ -43,7 +43,7 @@ After logging in for the first time to offline (non-Microsoft) account:
 - it is no longer possible to synchronize the recovery password with any Microsoft account
 - there are no other option to get the recovery password, or change the user password
 
-Converting offline account into Microsoft account, or logging in to another Microsoft account, won't help. **The only solution is to decrypt the drive.** It solves the risk of TPM failure and allows Drive Badger to exfiltrate data - however, reencryption is not possible.
+Converting offline account into Microsoft account, or logging in to another Microsoft account, won't help. **The only tested solution is to decrypt the drive.** It solves the risk of TPM failure and allows Drive Badger to exfiltrate data - however, reencryption is not possible.
 
 **Untested but possible** another solution is to upgrade from Windows Home to Windows Pro, using Windows Store. This should unlock other methods of revealing recovery key, as well as unlock all Bitlocker features and settings.
 
