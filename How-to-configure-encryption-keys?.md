@@ -14,7 +14,8 @@ Currently Drive Badger supports the following drive encryption schemes:
 
 - [Bitlocker](Encryption-support-(Bitlocker)) - with recovery keys looking like this: `123456-123456-123456-123456-123456-123456-123456-123456`
 - [Apple FileVault](Encryption-support-(FileVault)) - with recovery keys looking like this: `ABCD-1234-5678-90AB-CDEF-1234` and user supplied passwords
-- [LUKS](Encryption-support-(LUKS)) - with user supplied passwords, eg. `R3c0ve4y_p@sSw0rd`
+- [VeraCrypt](Encryption-support-(VeraCrypt)) - with single user supplied password, eg. `MyVCBootPassword123`
+- [LUKS](Encryption-support-(LUKS)) - with up to 8 user supplied passwords, eg. `R3c0ve4y_p@sSw0rd`
 
 So, first of all, you need to check your list of keys and, looking at their length and structure, **split them into Bitlocker, FileVault, LUKS, and possibly other keys/passwords, putting them into proper files**:
 
