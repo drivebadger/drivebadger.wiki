@@ -23,12 +23,15 @@ What you're looking for, are **internal USB goldpin connectors**. Because of 2 m
 - if someone intentionally damaged all external USB ports, there is still a chance, that internal ports are untouched
 
 Now, there are 6 common types of goldpin USB motherboard connectors:
-
 - male single-side 4-pin (or 5-pin) - single USB 2.0
 - male double-side 9-pin (or 10-pin) - double USB 2.0
 - male double-side 19-pin (or 20-pin) - double USB 3.0
 
-In "proper" connectors, last pin on the right side is not connected, and last pin on the left side is blind (doesn't exist). So the example plug looks like the below example. Unfortunately, some cheaper motherboards use 5/10/20-pin connectors instead (with 2 unconnected pins).
+In "proper" connectors:
+- last pin on the right side is not connected
+- last pin on the left side is blind (doesn't exist, look at the below example)
+
+Unfortunately, some cheap motherboards use 5/10/20-pin connectors instead (with 2 unconnected pins).
 
 <img src="https://payload.pl/wp-content/uploads/2021/07/usb-9-pin.jpg" width="250">
 
