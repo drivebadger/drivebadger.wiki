@@ -12,7 +12,7 @@ You can try to open the device and disconnect the internal battery. However in m
 
 Additionally, you won't be able to restore the previous settings, so rather don't try this, unless it's a last chance for you. Instead try to pull out the internal drive and connect it to another computer.
 
-# 3. Booting from USB devices locked at CPU microcode level
+# 3. Booting from USB devices locked at CPU level
 
 Newer models of Microsoft Surface, that support [secured-core PC](https://www.microsoft.com/en-us/secured-corepc) architecture (eg. model [Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)), are protected against booting anything except pre-installed Windows 10. This mechanism is called Trust Boot.
 
