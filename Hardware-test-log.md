@@ -45,3 +45,8 @@ Tested in April 2021. Found several problems:
 ### Sony Vaio PCG-7V1M / VGN-FE48M (Core 2 T5500)
 
 Tested in June 2021. All 3 USB 2.0 ports didn't allow booting from USB device (tried 3 different devices: SanDisk, PNY, Kingston), even when properly configured in BIOS, and the same devices were visible by preinstalled Windows 7.
+
+### MSI Leopard GL75 10SCXR (Core i7-10750H)
+
+Tested in June 2021. Found problems:
+- in UEFI boot mode, Kali Linux Live in both 32/64-bit variants is completely skipped during boot, and also not seen in boot menu - booting Drive Badger requires going into UEFI settings and changing boot mode to Legacy (this is a problem, since UEFI settings can be password protected)
