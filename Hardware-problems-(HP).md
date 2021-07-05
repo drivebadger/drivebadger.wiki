@@ -8,7 +8,7 @@ New HP computers (at least since 2019), that are sold with pre-installed Windows
 
 2. Windows 10 Home uses a simplified, restricted and unbranded version of Bitlocker, with only one method to recover the key: synchronize it with Microsoft account. When done properly, you will find the key [at this address](https://account.microsoft.com/devices/recoverykey). However this requires first login to a Microsoft account - if you force creating a local account, it is no longer possible to synchronize the recovery key, and it can't be fixed without decrypting and encrypting again the drive (see below).
 
-#### Required conditions, when the problem occurs
+### Required conditions, when the problem occurs
 
 - HP hardware with TPM 2.0
 - pre-installed Windows 10 Home
@@ -25,7 +25,8 @@ After logging in for the first time to offline (non-Microsoft) account:
 
 <img src="https://www.isumsoft.com/images/surface/turn-on-or-off-device-encryption-bitlocker-on-surface/turn-on-device-encryption.png" width="600">
 
-**Solution:**
+### Solution:
+
 - **decrypt the drive**, by clicking "Turn off" at the above dialog (it will show a red error message, that device encryption is suspended)
 - convert your local account to a new/existing Microsoft account (probably logging on to existing Microsoft account would help, but we didn't test it)
 - reboot
