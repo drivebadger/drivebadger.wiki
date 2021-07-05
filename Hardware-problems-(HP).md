@@ -10,7 +10,7 @@ New HP computers (at least since 2019), that are sold with pre-installed Windows
 
 ### Required conditions, when the problem occurs
 
-- HP hardware with TPM 2.0
+- HP hardware with TPM 2.0 - eg. [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) series of cheap laptops with AMD Ryzen
 - pre-installed Windows 10 Home
 - pre-enabled drive encryption (simplified Bitlocker) in passwordless mode (boots without asking for any passwords etc.)
 - on first login, Wi-fi skipped and Windows initialized with and offline account
@@ -39,5 +39,3 @@ After logging in for the first time to offline (non-Microsoft) account:
 After each reboot, keep the computer working for at least 5 minutes. In fact, drive encryption wasn't "factory-enabled", but is enforced by HP settings - so when you unblock the possible problems, it will turn on again automatically.
 
 **Untested but possible** another solution is to upgrade from Windows Home to Windows Pro, using Windows Store. This should unlock other methods of revealing recovery key, as well as unlock all Bitlocker features and settings.
-
-Example: [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) series of cheap laptops with AMD Ryzen and Windows 10 Home.
