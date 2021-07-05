@@ -6,7 +6,7 @@ New HP computers (at least since 2019), that are sold with pre-installed Windows
 
 1. Windows 10 Pro - there are many methods to do this, just follow [the instructions](https://support.microsoft.com/en-us/windows/finding-your-bitlocker-recovery-key-in-windows-10-6b71ad27-0b89-ea08-f143-056f5ab347d6).
 
-2. Windows 10 Home uses a simplified, restricted and unbranded version of Bitlocker, with only one method to recover the key: synchronize it with Microsoft account. When done properly, you will find the key [at this address](https://account.microsoft.com/devices/recoverykey). However this requires first login to a Microsoft account - if you force creating a local account, it is no longer possible to synchronize the recovery key, and it can't be fixed without decrypting and encrypting again the drive (see below).
+2. Windows 10 Home uses a simplified, restricted and unbranded version of Bitlocker, with only one method to recover the key: synchronize it with Microsoft account. When done properly, you will find the key [at this address](https://account.microsoft.com/devices/recoverykey). However this requires first login to a Microsoft account - **if you skip Wi-fi connection step and force creating a local account, it is no longer possible to synchronize the recovery key, and it can't be fixed without decrypting and encrypting again the drive** (see below).
 
 ### Required conditions, when the problem occurs
 
