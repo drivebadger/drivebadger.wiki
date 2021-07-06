@@ -14,7 +14,7 @@ If you want to send me some money, you can do it [directly from this page](https
 
 ## Want to send computer equipment?
 
-As you probably already know, computer [boot process](Understanding-the-attack-phases) differs in various details between vendors. The most expensive part of maintaining Drive Badger project is to get [more and more computers](Hardware-compatibility-list) to test and discover those little details and document them [here](Troubleshooting), so Drive Badger is usable not only for IT professionals.
+As you probably already know, computer [boot process](Understanding-the-attack-phases) differs in various details between vendors. One of the most expensive aspects of maintaining Drive Badger project is to get [more and more computers](Hardware-compatibility-list) to test and discover those little details and document them [here](Troubleshooting), so Drive Badger is usable not only for IT professionals.
 
 #### Priority list
 
