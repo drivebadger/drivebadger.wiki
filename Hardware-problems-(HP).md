@@ -10,7 +10,7 @@ New HP computers (at least since 2019), that are sold with pre-installed Windows
 
 ### Required conditions, when the problem occurs
 
-- HP hardware with TPM 2.0 - eg. [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) series of cheap laptops with AMD Ryzen
+- HP hardware with TPM 2.0 with [Modern Standby](https://docs.microsoft.com/en-us/windows-hardware/design/device-experiences/overview-of-modern-standby-validation) support - eg. [HP 14s](https://www.x-kom.pl/p/645027-notebook-laptop-141-hp-14s-ryzen-7-4700-16gb-512-win10-ips.html) series of cheap laptops with AMD Ryzen
 - pre-installed Windows 10 Home
 - pre-enabled drive encryption (simplified Bitlocker) in passwordless mode (boots without asking for any passwords etc.)
 - on first login, Wi-fi skipped and Windows initialized with and offline account
