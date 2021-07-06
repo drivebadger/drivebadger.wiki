@@ -26,4 +26,6 @@ One of my priorities is to find out and describe a way to bypass built-in securi
 
 #### Other equipment
 
-All laptop models except [ones on this list](Hardware-compatibility-list) are also welcome. Especially Acer, Asus, Lenovo, Panasonic, Samsung, Sony Vaio and Toshiba.
+All laptop models except [ones on this list](Hardware-compatibility-list) are also welcome. Especially **Acer, Asus, Lenovo, Panasonic, Samsung, Sony Vaio and Toshiba**.
+
+Power supplies, RAM and hard drives are not required - I have plenty of spare parts.
