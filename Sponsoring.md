@@ -27,3 +27,13 @@ One of my priorities is to find out and describe a way to bypass built-in securi
 #### Other equipment
 
 All laptop models except [ones on this list](Hardware-compatibility-list) are also welcome. Especially **Acer, Asus, Lenovo, Panasonic, Samsung, Sony Vaio and Toshiba**. Power supplies, RAM and hard drives are not required.
+
+#### Address
+
+My postal address is:
+
+Tomasz Klim
+Klim Baron Business Solutions Sp. o.o.
+ul. Święty Marcin 29/8
+61-806 Poznań
+POLAND
