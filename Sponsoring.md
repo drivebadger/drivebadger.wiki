@@ -14,7 +14,7 @@ If you want to send me some money, you can do it [directly from this page](https
 
 ## Want to send computer equipment?
 
-As you probably already know, computer [boot process](Understanding-the-attack-phases) differs in various details between vendors. The most expensive part of maintaining Drive Badger project is to get [more and more computers](Hardware-compatibility-list) to test and discover these little details and document them [here](Troubleshooting), so Drive Badger is usable not only for IT professionals.
+As you probably already know, computer [boot process](Understanding-the-attack-phases) differs in various details between vendors. The most expensive part of maintaining Drive Badger project is to get [more and more computers](Hardware-compatibility-list) to test and discover those little details and document them [here](Troubleshooting), so Drive Badger is usable not only for IT professionals.
 
 #### Priority list
 
@@ -24,5 +24,28 @@ One of my priorities is to find out and describe a way to bypass built-in securi
 - [Lenovo ThinkCentre M75q Gen 2](https://www.lenovo.com/pl/pl/desktops/thinkcentre/m-series-tiny/ThinkCentre-M75q-Gen-2/p/11TC1MTM7G2)
 - any M1-based model of Apple Macbook or Mac Mini
 
+#### Other equipment
 
+laptop models:
 
+- Acer
+- Asus VivoBook, ZenBook, ROG Strix
+- Samsung
+- Sony Vaio
+- Toshiba
+- HP Probook / EliteBook / Stream / Spectre x360
+- Dell except Inspiron/Latitude - Vostro, XPS, Precision, Alienware, Latitude XT3
+- Lenovo except IdeaPad - especially Yoga, Legion, ThinkPad, Helix, X1 Carbon, Gaming
+- Polaroid
+- Panasonic Toughbook
+- Getac
+- KUU Xbook
+
+other computers:
+
+- Dell Embedded Box PC
+- Dell IoT Dell Edge Gateway
+- Gigabyte BRIX
+- Intel NUC
+- Lenovo ThinkCentre M7xx / M9xx
+- Zotac ZBOX
