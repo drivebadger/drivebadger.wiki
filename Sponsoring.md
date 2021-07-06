@@ -26,26 +26,4 @@ One of my priorities is to find out and describe a way to bypass built-in securi
 
 #### Other equipment
 
-laptop models:
-
-- Acer
-- Asus VivoBook, ZenBook, ROG Strix
-- Samsung
-- Sony Vaio
-- Toshiba
-- HP Probook / EliteBook / Stream / Spectre x360
-- Dell except Inspiron/Latitude - Vostro, XPS, Precision, Alienware, Latitude XT3
-- Lenovo except IdeaPad - especially Yoga, Legion, ThinkPad, Helix, X1 Carbon, Gaming
-- Polaroid
-- Panasonic Toughbook
-- Getac
-- KUU Xbook
-
-other computers:
-
-- Dell Embedded Box PC
-- Dell IoT Dell Edge Gateway
-- Gigabyte BRIX
-- Intel NUC
-- Lenovo ThinkCentre M7xx / M9xx
-- Zotac ZBOX
+All laptop models except [ones on this list](Hardware-compatibility-list) are also welcome. Especially Acer, Asus, Lenovo, Panasonic, Samsung, Sony Vaio and Toshiba.
