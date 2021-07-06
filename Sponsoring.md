@@ -16,3 +16,13 @@ If you want to send me some money, you can do it [directly from this page](https
 
 As you probably already know, computer [boot process](Understanding-the-attack-phases) differs in various details between vendors. The most expensive part of maintaining Drive Badger project is to get [more and more computers](Hardware-compatibility-list) to test and discover these little details and document them [here](Troubleshooting), so Drive Badger is usable not only for IT professionals.
 
+#### Priority list
+
+One of my priorities is to find out and describe a way to bypass built-in security mechanisms in particular hardware. Because of them, I'm open for donating or even lending the following computers:
+
+- [Microsoft Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)
+- [Lenovo ThinkCentre M75q Gen 2](https://www.lenovo.com/pl/pl/desktops/thinkcentre/m-series-tiny/ThinkCentre-M75q-Gen-2/p/11TC1MTM7G2)
+- any M1-based model of Apple Macbook or Mac Mini
+
+
+
