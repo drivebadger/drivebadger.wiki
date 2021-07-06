@@ -31,9 +31,10 @@ All laptop models except [ones on this list](Hardware-compatibility-list) are al
 #### Address
 
 My postal address is:
-
+```
 Tomasz Klim
 Klim Baron Business Solutions Sp. o.o.
 ul. Święty Marcin 29/8
 61-806 Poznań
 POLAND
+```
