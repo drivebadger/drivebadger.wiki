@@ -16,6 +16,8 @@ If you want to send me some money, you can do it [directly from this page](https
 
 As you probably already know, computer [boot process](Understanding-the-attack-phases) differs in various details between vendors. One of the most expensive aspects of maintaining Drive Badger project is to get [more and more computers](Hardware-compatibility-list) to test and discover those little details and document them [here](Troubleshooting), so Drive Badger is usable not only for IT professionals.
 
+If you can't or don't want to send money, you can directly donate the computer equipment. Used and refurbished equipment is also welcome.
+
 #### Priority list
 
 One of my priorities is to find out and describe a way to bypass built-in security mechanisms in particular hardware. Because of them, I'm open for donating or even lending the following computers:
