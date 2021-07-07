@@ -1,3 +1,7 @@
+## July 2021
+
+- Windows 11 is officially supported and joins the group of continuously retested systems
+
 ## June 2021
 
 - added support for [VeraCrypt](Encryption-support-(VeraCrypt)) encryption
