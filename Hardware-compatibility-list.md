@@ -20,7 +20,7 @@ Drive Badger was tested on the following hardware:
 |  | Intel Classmate PC | Atom N450 |  |
 |  | Lenovo V14-IIL | Core i5-1035G1 |  |
 |  | Lenovo Z50-70 | Core i5-4210U |  |
-|  | MSI Apache Pro GE62 | Core i7-6xxx |  |
+|  | MSI Apache Pro GE62 | Core i7-6700HQ |  |
 |  | MSI Leopard GL75 10SCXR | Core i7-10750H |  |
 |  | MSI Omen GL75 9SC | Core i7-9750H | [some USB ports not bootable](Hardware-test-log#msi-omen-gl75-9sc-core-i7-9750h) |
 | thin client | Asus Eee Box B202 | Atom N270 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
