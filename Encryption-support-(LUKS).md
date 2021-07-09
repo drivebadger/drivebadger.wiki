@@ -2,11 +2,11 @@ Drive Badger is able to automatically detect and decrypt LUKS-encrypted partitio
 
 ## How to provide decryption keys?
 
-See [luks-demo](https://github.com/drivebadger/luks-demo) repository. It contains a sample `luks.keys` file.
+See [keys-luks-demo](https://github.com/drivebadger/keys-luks-demo) repository. It contains a sample `luks.keys` file.
 
 You can configure multiple such repositories - each such repository should:
 
-- be cloned to `/opt/drivebadger/config/luks-yourchosenname` local directory on your Drive Badger persistent partition
+- be cloned to `/opt/drivebadger/config/keys-luks-yourchosenname` local directory on your Drive Badger persistent partition
 - contain `luks.keys` file with proper contents (see below)
 
 Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
