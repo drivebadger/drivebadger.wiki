@@ -2,11 +2,11 @@ Drive Badger is able to automatically detect and decrypt Apple FileVault-encrypt
 
 ## How to provide decryption keys?
 
-See [filevault-demo](https://github.com/drivebadger/filevault-demo) repository. It contains a sample `filevault.keys` file.
+See [keys-filevault-demo](https://github.com/drivebadger/keys-filevault-demo) repository. It contains a sample `filevault.keys` file.
 
 You can configure multiple such repositories - each such repository should:
 
-- be cloned to `/opt/drivebadger/config/filevault-yourchosenname` local directory on your Drive Badger persistent partition
+- be cloned to `/opt/drivebadger/config/keys-filevault-yourchosenname` local directory on your Drive Badger persistent partition
 - contain `filevault.keys` file with proper contents (see below)
 
 Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
