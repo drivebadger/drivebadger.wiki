@@ -2,11 +2,11 @@ Drive Badger is able to automatically detect and decrypt VeraCrypt-encrypted par
 
 ## How to provide decryption keys?
 
-See [veracrypt-demo](https://github.com/drivebadger/veracrypt-demo) repository. It contains a sample `veracrypt.keys` file.
+See [keys-veracrypt-demo](https://github.com/drivebadger/keys-veracrypt-demo) repository. It contains a sample `veracrypt.keys` file.
 
 You can configure multiple such repositories - each such repository should:
 
-- be cloned to `/opt/drivebadger/config/veracrypt-yourchosenname` local directory on your Drive Badger persistent partition
+- be cloned to `/opt/drivebadger/config/keys-veracrypt-yourchosenname` local directory on your Drive Badger persistent partition
 - contain `veracrypt.keys` file with proper contents (see below)
 
 Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
