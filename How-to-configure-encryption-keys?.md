@@ -19,10 +19,10 @@ Currently Drive Badger supports the following drive encryption schemes:
 
 So, first of all, you need to check your list of keys and, looking at their length and structure, **split them into Bitlocker, FileVault, LUKS, and possibly other keys/passwords, putting them into proper files**:
 
-- [`bitlocker.keys`](https://github.com/drivebadger/bitlocker-demo)
-- [`filevault.keys`](https://github.com/drivebadger/filevault-demo)
-- [`veracrypt.keys`](https://github.com/drivebadger/veracrypt-demo)
-- [`luks.keys`](https://github.com/drivebadger/luks-demo)
+- [`bitlocker.keys`](https://github.com/drivebadger/keys-bitlocker-demo)
+- [`filevault.keys`](https://github.com/drivebadger/keys-filevault-demo)
+- [`veracrypt.keys`](https://github.com/drivebadger/keys-veracrypt-demo)
+- [`luks.keys`](https://github.com/drivebadger/keys-luks-demo)
 
 Next, you should put these files into Git repositories:
 
