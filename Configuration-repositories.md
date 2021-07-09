@@ -22,10 +22,10 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 - [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - exclude irrelevant, software development-related files
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files (multimedia, games, caches, telemetry)
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
-- [`bitlocker-demo`](https://github.com/drivebadger/bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
-- [`filevault-demo`](https://github.com/drivebadger/filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
-- [`veracrypt-demo`](https://github.com/drivebadger/veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
-- [`luks-demo`](https://github.com/drivebadger/luks-demo) - sample `luks.keys` file (meant to be forked, not installed directly)
+- [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
+- [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
+- [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
+- [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - sample `luks.keys` file (meant to be forked, not installed directly)
 
 ## Installing
 
