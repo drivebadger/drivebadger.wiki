@@ -6,7 +6,7 @@ The exact booting procedure differs between Apple hardware models, particularly 
 
 You can see the detailed manual [here](https://support.apple.com/guide/mac-help/change-your-mac-startup-disk-mchlp1034/mac).
 
-## I don't have an Option key
+## I don't have an Option key on my keyboard
 
 [Non-Apple keyboards don't have Option key](https://www.macworld.co.uk/how-to/option-key-mac-3462401/) - instead, standard PC keyboards have **left Alt** key:
 
