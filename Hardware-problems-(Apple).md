@@ -1,0 +1,11 @@
+## I can't get into Boot menu on Mac OS
+
+The exact booting procedure differs between Apple hardware models, particularly there are differences between models:
+- with vs without [Apple T2 Security Chip](https://support.apple.com/en-us/HT208862)
+- with Intel CPU vs with [Apple M1 CPU](https://support.apple.com/en-us/HT211814)
+
+You can see the detailed manual [here](https://support.apple.com/guide/mac-help/change-your-mac-startup-disk-mchlp1034/mac).
+
+## I don't have an Option key
+
+[Non-Apple keyboards don't have Option key](https://www.macworld.co.uk/how-to/option-key-mac-3462401/) - instead, standard PC keyboards have **left Alt** key:
