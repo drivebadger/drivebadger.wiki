@@ -33,7 +33,7 @@ Drive Badger was tested on the following hardware:
 |  | Dell OptiPlex 7010 | Core i3-3220 |  |
 |  | Dell OptiPlex 7070 | Core i7-9700 |  |
 |  | Dell OptiPlex 9010 | Core i7-3770 |  |
-|  | Mac Mini A1347 | Core i5 |  |
+|  | Mac Mini A1347 | Core i5-3210M |  |
 | entry server | HP Microserver G8 | Celeron G1610T |  |
 |  | HP Microserver G10 | AMD Opteron X3421 APU |  |
 |  | HP Microserver G10+ | Xeon E-2224 |  |
