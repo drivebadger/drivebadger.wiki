@@ -6,7 +6,7 @@ The exact booting procedure differs between Apple hardware models, particularly 
 
 You can see the detailed manual [here](https://support.apple.com/guide/mac-help/change-your-mac-startup-disk-mchlp1034/mac).
 
-When you get into boot menu, you will see something similar to this screen (graphics style relies on Mac OS version):
+When you get into boot menu, you should see something similar to this screen (graphics style relies on Mac OS version):
 
 <img src="https://www.kali.org/docs/installation/hard-disk-install-on-mac/boot-mac-usb-efi.png" width="600">
 
