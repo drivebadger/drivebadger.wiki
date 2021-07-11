@@ -1,8 +1,8 @@
 ## I can't get into boot menu on Mac OS
 
 The exact booting procedure differs between Apple hardware models, particularly there are differences between models:
-- with vs without [Apple T2 Security Chip](https://support.apple.com/en-us/HT208862)
-- with Intel CPU vs with [Apple M1 CPU](https://support.apple.com/en-us/HT211814)
+- with vs without [Apple T2 Security Chip](https://support.apple.com/en-us/HT208862) (2018+ models)
+- with Intel CPU vs with [Apple M1 CPU](https://support.apple.com/en-us/HT211814) (2020+ models)
 
 You can see the detailed manual [here](https://support.apple.com/guide/mac-help/change-your-mac-startup-disk-mchlp1034/mac).
 
