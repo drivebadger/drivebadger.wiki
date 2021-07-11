@@ -10,4 +10,4 @@ You can see the detailed manual [here](https://support.apple.com/guide/mac-help/
 
 [Non-Apple keyboards don't have Option key](https://www.macworld.co.uk/how-to/option-key-mac-3462401/) - instead, standard PC keyboards have **left Alt** key:
 
-<img src="https://payload.pl/wp-content/uploads/2021/07/keyboard-pc-vs-mac.png">
+<img src="https://payload.pl/wp-content/uploads/2021/07/keyboard-pc-vs-mac.png" width="500">
