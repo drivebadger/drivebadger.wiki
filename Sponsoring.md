@@ -24,7 +24,7 @@ One of my priorities is to find out and describe a way to bypass built-in securi
 
 - [Microsoft Surface Pro X for Business](https://www.microsoft.com/en-us/surface/business/surface-pro-x)
 - [Lenovo ThinkCentre M75q Gen 2](https://www.lenovo.com/pl/pl/desktops/thinkcentre/m-series-tiny/ThinkCentre-M75q-Gen-2/p/11TC1MTM7G2)
-- any M1-based model of Apple Macbook or Mac Mini
+- any [M1-based model](https://support.apple.com/en-us/HT211814) of Apple Macbook or Mac Mini
 
 #### Other equipment
 
