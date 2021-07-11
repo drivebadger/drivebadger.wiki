@@ -1,10 +1,17 @@
-## I can't get into Boot menu on Mac OS
+## I can't get into boot menu on Mac OS
 
 The exact booting procedure differs between Apple hardware models, particularly there are differences between models:
 - with vs without [Apple T2 Security Chip](https://support.apple.com/en-us/HT208862)
 - with Intel CPU vs with [Apple M1 CPU](https://support.apple.com/en-us/HT211814)
 
 You can see the detailed manual [here](https://support.apple.com/guide/mac-help/change-your-mac-startup-disk-mchlp1034/mac).
+
+When you get into boot menu, you will see something similar to this screen (graphics style relies on Mac OS version):
+
+<img src="https://www.kali.org/docs/installation/hard-disk-install-on-mac/boot-mac-usb-efi.png" width="600">
+
+To boot Kali Linux and Drive Badger, you should choose "EFI Boot" option.
+
 
 ## I don't have an Option key on my keyboard
 
