@@ -10,7 +10,7 @@ When you get into boot menu, you should see something similar to this screen (gr
 
 <img src="https://www.kali.org/docs/installation/hard-disk-install-on-mac/boot-mac-usb-efi.png" width="600">
 
-To boot Kali Linux and Drive Badger, you should choose "EFI Boot" option.
+Depending on your Mac version, as well as chosen Kali Linux image, you can see both "Windows" and "EFI Boot" devices, or only "Windows". Both of them should work, but your primary choice should be "EFI Boot", if available (faster, native 64-bit). If not, choose "Windows".
 
 
 ## I don't have an Option key on my keyboard
