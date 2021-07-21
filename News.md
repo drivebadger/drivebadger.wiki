@@ -1,6 +1,11 @@
 ## July 2021
 
 - Windows 11 is officially supported and joins the group of continuously retested systems
+- Drive Badger can be run in new mode, as primary OS on Raspberry Pi or any other computer with Debian/Ubuntu - this new mode leverages all [configuration](Configuration-repositories) and [hooks](Hook-repositories), and brings support for:
+  - MTP devices: phones, tablets etc.
+  - PTP devices: mainly photo cameras, but also phones etc.
+  - external USB drives (when it's [impossible to exfiltrate data](Hardware-problems-(damaged-USB-ports)) straight from victim computer)
+
 
 ## June 2021
 
