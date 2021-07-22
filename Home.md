@@ -1,6 +1,6 @@
 ## What is Drive Badger?
 
-Drive Badger is a tool for data exfiltration – which means, for **copying data from the computer to external USB drive**. However, unlike many tools from IT security area, Drive Badger is not a Proof-of-Concept kind of tool, bringing some groundbreaking techniques. Everything, what it does, can be as well done manually.
+Drive Badger is a tool for data exfiltration – which means, for **copying data from the computers and mobile devices to external USB drive**. However, unlike many tools from IT security area, Drive Badger is not a Proof-of-Concept kind of tool, bringing some groundbreaking techniques. Everything, what it does, can be as well done manually.
 
 The purpose of Drive Badger is to **change the economics of covert data exfiltration attacks - make them more affordable**, by reducing the overall risk of the operation, and also by lowering the entry threshold for the attack operator.
 
