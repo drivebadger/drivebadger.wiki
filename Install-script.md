@@ -26,5 +26,5 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 # make sure that these are all repositories you need, and then continue...
 
-cd /opt/drivebadger/2020.3 && ./install.sh
+cd /opt/drivebadger/setup/2020.3 && ./install.sh
 ```
