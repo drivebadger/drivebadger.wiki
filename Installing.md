@@ -40,7 +40,7 @@ git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 
 4. Open the terminal, execute `sudo su -` to become root, and execute:
 
-`cd /opt/drivebadger/2020.3 && ./install.sh`
+`cd /opt/drivebadger/setup/2020.3 && ./install.sh`
 
 This will:
 
