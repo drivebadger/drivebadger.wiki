@@ -27,7 +27,7 @@ Drive Badger is built on top of Kali Linux. Thus is leverages mechanisms like:
 - it is caught in the act (including after the attack has finished, but Kali Linux is still working)
 - you use the non-encrypted persistent partition (it is required for some old platforms)
 
-[Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) is built on top of Debian Linux with systemd version 229 or newer, or its clone, eg. Ubuntu, Raspbian or any other.
+[Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) is built on top of Debian Linux with systemd version 229 or newer, or its clone, eg. Ubuntu, Raspbian or any other. [More details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) are provided in its dedicated Wiki.
 
 # How it works
 
