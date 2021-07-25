@@ -31,15 +31,22 @@ Drive Badger was tested with the below operating systems:
     - Windows Embedded Standard 2009 (XP SP3)
 
 
+## Mobile systems
+
+[Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) was tested with the below operating systems:
+
+- Android
+- Apple iOS (iPhone), iPadOS
+- Windows Phone 8/10
+- Blackberry OS
+
+
 ## Incompatible systems
 
 - systems for mobile phones, tablets and specialized handheld devices:
-    - Android
-    - Apple iOS (iPhone), iPadOS
-    - Blackberry
     - Symbian
 - Windows editions for hardware architectures other than `x86` (`i386` or Intel) and `x86_64` (`amd64`)
-    - Windows Phone
+    - Windows Phone 7
     - Windows Mobile
     - Windows CE
     - Windows Embedded Compact 2013
