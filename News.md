@@ -19,3 +19,7 @@
 ## March 2021
 
 - finally added support for exfiltrating Mac OS (including new APFS filesystem and [FileVault](Encryption-support-(FileVault)) encryption)
+
+## Earlier history
+
+See full project history since April 2017 on [this page](https://drivebadger.com/history.html).
