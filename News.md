@@ -22,4 +22,4 @@
 
 ## Earlier history
 
-See full project history since April 2017 on [this page](https://drivebadger.com/history.html).
+- see full project history since April 2017 on [this page](https://drivebadger.com/history.html)
