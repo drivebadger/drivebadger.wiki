@@ -38,13 +38,13 @@ Drive Badger was tested with the below operating systems:
 - Android from 4.0 to 11 ([details here](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems))
 - Apple iOS (iPhone), iPadOS
 - Windows Phone 8/10
+- Symbian 9.3
 - Blackberry OS
 
 
 ## Incompatible systems
 
-- systems for mobile phones, tablets and specialized handheld devices:
-    - Symbian
+- systems for mobile phones, tablets and specialized handheld devices other than listed above
 - Windows editions for hardware architectures other than `x86` (`i386` or Intel) and `x86_64` (`amd64`)
     - Windows Phone 7
     - Windows Mobile
