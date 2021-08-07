@@ -26,9 +26,9 @@ So, the real purpose of Drive Badger is to **change the economics of covert data
 
 ## My country bought Pegasus (or any similar solution). Do our police officers still need Drive Badger for anything?
 
-Pegasus is [very expensive](https://docs.google.com/spreadsheets/d/1Ux0WeL-K4NOZTEQgJXuRzHPcG_ewKmcMNADuFhamytg/edit?usp=sharing). Basic license allows tracking only 10 devices. Each another device costs $10k - and of course this needs to be paid by your employer (eg. police).
+Pegasus is [very expensive](https://docs.google.com/spreadsheets/d/1Ux0WeL-K4NOZTEQgJXuRzHPcG_ewKmcMNADuFhamytg/edit?usp=sharing). Basic license allows tracking only 10 devices. Each another device costs $10k - and of course this needs to be paid by your employer (eg. police). This fact will always limit its use only against the most dangerous criminals.
 
-So, **from your individual perspective** as an officer, you either are the lucky guy who has been granted access, or not. And you either can use Pegasus as your career booster, or not. **This is not your decision.**
+**From your individual perspective** as an officer, you either are the lucky guy who has been granted access, or not. And you either can use Pegasus as your career booster, or not. **This is not your decision.**
 
 On the contrary, Drive Badger is fully open source project. You get all the software and manuals for free. What you need, is:
 - time to read and understand everything
