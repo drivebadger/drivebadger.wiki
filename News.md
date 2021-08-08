@@ -1,3 +1,8 @@
+## August 2021
+
+- added [detailed comparison](https://docs.google.com/spreadsheets/d/1Ux0WeL-K4NOZTEQgJXuRzHPcG_ewKmcMNADuFhamytg/edit?usp=sharing) between Drive Badger and competitive tools for lawful interception
+
+
 ## July 2021
 
 - Windows 11 is officially supported and joins the group of continuously retested systems
