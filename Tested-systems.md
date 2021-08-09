@@ -43,7 +43,7 @@ Drive Badger was tested with the below operating systems:
 
 ## Incompatible systems
 
-- Blackberry OS
+- Blackberry 10 OS
 - systems for mobile phones, tablets and specialized handheld devices other than listed above
 - Windows editions for hardware architectures other than `x86` (`i386` or Intel) and `x86_64` (`amd64`)
     - Windows Phone 7
