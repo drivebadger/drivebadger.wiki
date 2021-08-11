@@ -36,7 +36,7 @@ Drive Badger was tested with the below operating systems:
 [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) was tested with the below operating systems:
 
 - Android from 4.0 to 11 ([details here](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems))
-- Apple iOS (iPhone), iPadOS
+- Apple iOS 14 ([iPhone](https://en.wikipedia.org/wiki/List_of_iOS_and_iPadOS_devices)), iPadOS
 - Windows Phone 8/10
 - Symbian 9.3
 
