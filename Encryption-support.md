@@ -41,7 +41,7 @@ Currently Drive Badger supports the following partition types and filesystems fo
 |  |  | - TrueCrypt partitions |
 
 
-# Encryption key storage
+# Key storage
 
 Drive Badger uses 2 types of encryption keys:
 - keys assigned to given drive (matched by model and serial number)
@@ -65,6 +65,14 @@ Most of such files contain exactly 1 key, which is valid for all encrypted parti
 Keys directory location and behaviour differs between Drive Badger and [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) modes:
 
 1. In Drive Badger mode, keys directory location is pointed by script `/opt/drivebadger/internal/kali/get-keys-directory.sh` - and it is relative to persistent partition mount point, and created automatically if not exists.
+
+Sample file paths:
+```
+/run/live/persistence/sda3/.files/.keys/TNS5193TGS38SG.apfs
+/run/live/persistence/sda3/.files/.keys/NS11N546911301H05.bitlocker
+```
+
+Where `TNS5193TGS38SG` and `NS11N546911301H05` are drive serial numbers (depending on hardware, this string can contain just serial number, or serial number prepended by full drive model).
 
 2. Mobile Badger doesn't support target drive encryption, so for operator safety, there are some differences:
 	- keys directory **needs to be created manually** on target drive, as `.support/.keys`, `.files/.keys` or `files/keys` subdirectory
