@@ -70,9 +70,10 @@ Sample file paths:
 ```
 /run/live/persistence/sda3/.files/.keys/TNS5193TGS38SG.apfs
 /run/live/persistence/sda3/.files/.keys/NS11N546911301H05.bitlocker
+/run/live/persistence/sda3/.files/.keys/SanDisk_SD9SN8W2T00_19259H456424.veracrypt
 ```
 
-Where `TNS5193TGS38SG` and `NS11N546911301H05` are drive serial numbers (depending on hardware, this string can contain just serial number, or serial number prepended by full drive model).
+Where `TNS5193TGS38SG`, `NS11N546911301H05` and `SanDisk_SD9SN8W2T00_19259H456424` are drive serial numbers (depending on various hardware details, this string can contain just the serial number, or serial number prepended by full drive model).
 
 2. Mobile Badger doesn't support target drive encryption, so for operator safety, there are some differences:
 	- keys directory **needs to be created manually** on target drive, as `.support/.keys`, `.files/.keys` or `files/keys` subdirectory
