@@ -21,8 +21,8 @@ Let's start from gathering information. What you need to know before starting pl
 - where software developers, graphics and marketing specialists are located (or other positions, that typically have faster computers, but store much more data on them)
 - which computers are "interesting" and why? which aren't? are there any "conditionally interesting" computers?
 - from "interesting" computers, which are the most important ones?
-- what about their drive encryption policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
-- are you able to get (eg. buy from IT employee) recovery codes for encrypted drives? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
+- what about their [drive encryption](Encryption-support) policies? do they also encrypt drives in computers that are left in the office? or just in laptops that are taken home?
+- are you able to get (eg. buy from IT employee) [recovery codes for encrypted drives](How-to-configure-encryption-keys%3F)? maybe they use recovery codes based on computer serial numbers - are you able to get such serials, eg. for newly bought computers?
 - are you able to calculate the possible schemes of generating recovery codes from serial numbers, and safely verify them on a few different computers before going any further with the attack?
 - are you looking for something particular? or just for anything useful/valuable?
 - what about cameras and other forms of physical security? for example access cards allowing access to certain rooms only? how to circumvent all of these?
