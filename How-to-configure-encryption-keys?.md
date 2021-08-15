@@ -62,7 +62,7 @@ Lists directly containing drive serial numbers are very rare (maybe except some 
 
 ### The last resort
 
-If you don't have enough data to assign each password with drive, you can still try to **reduce** the number of passwords to search on each exfiltrated computer, by breaking the big list into smaller pieces using the information that you have - not into individual computers, but into:
+If you don't have enough data to assign each password to particular drive, you can still try to **reduce** the number of passwords to search on each exfiltrated computer, by breaking the big list into smaller pieces using the information that you have - not into individual computers, but into:
 - professions
 - departments
 - buildings (or cities)
