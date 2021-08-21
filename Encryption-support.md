@@ -16,9 +16,8 @@ Currently Drive Badger supports the following drive encryption schemes and key m
 | ---------- | ----------| -------------- |
 | [Apple FileVault](Encryption-support-(FileVault))  | - user password |  |
 |  | - recovery key |  |
-|  | - clear key |  |
 | [Bitlocker](Encryption-support-(Bitlocker))  | - recovery key | - user password |
-|  |  | - PIN |
+|  | - clear key | - PIN |
 |  |  | - FVEK file |
 |  |  | - TPM interaction |
 | [LUKS](Encryption-support-(LUKS))  | - user password (all 8 keyslots) | - keyfile |
