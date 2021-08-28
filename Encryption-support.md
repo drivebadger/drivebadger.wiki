@@ -32,8 +32,8 @@ Currently Drive Badger supports the following partition types and filesystems fo
 
 | Encryption scheme | Supported | Not supported  |
 | ---------- | ----------| -------------- |
-| [Apple FileVault](Encryption-support-(FileVault))  | - APFS filesystems | - HFS+ filesystems |
-| [Bitlocker](Encryption-support-(Bitlocker))  | - FUSE-supported filesystems | |
+| [Apple FileVault](Encryption-support-(FileVault))  | - APFS filesystem | - HFS+ filesystem |
+| [Bitlocker](Encryption-support-(Bitlocker))  | - NTFS filesystem | - FAT filesystem |
 | [LUKS](Encryption-support-(LUKS))  | - all filesystems | |
 | [VeraCrypt](Encryption-support-(VeraCrypt))  | - system partitions | - non-system partitions |
 |  | - FUSE-supported filesystems | - hidden partitions |
