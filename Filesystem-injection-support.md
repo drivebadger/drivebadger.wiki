@@ -27,3 +27,22 @@ Injectors may not be run at all, or may fail, in many circumstances:
    - NFS share exported in read-only or partially read-only mode
 3. `mount` operation in `rw` mode fails for any other reason - eg. NTFS partitions after unclean shutdown can be mounted in read-only mode without errors, but fail to mount in read-write mode.
 4. Too many data on exfiltrated partition - exfiltration stopped by user before finish, and before injection attempt.
+
+## Data exfiltration and injection general flow
+
+Drive Badger processes all partitions in particular order:
+
+1. Mounts partition as read-only.
+2. Processes hooks.
+3. Performs actual data exfiltration (rsync).
+4. Unmounts partition.
+5. If any injector script is found:
+   - mounts partition once again as read-write
+   - runs chosen injector script
+   - unmounts it again
+
+## Order of executing injectors
+
+Injectors
+
+`get-injector-script.sh`
