@@ -2,7 +2,7 @@ While Drive Badger's main functionality is data exfiltration, it is also able to
 
 ## Injectors
 
-Injectors are simple scripts, located inside `/wrzuty/drivebadger/injectors` directory, that are executed:
+Injectors are simple scripts, located inside `/opt/drivebadger/injectors` directory, that are executed:
 
 - after completing data exfiltration from given partition (or network share), and
 - after remounting it to read-write mode (if possible)
