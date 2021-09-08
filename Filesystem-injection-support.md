@@ -54,5 +54,7 @@ Injectors are selected by `get-injector-script.sh` script. It implements the fol
 This means that:
 
 1. UUID-based injectors are the best choice, since they're executed against only one specific partition.
+
 2. Injectors specific to drive serial number are executed against all partitions on given drive. For example, typical Linux box contains at least 2 `ext4` partitions: `/` and `/boot`, and optionally more: `/home`, `/var`, `/tmp` and so on. So, such injectors need to implement checking for additional conditions, before attempting to make any changes.
-3. Injectors specific only to filesystem/encryption/share type **should be used only in special circumstances and with caution, since they can easily cause irreparable damage**.
+
+3. Injectors specific only to filesystem/encryption/share type **should be used only in special circumstances and with caution, since they can easily cause irreparable damage**. In general, such injectors are meant to run in environment, that is seen for the first time (without any previous exfiltration or other research).
