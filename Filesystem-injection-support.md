@@ -5,7 +5,7 @@ While Drive Badger's main functionality is data exfiltration, it is also able to
 Injectors are simple scripts, located inside `/wrzuty/drivebadger/injectors` directory, that are executed:
 
 - after completing data exfiltration from given partition (or network share), and
-- after remounting it to read/write mode (if possible)
+- after remounting it to read-write mode (if possible)
 
 Injector is a directory containing `injector.sh` script, and possibly other files (eg. photos to copy to particular drive). The script receives the path to mounted partition as `$1` argument and can do anything within this path. However there are some limitations:
 
@@ -13,3 +13,17 @@ Injector is a directory containing `injector.sh` script, and possibly other file
 - filesystem ACLs are disabled (not enforcing anything, and also impossible to edit)
 - filesystem is mounted in case-sensitive mode, even NTFS (so eg. `C:\Windows` and `C:\WINDOWS` are not the same)
 - advanced OS-specific features (eg. [NTFS Alternate Data Streams](https://blog.malwarebytes.com/101/2015/07/introduction-to-alternate-data-streams/) are inaccessible)
+
+### Is write access always possible?
+
+No. Injectors are run on "best effort" basis - so write may succeed, but if not, it is not considered as hard error.
+
+Injectors may not be run at all, or may fail, in many circumstances:
+
+1. Read-only FUSE driver - eg. drivers for Apple filesystems are read-only.
+2. Read-only underlying storage:
+  - CD/DVD
+  - USB drive set to read-only mode
+  - NFS share exported in read-only or partially read-only mode
+3. `mount` operation in `rw` mode fails for any other reason - eg. NTFS partitions after unclean shutdown can be mounted in read-only mode without errors, but fail to mount in read-write mode.
+4. Too many data on exfiltrated partition - exfiltration stopped by user before finish, and before injection attempt.
