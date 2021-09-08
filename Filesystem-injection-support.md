@@ -26,7 +26,7 @@ Injectors may not be run at all, or may fail, in many circumstances:
    - USB drive set to read-only mode
    - NFS share exported in read-only or partially read-only mode
 3. `mount` operation in `rw` mode fails for any other reason - eg. NTFS partitions after unclean shutdown can be mounted in read-only mode without errors, but fail to mount in read-write mode.
-4. Too many data on exfiltrated partition - exfiltration stopped by user before finish, and before injection attempt.
+4. Too much data on exfiltrated partition - exfiltration stopped by user before injection attempt.
 
 ## Data exfiltration and injection general flow
 
@@ -40,6 +40,8 @@ Drive Badger processes all partitions in particular order:
    - mounts partition once again as read-write
    - runs chosen injector script
    - unmounts it again
+
+Exception: [VeraCrypt](Encryption-support-(VeraCrypt)) system partitions are opened in read-write mode from the beginning, and then exfiltrated and injected in a single run.
 
 ## Order of executing injectors
 
