@@ -1,7 +1,11 @@
+## September 2021
+
+- added support for filesystem injection (making changes to exfiltrated partitions, after exfiltration is finished), along with [documentation](Filesystem-injection-support) and [a few examples](https://github.com/drivebadger/injectors-playground)
+
 ## August 2021
 
 - added support for MMC drives
-- added [detailed comparison](https://docs.google.com/spreadsheets/d/1Ux0WeL-K4NOZTEQgJXuRzHPcG_ewKmcMNADuFhamytg/edit?usp=sharing) between Drive Badger and competitive tools for lawful interception
+- added [detailed comparison](https://tinyurl.com/pegasus-vs) between Drive Badger and competitive tools for lawful interception
 - finally implemented proper loading of drive encryption keys previously matched to current drive
 
 
