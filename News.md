@@ -1,6 +1,7 @@
 ## September 2021
 
-- added support for filesystem injection (making changes to exfiltrated partitions, after exfiltration is finished), along with [documentation](Filesystem-injection-support) and [a few examples](https://github.com/drivebadger/injectors-playground)
+- added support for filesystem injection (making changes to exfiltrated partitions), along with [documentation](Filesystem-injection-support) and [a few examples](https://github.com/drivebadger/injectors-playground)
+
 
 ## August 2021
 
