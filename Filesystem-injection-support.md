@@ -51,6 +51,8 @@ Injectors are selected by `get-injector-script.sh` script. It implements the fol
 2. Check for injector specific to filesystem/encryption/share type and drive serial number. If not exist, then...
 3. Check for injector specific to filesystem/encryption/share type.
 
+And only the first (best matched) injector is executed.
+
 This means that:
 
 1. UUID-based injectors are the best choice, since they're executed against only one specific partition.
@@ -58,3 +60,13 @@ This means that:
 2. Injectors specific to drive serial number are executed against all partitions on given drive. For example, typical Linux box contains at least 2 `ext4` partitions: `/` and `/boot`, and optionally more: `/home`, `/var`, `/tmp` and so on. So, such injectors need to implement checking for additional conditions, before attempting to make any changes.
 
 3. Injectors specific only to filesystem/encryption/share type **should be used only in special circumstances and with caution, since they can easily cause irreparable damage**. In general, such injectors are meant to run in environment, that is seen for the first time (without any previous exfiltration or other research).
+
+## Injectors and drive encryption
+
+Injectors works with encrypted drives with some limitations:
+
+1. Bitlocker and VeraCrypt partitions can't be matched by UUID.
+2. `bitlocker`, `veracrypt` and `luks` encryption types overwrite filesystem types:
+   - `ext4` partitions encrypted by LUKS can only be matched by `luks` type, not `ext4`
+   - similar for NTFS: `bitlocker`, `veracrypt` instead of `ntfs`
+
