@@ -14,7 +14,7 @@ Injector is a directory containing `injector.sh` script, and possibly other file
 - filesystem is mounted in case-sensitive mode, even NTFS (so eg. `C:\Windows` and `C:\WINDOWS` are not the same)
 - advanced OS-specific features (eg. [NTFS Alternate Data Streams](https://blog.malwarebytes.com/101/2015/07/introduction-to-alternate-data-streams/) are inaccessible)
 
-### Is write access always possible?
+## Is write access always possible?
 
 No. Injectors are run on "best effort" basis - so write may succeed, but if not, it is not considered as hard error.
 
@@ -43,7 +43,7 @@ Drive Badger processes all partitions in particular order:
 
 Exception: [VeraCrypt](Encryption-support-(VeraCrypt)) system partitions are opened in read-write mode from the beginning, and then exfiltrated and injected in a single run.
 
-## Order of executing injectors
+## Order of choosing injector to run
 
 Injectors are selected by `get-injector-script.sh` script. It implements the following logic:
 
