@@ -16,6 +16,7 @@ The purpose of Drive Badger is to **change the economics of covert data exfiltra
 - [how to configure encryption keys?](How-to-configure-encryption-keys%3F)
 - [understanding the attack phases](Understanding-the-attack-phases)
 - [planning the big attack](Planning-the-big-attack)
+- [filesystem injection support](Filesystem-injection-support)
 - [troubleshooting](Troubleshooting)
 
 ## Stay current
