@@ -45,6 +45,14 @@ Exception: [VeraCrypt](Encryption-support-(VeraCrypt)) system partitions are ope
 
 ## Order of executing injectors
 
-Injectors
+Injectors are selected by `get-injector-script.sh` script. It implements the following logic:
 
-`get-injector-script.sh`
+1. Check for injector specific to partition UUID. If **not** exist, then...
+2. Check for injector specific to filesystem/encryption/share type and drive serial number. If not exist, then...
+3. Check for injector specific to filesystem/encryption/share type.
+
+This means that:
+
+1. UUID-based injectors are the best choice, since they're executed against only one specific partition.
+2. Injectors specific to drive serial number are executed against all partitions on given drive. For example, typical Linux box contains at least 2 `ext4` partitions: `/` and `/boot`, and optionally more: `/home`, `/var`, `/tmp` and so on. So, such injectors need to implement checking for additional conditions, before attempting to make any changes.
+3. Injectors specific only to filesystem/encryption/share type **should be used only in special circumstances and with caution, since they can easily cause irreparable damage**.
