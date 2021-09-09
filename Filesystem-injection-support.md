@@ -70,3 +70,10 @@ Injectors works with encrypted drives with some limitations:
    - `ext4` partitions encrypted by LUKS can only be matched by `luks` type, not `ext4`
    - similar for NTFS: `bitlocker`, `veracrypt` instead of `ntfs`
 
+## Examples
+
+[`injectors-playground`](https://github.com/drivebadger/injectors-playground) repository contains several examples of simple injectors, that check for existence of particular directory to make sure, that they process correct partition, and then create a simple text file.
+
+Amongst them, there are a bit more interesting examples:
+- scripts that [injects ssh public key](https://github.com/drivebadger/injectors-playground/tree/master/luks) into `/root/.ssh/authorized_keys` file on all LUKS encrypted partitions
+
