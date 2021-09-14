@@ -1,21 +1,13 @@
-## Separate standalone version
+## Update to the latest Kali Linux
 
-- without Kali Linux
-- text-only bootloader and further boot process
-- **avoid graphical mode problems** with several Dell hardware, and some incompatible graphics cards
-- allow **full headless & keyboardless exfiltration** (at least since bootloader stage)
-- probably at the cost of no LUKS encryption of target partition
+## Mobile Badger
 
-## Separate NAS version(s)
-
-- first version - based on Debian headless installer for QNAP
-- what next - research TBD
-- no LUKS encryption of target partition
+- finish reimplementing [old hardware drivers](https://github.com/pisecurity/planter)
+- try to unify event logging between Drive Badger and Mobile Badger
 
 ## Support for disk encryption schemes
 
 - HFS+ (older Mac OS)
-- ESET Endpoint Encryption / FDE (Windows)
 
 ## Support for more disk partition schemes
 
