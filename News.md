@@ -1,7 +1,7 @@
 ## September 2021
 
 - added support for filesystem injection (making changes to exfiltrated partitions), along with [documentation](Filesystem-injection-support) and [a few examples](https://github.com/drivebadger/injectors-playground)
-- reimplemented old hardware drivers for Mobile Badger (now available in a [separate repository](https://github.com/drivebadger/ext-mobile-drivers) to avoid possible copyright problems with future drivers)
+- reimplemented old hardware drivers for Mobile Badger (now available in a [separate repository](https://github.com/drivebadger/ext-mobile-drivers) to avoid possible copyright problems with future drivers), see the [new Wiki page](https://github.com/drivebadger/mobilebadger/wiki/Events-display)
 
 
 ## August 2021
