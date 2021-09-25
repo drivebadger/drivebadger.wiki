@@ -25,7 +25,7 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files (multimedia, games, caches, telemetry)
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
 - [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
-- [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be forked, not installed directly)
+- [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be created from scratch, preferably as private repository)
 - [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
 - [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
 - [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
@@ -53,3 +53,12 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 3. Comments must start from `#` as the first character in line (no leading spaces allowed).
 4. All keys/passwords can be split into multiple `*.keys` files.
 5. Duplicated keys/passwords are allowed, both in the same file and across the files.
+
+## Writing your own `*.uuid` files
+
+1. Empty lines are allowed.
+2. Comments are allowed.
+3. Comments must start from `#` as the first character in line (no leading spaces allowed).
+4. All UUIDs can be split into multiple `*.uuid` files.
+5. Duplicated UUIDs are allowed, both in the same file and across the files.
+6. After each update, `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` script needs to be run.
