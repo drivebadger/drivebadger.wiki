@@ -9,6 +9,8 @@ There are several recognized file names:
 - `filevault.keys` - such file should contain Apple FileVault recovery keys or user passwords, one per line (comments starting from # sign are allowed)
 - `veracrypt.keys` - such file should contain VeraCrypt passwords, one per line (comments starting from # sign are allowed)
 - `luks.keys` - such file should contain LUKS passwords, one per line (comments starting from # sign are allowed)
+- `ignore.uuid` - such file should contain UUID partition identifiers, one per line (comments starting from # sign are allowed)
+- `target.uuid` - such file should contain UUID partition identifiers, one per line (comments starting from # sign are allowed)
 
 Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all.
 
@@ -22,6 +24,8 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 - [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - exclude irrelevant, software development-related files
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files (multimedia, games, caches, telemetry)
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
+- [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
+- [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be forked, not installed directly)
 - [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
 - [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
 - [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
