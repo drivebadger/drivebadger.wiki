@@ -2,7 +2,7 @@
 
 ## Mobile Badger
 
-- finish reimplementing [old hardware drivers](https://github.com/pisecurity/planter)
+- finish implementing [display drivers](https://github.com/drivebadger/mobilebadger/wiki/Events-display)
 - try to unify event logging between Drive Badger and Mobile Badger
 
 ## Support for disk encryption schemes
