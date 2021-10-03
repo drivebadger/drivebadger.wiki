@@ -50,3 +50,7 @@ Tested in June 2021. All 3 USB 2.0 ports didn't allow booting from USB device (t
 
 Tested in June 2021. Found problems:
 - in UEFI boot mode, Kali Linux Live in both 32/64-bit variants is completely skipped during boot, and also not seen in boot menu - booting Drive Badger requires going into UEFI settings and changing boot mode to Legacy (this is a problem, since UEFI settings can be password protected)
+
+### MSI GF63 Thin 10SC (Core i5-10300H)
+
+Tested in September 2021. Found problems exactly as in the above MSI Leopard GL75 10SCXR.
