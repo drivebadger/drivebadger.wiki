@@ -40,7 +40,7 @@ Drive Badger was tested on the following hardware:
 |  | HP Microserver G10 | AMD Opteron X3421 APU |  |
 |  | HP Microserver G10+ | Xeon E-2224 |  |
 | server | Dell PowerEdge R710 | Xeon E5504 | LSI MegaRAID SAS 1078; [no USB 3.0](Hardware-test-log#dell-poweredge-r710-server-2009-model-xeon-e5504-lsi-megaraid-sas-1078) |
-|  | HP ProLiant ML110 G7 |  | HP Smart Array P410 RAID |
+|  | HP ProLiant ML110 G7 | Xeon E3 | HP Smart Array P410 RAID |
 |  | Supermicro X9SCL | Xeon E3-1220 V2 | |
 
 Some of these hardware are our own equipment, [others belong to our clients](Hardware-test-log).
