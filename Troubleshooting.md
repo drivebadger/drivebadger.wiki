@@ -1,6 +1,7 @@
 Any problems with Drive Badger? You will probably want to start troubleshooting from reading these pages:
 
 - [Frequently Asked Questions (technical)](Frequently-Asked-Questions-(technical))
+- [Understanding the boot process](https://github.com/drivebadger/drivebadger/wiki/Understanding-the-boot-process)
 - [Hardware problems (universal)](Hardware-problems-(universal))
 - [Hardware problems (damaged USB ports)](Hardware-problems-(damaged-USB-ports))
 - [Hardware problems (Apple)](Hardware-problems-(Apple))
