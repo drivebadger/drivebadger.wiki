@@ -7,22 +7,22 @@ The purpose of Drive Badger is to **change the economics of covert data exfiltra
 ## Got more questions?
 
 - [general overview](Frequently-Asked-Questions-(beginner))
-- [legal and risk-related questions](Frequently-Asked-Questions-(legal))
+- [legal and risk-related questions](https://github.com/drivebadger/project/wiki/Legal-questions)
 
 ## Ok, I'm interested, what should I read first?
 
 - [recommended hardware](Recommended-hardware) - before you buy anything
 - [how to start?](How-to-start%3F)
-- [how to configure encryption keys?](How-to-configure-encryption-keys%3F)
-- [understanding the attack phases](Understanding-the-attack-phases)
-- [planning the big attack](Planning-the-big-attack)
+- [how to configure encryption keys?](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys)
+- [understanding the boot process](Understanding-the-boot-process)
+- [planning the big attack](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
 - [filesystem injection support](Filesystem-injection-support)
 - [troubleshooting](Troubleshooting)
 
 ## Stay current
 
-- [news](News)
-- [project roadmap](Roadmap)
+- [news](https://github.com/drivebadger/project/wiki/News)
+- [project roadmap](https://github.com/drivebadger/project/wiki/Roadmap)
 
 
 ## Legal information
