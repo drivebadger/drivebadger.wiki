@@ -18,11 +18,11 @@ Persistent partition is encrypted to protect exfiltrated data from being accesse
 
 ## Preventing password leaks
 
-1. First of all, use encrypted persistent partitions where possible. Having some spare Drive Badger devices to handle old computers should be an exception - while in normal circumstances you should always encrypt everything.
+1. First of all, **use encrypted persistent partitions** where possible. Having some spare Drive Badger devices to handle old computers should be an exception - while in normal circumstances you should always encrypt everything.
 
 2. Use different passwords:
 
-- at least for each operator
+- at least for each human, that you want to give access - and different ones for any scripts, in which you plan to hardcode password
 - preferably for each drive (if too complicated, try to use a password scheme for each drive, eg. `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
 - remember that in LUKS you have 8 parallel password slots - so you can define different passwords for multiple operators working with the same drive
 
