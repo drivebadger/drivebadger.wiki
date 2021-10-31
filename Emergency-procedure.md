@@ -22,8 +22,8 @@ Persistent partition is encrypted to protect exfiltrated data from being accesse
 
 2. Use different passwords:
 
-- at least for each human, that you want to give access - and different ones for any scripts, in which you plan to hardcode password
-- preferably for each drive (if too complicated, try to use a password scheme for each drive, eg. `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
+- at least different for each human, that you want to give access - and different ones for any scripts, in which you plan to hardcode passwords
+- preferably different for each single drive (if too complicated, try to use a password scheme for each drive, eg. `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
 - remember that in LUKS you have 8 parallel password slots - so you can define different passwords for multiple operators working with the same drive
 
 3. Use `good` passwords: strong, but easy to remember by attack operators.
