@@ -6,7 +6,7 @@ The purpose of Drive Badger is to **change the economics of covert data exfiltra
 
 ## Got more questions?
 
-- [general overview](Frequently-Asked-Questions-(beginner))
+- [general overview](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions)
 - [legal and risk-related questions](https://github.com/drivebadger/project/wiki/Legal-questions)
 
 ## Ok, I'm interested, what should I read first?
