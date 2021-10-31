@@ -1,6 +1,6 @@
 ## Legal aspects
 
-Just for sure: do you represent the eligible entity? Please read [this page](https://github.com/drivebadger/project/wiki/Legal-questions), **before** you may need the above procedure.
+Just for sure: do you represent the eligible entity? Please read [this page](https://github.com/drivebadger/project/wiki/Legal-questions), **before** you may need the below procedure.
 
 Sometimes, even though the current operation is legal, you would like to hide its details. The exact reason is up to you. With Drive Badger, it is possible, as long you follow the below procedure and prevention methods.
 
