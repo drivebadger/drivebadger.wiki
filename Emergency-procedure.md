@@ -14,7 +14,7 @@ Persistent partition is encrypted to protect exfiltrated data from being accesse
 - it is caught in the act (including after the attack has finished, but the computer is still working)
 - you use the non-encrypted persistent partition (it is required for [some old platforms](LUKS-performance#list-of-hardware-found-problematic))
 
-2. You will still need to find a good explanation, why you tried to run Kali Linux Live on someone's computer without even asking for permission.
+2. You will still need to find a good explanation, why you tried to run [Kali Linux](Kali-Linux) Live on someone's computer without even asking for permission.
 
 ## Preventing password leaks
 
