@@ -26,12 +26,14 @@ Persistent partition is encrypted to protect exfiltrated data from being accesse
 - preferably different for each single drive (if too complicated, try to use a password scheme for each drive, eg. `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
 - remember that in LUKS you have 8 parallel password slots - so you can define different passwords for multiple operators working with the same drive
 
-3. Use `good` passwords: strong, but easy to remember by attack operators.
+3. Use **good** passwords: strong, but easy to remember by attack operators.
 
 4. Give passwords to people that you trust enough (in both their intentions, and their carefulness).
 
-5. Don't [make any labels](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack#think-about-personal-security-avoid-leaving-traces) on your drives. 
+5. Use password manager to store passwords. Avoid writing them on paper - and if you have to, write password and other detail on separate papers.
 
-6. When entering the password, make sure that noone is watching your keyboard.
+6. Don't [make any labels](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack#think-about-personal-security-avoid-leaving-traces) on your drives. 
 
-7. Avoid USB hardware keyloggers: if possible, try to check the keyboard cable for any suspicious looking devices, eg. adapters, cable extensions that aren't justified by the distance between keyboard and computer. If you have doubts, disconnect the keyboard and use a different one.
+7. When entering the password, make sure that noone is watching your keyboard.
+
+8. Avoid USB hardware keyloggers: if possible, try to check the keyboard cable for any suspicious looking devices, eg. adapters, cable extensions that aren't justified by the distance between keyboard and computer. If you have doubts, disconnect the keyboard and use a different one.
