@@ -15,7 +15,7 @@ These hardware models don't work with LUKS-encrypted Kali Linux persistent parti
 - Fit-PC2 by CompuLab
 - HP ThinClient T5740 (affects only older firmware "T5000 series")
 
-**Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit).
+**Solution:** use a separate Drive Badger USB drive, with unencrypted persistent partition (32-bit version only, since all these models are 32-bit). Don't forget to read [Emergency procedure](https://github.com/drivebadger/drivebadger/wiki/Emergency-procedure) for your own safety.
 
 
 ## Problems with booting from USB 3.0 port
