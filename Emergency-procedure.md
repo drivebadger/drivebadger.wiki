@@ -30,7 +30,7 @@ Persistent partition is encrypted to protect exfiltrated data from being accesse
 
 4. Give passwords to people that you trust enough (in both their intentions, and their carefulness).
 
-5. Use password manager to store passwords. Avoid writing them on paper - and if you have to, write password and other detail on separate papers.
+5. Use a password manager (eg. KeePass) to store passwords. Avoid writing them on paper - and if you have to, write password and other detail on separate papers.
 
 6. Don't [make any labels](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack#think-about-personal-security-avoid-leaving-traces) on your drives. 
 
