@@ -134,4 +134,4 @@ veracrypt       | 8                       | 142                  | 8      | 150 
 What can be seen in the following table:
 - 1644 Bitlocker keys, 150 VeraCrypt keys and 22 LUKS keys were loaded from [configuration repositories](Configuration-repositories)
 - from the following keys, 8 VeraCrypt keys and 1 Bitlocker key were assigned to drives
-- additionally 1 Apple FIleVault key was assigned to drive
+- additionally 1 Apple FileVault key was assigned to drive
