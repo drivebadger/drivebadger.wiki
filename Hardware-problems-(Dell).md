@@ -52,4 +52,4 @@ Don't forget to restore previous settings after finishing exfiltration.
 
 Some Dell PowerEdge servers (at least T- and R- series) don't recognize Kingston DataTraveler G3/G4 pen drives properly - and can't boot from them, even in USB 2.0 mode.
 
-**Solution:** consider using the [recommended USB drives](Recommended-hardware).
+**Solution:** consider using the [recommended USB drives](Recommended-hardware) (or better, external SSD drives, which have much better write performance).
