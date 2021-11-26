@@ -26,4 +26,4 @@ Now, to really understand Drive Badger, you should also read about:
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
 
 - after few seconds, you'll be asked for password - enter it
-- after a while, attack will start automatically in the background, while you will get the text console - you can use it as a disguise, or to show [attack progress](Understanding-the-attack-phases) in the realtime
+- after a while, attack will start automatically in the background, while you will get the text console - you can use it as a disguise, or to show [attack progress](Understanding-the-boot-process) in the realtime
