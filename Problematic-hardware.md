@@ -1,1 +1,0 @@
-This page was replaced by [Hardware problems (universal)](Hardware-problems-(universal)).
