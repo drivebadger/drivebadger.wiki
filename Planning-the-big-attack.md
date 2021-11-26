@@ -1,1 +1,0 @@
-Page moved [here](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack).
