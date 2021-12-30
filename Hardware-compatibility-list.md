@@ -36,7 +36,8 @@ Drive Badger was tested on the following hardware:
 |  | Dell OptiPlex 7070 | Core i7-9700 |  |
 |  | Dell OptiPlex 9010 | Core i7-3770 |  |
 |  | Mac Mini A1347 | Core i5-3210M |  |
-| entry server | HP Microserver G8 | Celeron G1610T |  |
+| entry server | HP Microserver G7 | AMD Turion II Neo N54L | [weird LUKS behavior, DHCP problems](Hardware-test-log#hp-proliant-microserver-g7-amd-turion-ii-neo-n54l) |
+|  | HP Microserver G8 | Celeron G1610T |  |
 |  | HP Microserver G10 | AMD Opteron X3421 APU |  |
 |  | HP Microserver G10+ | Xeon E-2224 |  |
 | server | Dell PowerEdge R710 | Xeon E5504 | LSI MegaRAID SAS 1078; [no USB 3.0](Hardware-test-log#dell-poweredge-r710-server-2009-model-xeon-e5504-lsi-megaraid-sas-1078) |
