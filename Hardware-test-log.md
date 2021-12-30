@@ -54,3 +54,9 @@ Tested in June 2021. Found problems:
 ### MSI GF63 Thin 10SC (Core i5-10300H)
 
 Tested in September 2021. Found problems exactly as in the above MSI Leopard GL75 10SCXR.
+
+### HP ProLiant Microserver G7 (AMD Turion II Neo N54L)
+
+Tested in December 2021. Found problems:
+- several problems with recognizing network interfaces and DHCP on current Linux kernels (solution: install `firmware-linux-nonfree` package, duplicate `eth0` or `enp0s*` entries in `/etc/network/interfaces` file for interface name `enp2s0`)
+- specific method of internal drives enumeration on G7 in connection with LUKS-encrypted drives, make Kali Linux in Encrypted Persistent Partition mode to ask for LUKS passwords for these drives first. Kali won't start, until you enter the proper LUKS passwords for all such drives, or disconnect them. You need to reconnect them right after entering LUKS password for your persistent partition, to allow them to be detected when Drive Badger starts.
