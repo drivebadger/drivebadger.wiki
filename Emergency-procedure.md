@@ -8,11 +8,10 @@ Sometimes, even though the current operation is legal, you would like to hide it
 
 1. Do whatever's possible to **either turn off the computer, or disconnect the USB drive with Drive Badger**.
 
-Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc. **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
-
-- someone knows the proper LUKS password (remember about https://xkcd.com/538/)
-- it is caught in the act (including after the attack has finished, but the computer is still working)
-- you use the non-encrypted persistent partition (it is required for [some old platforms](LUKS-performance#list-of-hardware-found-problematic))
+   Persistent partition is encrypted to protect exfiltrated data from being accessed by any third party person - but also to protect you from being proven guilty of data exfiltration, industrial espionage etc. **There is no way to distinguish between Drive Badger and ordinary Kali Linux, or to prove the fact of data exfiltration**, until:
+   - someone knows the proper LUKS password (remember about https://xkcd.com/538/)
+   - it is caught in the act (including after the attack has finished, but the computer is still working)
+   - you use the non-encrypted persistent partition (it is required for [some old platforms](LUKS-performance#list-of-hardware-found-problematic))
 
 2. You will still need to find a good explanation, why you tried to run [Kali Linux](Kali-Linux) Live on someone's computer without even asking for permission.
 
@@ -22,9 +21,9 @@ Persistent partition is encrypted to protect exfiltrated data from being accesse
 
 2. Use different passwords:
 
-- at least different for each human, that you want to give access - and different ones for any scripts, in which you plan to hardcode passwords
-- preferably different for each single drive (if too complicated, try to use a password scheme for each drive, eg. `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
-- remember that in LUKS you have 8 parallel password slots - so you can define different passwords for multiple operators working with the same drive
+   - at least different for each human, that you want to give access - and different ones for any scripts, in which you plan to hardcode passwords
+   - preferably different for each single drive (if too complicated, try to use a password scheme for each drive, eg. `P0lic3Dr1v3S@msungG0ld`, `P0lic3Dr1v3S@msungR3d`, `P0lic3Dr1v3S@nd1skPr0`)
+   - remember that in LUKS you have 8 parallel password slots - so you can define different passwords for multiple operators working with the same drive
 
 3. Use **good** passwords: strong, but easy to remember by attack operators.
 
