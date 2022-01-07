@@ -22,4 +22,4 @@ When done too slow, this may lead to accidentally running Windows - which in tur
 - Windows will see the connected USB device (without any filesystems) and save its model and serial number in system registry - so it can be proved later, that this particular USB device was connected to this particular computer
 - any security software running on this Windows can report multiple Windows reboots as "unusual event" or something similar - especially if it's done outside "office hours" (eg. at night)
 
-To avoid this, you should carefully observe the boot process, and be ready to immediately disconnect the USB device, when you see the Windows boot spinner.
+To avoid this, you should carefully observe the [boot process](Understanding-the-boot-process), and be ready to immediately disconnect the USB device, when you see the Windows boot spinner.
