@@ -89,7 +89,7 @@ GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
 You can update all device configuration by executing `/opt/drivebadger/update.sh` script as root. It first updates:
 - base repository
 - all configuration repositories
-- [hooks](Hooks)
+- [hooks](Hook-repositories)
 - [injectors](Filesystem-injection-support)
 - external modules
 
