@@ -1,6 +1,6 @@
 Drive Badger is configured by cloning special configuration repositories into `/opt/drivebadger/config` directory. Each such repository should contain 1 or more configuration files.
 
-## Configuration file types
+# Configuration file types
 
 There are several recognized file names:
 
@@ -14,7 +14,11 @@ There are several recognized file names:
 
 Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all.
 
-## Recommended repositories
+# Recommended repositories
+
+
+
+## Repositories for direct use
 
 - [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - exclude Windows system files, drivers, OEM and other irrelevant stuff
 - [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - exclude Linux system directories
@@ -25,19 +29,30 @@ Drive Badger can recognize and handle multiple files of each type - eg. if you s
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files (multimedia, games, caches, telemetry)
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
 - [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
+
+## Demonstration repositories
+
 - [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be created from scratch, preferably as private repository)
 - [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
 - [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
 - [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
 - [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - sample `luks.keys` file (meant to be forked, not installed directly)
 
-## Installing
+## Installing public repositories
 
 1. Choose, which repositories do you want to use. Each repository can be either cloned directly (as below), or you can fork it, make your changes, and clone your forked version.
 
 2. Clone chosen repositories, by running the following command from your Kali Linux terminal (see [step 2](Installing#second-stage---installing-drive-badger)):
 
 `git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
+
+## Installing private repositories
+
+
+## Updating device configuration
+
+
+# Creating your own configuration files
 
 ## Writing your own `exclude.list` files
 
