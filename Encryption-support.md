@@ -85,7 +85,7 @@ Mobile Badger **doesn't support target drive encryption**, so for operator safet
 - if no such directory is found, then fallback `/etc/drivebadger/keys` is used
 - if you use more than one target drive, you can decide separately for each one, where to to save keys
 
-So the operator can decide, if he wants to keep drive keys on unencrypted target drive, or on (also unencrypted) internal SD card.
+So the operator can decide, if he wants to keep drive keys on unencrypted target drive, or on (also unencrypted) internal SD card - whichever is easier or more convenient to hide/destroy in an emergency situation.
 
 ## Unassigned keys
 
