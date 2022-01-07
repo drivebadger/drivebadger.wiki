@@ -5,6 +5,11 @@ To use Drive Badger, you need at least one USB drive:
 - for real attacks, you should read [Recommended hardware](Recommended-hardware) - you will find the detailed explanation of differences between cheap pen drives and more expensive external SSD drives, as well as our hardware recommendations
 
 
+## Obtaining drive encryption keys
+
+Drive Badger [supports 4 most popular drive encryption methods](Encryption-support): [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) (Windows), [LUKS](Encryption-support-(LUKS)) (Linux) and [Apple FileVault](Encryption-support-(FileVault)) (Mac OS). But it is your responsibility to [obtain encryption keys](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) and [configure them](Installing) on Drive Badger device(s) - without this, accessing encrypted drive won't be possible.
+
+
 ## Installing
 
 [Here](Installing) you can find the installation manual, divided between installing [Kali Linux](Kali-Linux) and Drive Badger itself. If you don't need to customize anything, [here you can find](Install-script) the complete install script. This is the minimum.
