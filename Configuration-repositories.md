@@ -12,7 +12,7 @@ There are several recognized file names:
 - `ignore.uuid` - UUID partition identifiers to be ignored by [Mobile Badger](Mobile-Badger) (to avoid exfiltrating known ISO images, eg. [Kali Linux](Kali-Linux) image)
 - `target.uuid` - UUID partition identifiers of [target partitions](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) for Mobile Badger
 
-Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all.
+Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all. Most files (except `exclude.list`) can contain comments and empty lines.
 
 # Recommended repositories
 
@@ -45,21 +45,21 @@ The below repositories are developed as parts of Drive Badger project, so you ca
 
 The below repositories are **not meant for direct use**. Your should create your own **private** repositories from scratch, based on these examples:
 
-- [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage); meant to be created from scratch, preferably as private repository)
-- [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file (meant to be forked, not installed directly)
-- [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file (meant to be forked, not installed directly)
-- [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - sample `veracrypt.keys` file (meant to be forked, not installed directly)
-- [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - sample `luks.keys` file (meant to be forked, not installed directly)
+- [`target-demo`](https://github.com/drivebadger/target-demo) - recognize given partitions as targets in Mobile Badger mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
+- [`keys-bitlocker-demo`](https://github.com/drivebadger/keys-bitlocker-demo) - sample `bitlocker.keys` file
+- [`keys-filevault-demo`](https://github.com/drivebadger/keys-filevault-demo) - sample `filevault.keys` file
+- [`keys-veracrypt-demo`](https://github.com/drivebadger/keys-veracrypt-demo) - sample `veracrypt.keys` file
+- [`keys-luks-demo`](https://github.com/drivebadger/keys-luks-demo) - sample `luks.keys` file
 
 ## Installing public repositories
 
-1. Choose, which repositories do you want to use. Each repository can be either cloned directly (as below), or you can fork it, make your changes, and clone your forked version.
-
-2. Clone chosen repositories, by running the following command from your Kali Linux terminal (see [step 2](Installing#second-stage---installing-drive-badger)):
+To install any public configuration repository, you just need to execute 1 command on your Kali Linux terminal (as root, during [installation](Installing)):
 
 `git clone https://github.com/drivebadger/chosen-repository /opt/drivebadger/config/chosen-repository`
 
 ## Installing private repositories
+
+
 
 
 ## Updating device configuration
