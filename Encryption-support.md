@@ -101,7 +101,7 @@ There can be multiple such files - eg. one per department, building storey etc.
 
 # Key management scripts
 
-All encryption key management is divided into 6 scripts:
+The whole encryption key management is divided into 6 scripts:
 
 ## `get-drive-encryption-keys.sh`
 
