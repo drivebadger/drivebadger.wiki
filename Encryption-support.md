@@ -79,9 +79,10 @@ Where `TNS5193TGS38SG`, `NS11N546911301H05` and `SanDisk_SD9SN8W2T00_19259H45642
 
 ##### Mobile Badger
 
-Mobile Badger doesn't support target drive encryption, so for operator safety, there are some differences:
-	- [keys directory](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh) **needs to be created manually** on target drive, as `.support/.keys`, `.files/.keys` or `files/keys` subdirectory
-	- if no such directory is found, then fallback `/etc/drivebadger/keys` is used
+Mobile Badger **doesn't support target drive encryption**, so for operator safety, there are some differences:
+
+- [keys directory](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh) **needs to be created manually** on target drive, as `.support/.keys`, `.files/.keys` or `files/keys` subdirectory
+- if no such directory is found, then fallback `/etc/drivebadger/keys` is used
 
 So the operator can decide, if he wants to keep drive keys on unencrypted target drive, or on (also unencrypted) internal SD card.
 
