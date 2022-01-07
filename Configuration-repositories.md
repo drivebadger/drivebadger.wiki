@@ -59,11 +59,41 @@ To install any public configuration repository, you just need to execute 1 comma
 
 ## Installing private repositories
 
+Installing private repositories is just a bit more complicated:
 
+1. For each private repository create a [deploy key](https://docs.github.com/en/developers/overview/managing-deploy-keys) - separate for each operator that you want to [give access](Emergency-procedure#preventing-password-leaks) to Drive Badger:
 
+```
+/opt/drivebadger/internal/git/key.sh repository-name
+```
+Generated key will be displayed on console and will end with local hostname - you can replace it with the name that better describes particular device or memory card (in case of losing it, to be able to quickly find and remove it from Github).
+
+2. Configure this key at:
+
+`https://github.com/your-github-login/repository-name/settings/keys`
+
+<img src="https://docs.github.com/assets/images/deploy-key.png" width="500">
+
+3. Now you can clone this repository using this command:
+
+```
+GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
+	GIT_KEY=~/.ssh/id_github_repository-name \
+	git clone \
+	git@github.com:your-github-login/repository-name.git \
+	/opt/drivebadger/config/repository-name
+```
 
 ## Updating device configuration
 
+You can update all device configuration by executing `/opt/drivebadger/update.sh` script as root. It first updates:
+- base repository
+- all configuration repositories
+- [hooks](Hooks)
+- [injectors](Filesystem-injection-support)
+- external modules
+
+Next, it rebuilds [UUID files](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) required by [Mobile Badger](Mobile-Badger).
 
 # Creating your own configuration files
 
@@ -89,4 +119,4 @@ To install any public configuration repository, you just need to execute 1 comma
 3. Comments must start from `#` as the first character in line (no leading spaces allowed).
 4. All UUIDs can be split into multiple `*.uuid` files.
 5. Duplicated UUIDs are allowed, both in the same file and across the files.
-6. After each update, `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` script needs to be run.
+6. After each update, `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` script needs to be run (it is done automatically by `/opt/drivebadger/update.sh` script).
