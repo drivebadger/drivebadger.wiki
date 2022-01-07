@@ -35,4 +35,4 @@ Sometimes, even though the current operation is legal, you would like to hide it
 
 7. When entering the password, make sure that noone is watching your keyboard.
 
-8. Avoid USB hardware keyloggers: if possible, try to check the keyboard cable for any suspicious looking devices, eg. adapters, cable extensions that aren't justified by the distance between keyboard and computer. If you have doubts, disconnect the keyboard and use a different one.
+8. Avoid USB hardware keyloggers: if possible, try to check the keyboard cable for any suspicious looking devices, eg. [adapters](https://usbninja.com/), cable extensions that aren't justified by the distance between keyboard and computer. If you have doubts, disconnect the keyboard and use a different one. Also, avoid [wireless keyboards](https://samy.pl/keysweeper/).
