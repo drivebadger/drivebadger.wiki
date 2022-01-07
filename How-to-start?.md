@@ -32,3 +32,5 @@ Now, to really understand Drive Badger, you should also read about:
 
 - after few seconds, you'll be asked for password - enter it
 - after a while, attack will start automatically in the background, while you will get the text console - you can use it as a disguise, or to show [attack progress](Understanding-the-boot-process) in the realtime
+
+That's all. After approximately 2-3 minutes, your USB drive will contain a copy of all interesting data from that computer. You can then switch to another computer - and after finishing them all, [analyze the collected data](https://github.com/drivebadger/fieldmanual/wiki/Can-Drive-Badger-replace-Pegasus).
