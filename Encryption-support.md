@@ -2,7 +2,7 @@
 
 Drive encryption is becoming something more and more common in recent years. Since 2018, when GDPR became enforceable, drive encryption became a de facto standard for laptops and mobile devices, securing corporate data in case of eg. device theft.
 
-Drive Badger supports 4 most important drive encryption schemes (see the below table). Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys - but **it is up to you to obtain and configure them before the attack** (eg. buy them from disgruntled IT employee).
+Drive Badger supports 4 most important drive encryption schemes (see the below table). Obviously, to exfiltrate data from computer with encrypted drive, you need the encryption key (in most circumstances, either user password, or recovery key). Drive Badger automates storage and management of such keys - but **it is up to you to obtain and configure them before the attack** (eg. [buy them from disgruntled IT employee](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys)).
 
 Additionally, Drive Badger ensures [operator safety](Emergency-procedure) by encrypting its persistent partition (the one on [your USB drive](Recommended-hardware), to which exfiltrated files are saved) using [LUKS](LUKS-performance). In case of [getting caught](https://github.com/drivebadger/project/wiki/Legal-questions), there is no way to distinguish between Drive Badger and ordinary [Kali Linux Live](Kali-Linux) drive, or to prove the fact of data exfiltration, until someone knows the proper password. 
 
