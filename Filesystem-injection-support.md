@@ -65,7 +65,7 @@ This means that:
 
 Injectors works with encrypted drives with some limitations:
 
-1. Bitlocker and VeraCrypt partitions can't be matched by UUID.
+1. [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) partitions can't be matched by UUID.
 2. `bitlocker`, `veracrypt` and `luks` encryption types overwrite filesystem types:
    - `ext4` partitions encrypted by LUKS can only be matched by `luks` type, not `ext4`
    - similar for NTFS: `bitlocker`, `veracrypt` instead of `ntfs`
