@@ -11,6 +11,15 @@ You can configure multiple such repositories - each such repository should:
 
 Local directory doesn't need to contain `.git` subdirectory, in fact it can be just "floating" directory (created by hand or script, without repository). However if it does, then you can update it automatically using `/opt/drivebadger/update.sh` (in just 1 step for all repositories).
 
+## Do you have more information about these keys?
+
+If you have decryption keys associated (directly or indirectly) with particular drive serial numbers, you can save such keys in [keys directory](Encryption-support#keys-directory-location).
+
+If you have any [additional useful information](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) about particular keys, allowing you to split them in some way (eg. into cities, buildings, floors, company departments, employee specialties) into smaller groups, you can try:
+
+- split them into separate repositories
+- configure these repositories across many Drive Badger devices, according to your [attack plan](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)
+
 ## `filevault.keys` file format
 
 `filevault.keys` file can contain:
@@ -40,4 +49,4 @@ Similar to other partition types (except only [Bitlocker](Encryption-support-(Bi
     - first without password
     - then checking user passwords or recovery keys from `filevault.keys` files
 
-When a matching key is found, it is saved at the beginning of `rsync.log` log file for given filesystem - so it can be easily reused later.
+When a matching key is found, it's saved in [keys directory](https://github.com/drivebadger/drivebadger/wiki/Encryption-support#keys-directory-location) - so it can be easily reused.
