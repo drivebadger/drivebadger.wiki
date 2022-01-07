@@ -7,7 +7,7 @@ To use Drive Badger, you need at least one USB drive:
 
 ## Obtaining drive encryption keys
 
-Drive Badger [supports 4 most popular drive encryption methods](Encryption-support): [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) (Windows), [LUKS](Encryption-support-(LUKS)) (Linux) and [Apple FileVault](Encryption-support-(FileVault)) (Mac OS). But it is your responsibility to [obtain encryption keys](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) and [configure them](Installing) on Drive Badger device(s) - without this, accessing encrypted drive won't be possible.
+Drive Badger [supports 4 most popular drive encryption methods](Encryption-support): Bitlocker and VeraCrypt (Windows), LUKS (Linux) and Apple FileVault (Mac OS). But it is your responsibility to [obtain encryption keys](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) and [configure them](Installing) on Drive Badger device(s) - without this, accessing encrypted drive won't be possible.
 
 
 ## Installing
