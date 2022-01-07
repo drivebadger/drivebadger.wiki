@@ -29,3 +29,10 @@ Systemd configuration for `rc-drivebadger` service requires only drives/filesyst
 It doesn't wait for DHCP or full network configuration, which can result in identifying computers only after model name, without IP address - however this behavior is intentional. Instead it [sleeps for 15 seconds](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/delay.sh) (+additional 20 in case if graphical mode is running) to give time to the network stack, to configure itself and get the IP address from DHCP.
 
 Such behavior prevents waiting very long, possibly indefinitely, in case of network problems (eg. Wifi-only - remember that Kali doesn't have your Wifi password).
+
+If the configuration won't succeed:
+- no cable LAN connection, no previously configured Wi-fi network within range
+- available Wi-fi network(s) require [802.1X](https://pl.wikipedia.org/wiki/IEEE_802.1X) authentication
+- network (or DHCP itself) is too slow, there is packet loss or other problems
+
+then Drive Badger will simply omit the IP address in computer ID used to identify exfiltrated computers.
