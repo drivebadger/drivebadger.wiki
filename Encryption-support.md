@@ -56,15 +56,17 @@ Algorithm of mounting a new drive is very simple:
 
 ## Keys assigned to given drive
 
-Such keys are stored in so called "keys directory" - which is simply a directory on persistent partition, that contains multiple files, one per hard drive serial number and encryption scheme.
+Such keys are stored in so called "keys directory" - which is simply a directory on persistent partition, that contains multiple files, one per hard drive serial number and encryption scheme, eg. `NS11N546911301H05.bitlocker`.
 
 Most of such files contain exactly 1 key, which is valid for all encrypted partitions on the same drive. However in some rare scenarios, each partition can be encrypted with different key - then such files contain multiple keys, 1 per line.
 
 ### Keys directory location
 
-Keys directory location and behaviour differs between Drive Badger and [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki) modes:
+Keys directory location and behaviour differs between Drive Badger and [Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger) modes:
 
-1. In Drive Badger mode, keys directory location is pointed by script `/opt/drivebadger/internal/kali/get-keys-directory.sh` - and it is relative to persistent partition mount point, and created automatically if not exists.
+##### Drive Badger
+
+In Drive Badger mode, keys directory location is pointed by script [`/opt/drivebadger/internal/kali/get-keys-directory.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/get-keys-directory.sh) - and it is relative to persistent partition mount point, and created automatically if not exists.
 
 Sample file paths:
 ```
@@ -75,8 +77,10 @@ Sample file paths:
 
 Where `TNS5193TGS38SG`, `NS11N546911301H05` and `SanDisk_SD9SN8W2T00_19259H456424` are drive serial numbers (depending on various hardware details, this string can contain just the serial number, or serial number prepended by full drive model).
 
-2. Mobile Badger doesn't support target drive encryption, so for operator safety, there are some differences:
-	- keys directory **needs to be created manually** on target drive, as `.support/.keys`, `.files/.keys` or `files/keys` subdirectory
+##### Mobile Badger
+
+Mobile Badger doesn't support target drive encryption, so for operator safety, there are some differences:
+	- [keys directory](https://github.com/drivebadger/drivebadger/blob/master/internal/mobile/get-keys-directory.sh) **needs to be created manually** on target drive, as `.support/.keys`, `.files/.keys` or `files/keys` subdirectory
 	- if no such directory is found, then fallback `/etc/drivebadger/keys` is used
 
 So the operator can decide, if he wants to keep drive keys on unencrypted target drive, or on (also unencrypted) internal SD card.
