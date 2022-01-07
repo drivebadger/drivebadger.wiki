@@ -101,7 +101,7 @@ There can be multiple such files - eg. one per department, building storey etc.
 
 # Key management scripts
 
-There are 3 scripts to operate on encryption keys:
+All encryption key management is divided into 6 scripts:
 
 ## `get-drive-encryption-keys.sh`
 
@@ -120,9 +120,17 @@ This script is the best place to implement some custom logic regarding order, in
 
 This script simply saves given encryption key (when found for the first time) to a proper file in keys directory - so that such key will be found by `get-drive-encryption-keys.sh` script next time.
 
-## `show-key-stats.sh`
+## `get-keys-directory.sh`
 
 This script has 2 separate locations:
+- `/opt/drivebadger/internal/kali/get-keys-directory.sh` - for Drive Badger
+- `/opt/drivebadger/internal/mobile/get-keys-directory.sh` - for [Mobile Badger](Mobile-Badger)
+
+It simply returns the keys directory (see [above](#keys-directory-location)).
+
+## `show-key-stats.sh`
+
+This script also has 2 separate locations:
 - `/opt/drivebadger/internal/kali/show-key-stats.sh` - for Drive Badger
 - `/opt/drivebadger/internal/mobile/show-key-stats.sh` - for Mobile Badger
 
