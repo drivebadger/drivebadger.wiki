@@ -13,13 +13,15 @@ HP servers (all except HP Microserver G7 and G10) have the option to either comp
 
 This problem is related mostly to HP Smart Array P410 RAID controller. Fortunately, this controller is used almost exclusively for Windows+RAID1 configurations.
 
-**Solution:** open the server front panel and remove the drive(s). **Connect them to normal desktop computer** and run Drive Badger there:
+**Solution 1:** open the server front panel and remove the drive(s). **Connect them to normal desktop computer** and run Drive Badger there:
 
 - drives being part of P410-managed **RAID1 should be seen as normal standalone drives** (if you connect both of them, data will be exfiltrated twice)
 - drives being part of P410-managed RAID0 should be also seen, when both are connected - also manual RAID rescan using `mdadm` tool may be required
 - drives being part of other configuration may require additional. manual reconfiguration, which would prevent them from working with P410 anymore - so instead of trying to exfiltrate them in-field, better just make block copies of them, and reassemble into working RAID later
 
-Alternatively, you can download and install the latest version of `ssacli` package from [this page](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/) (latest version [here](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/ssacli-5.20-8.0_amd64.deb)), and try to assemble the original RAID manually (**don't try this, if you don't know this tool**).
+Or, if you don't have another computer available, connect them to [Mobile Badger](Mobile-Badger) (if you have [SATA-USB bridge with external power](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-30-sata-iii-transfer-do-5-gbps.html)).
+
+**Solution 2:** download and install the latest version of `ssacli` package from [this page](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/) (latest version [here](http://downloads.linux.hpe.com/SDR/repo/mcp/ubuntu/pool/non-free/ssacli-5.20-8.0_amd64.deb)), and try to assemble the original RAID manually (**don't try this, if you don't know this tool**).
 
 
 ## My console on HP ProLiant ML110 G7 gets flooded with lots of error messages:
