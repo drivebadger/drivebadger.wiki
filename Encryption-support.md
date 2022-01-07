@@ -51,8 +51,8 @@ Algorithm of mounting a new drive is very simple:
 - get the drive serial number
 - load the keys (using `get-drive-encryption-keys.sh` script, see below), with keys assigned to given drive at the start, and removed from the rest of the list (in case if duplicated)
 - iterate keys, until the right key is found
-	- if there was a key assigned to this drive, it will be found again at the first try
-- when key is found, save it to local file in exfiltration directory, and use `save-drive-encryption-key.sh` script (see below) to assign it with the current drive
+   - if there was a key assigned to this drive, it will be found again at the first try
+- when key is found, save it to local file in exfiltration directory, and use `save-drive-encryption-key.sh` script (see below) to assign it to the current drive
 
 ## Keys assigned to given drive
 
