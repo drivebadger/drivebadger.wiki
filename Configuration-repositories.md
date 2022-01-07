@@ -4,13 +4,13 @@ Drive Badger is configured by cloning special configuration repositories into `/
 
 There are several recognized file names:
 
-- `exclude.list` - contains rsync exclusion rules (see details below)
-- `bitlocker.keys` - such file should contain Bitlocker recovery keys, one per line (comments starting from # sign are allowed)
-- `filevault.keys` - such file should contain Apple FileVault recovery keys or user passwords, one per line (comments starting from # sign are allowed)
-- `veracrypt.keys` - such file should contain VeraCrypt passwords, one per line (comments starting from # sign are allowed)
-- `luks.keys` - such file should contain LUKS passwords, one per line (comments starting from # sign are allowed)
-- `ignore.uuid` - such file should contain UUID partition identifiers, one per line (comments starting from # sign are allowed)
-- `target.uuid` - such file should contain UUID partition identifiers, one per line (comments starting from # sign are allowed)
+- `exclude.list` - contains [rsync exclusion rules](Exclusion-rules) (see details below)
+- `bitlocker.keys` - [Bitlocker recovery keys](Encryption-support-(Bitlocker))
+- `filevault.keys` - [Apple FileVault recovery keys or user passwords](Encryption-support-(FileVault))
+- `veracrypt.keys` - [VeraCrypt passwords](Encryption-support-(VeraCrypt))
+- `luks.keys` - [LUKS passwords](Encryption-support-(LUKS))
+- `ignore.uuid` - UUID partition identifiers to be ignored by [Mobile Badger](Mobile-Badger) (to avoid exfiltrating known ISO images, eg. [Kali Linux](Kali-Linux) image)
+- `target.uuid` - UUID partition identifiers of target partitions for Mobile Badger
 
 Drive Badger can recognize and handle multiple files of each type - eg. if you split Bitlocker recovery keys into several repositories and thus several `bitlocker.keys` files, it will just merge and test them all.
 
