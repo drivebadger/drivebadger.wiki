@@ -81,3 +81,7 @@ This will:
 If you don't want to disable graphical mode, execute in the same terminal:
 
 `systemctl set-default graphical.target`
+
+# Example install script
+
+You can find the example install script [here](Install-script) - just remember, that **it's an example, not a complete script**.
