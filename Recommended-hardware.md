@@ -74,28 +74,35 @@ All recommended models have relatively low durability - enough if used only for 
 
 <img src="https://images.samsung.com/is/image/samsung/pl-usb-3-1-flash-drive-fit-plus-muf-256ab-eu-rperspectiveblack-thumb-109059145" width="200">
 
+
 ## Recommended external SSD drive universal models
 
-1. Samsung Portable SSD T5:
+SSD drives are physically bigger and more expensive than pen drives - but also offer much bigger write performance and durability, so can be used for development, or any other tasks and don't need to be reserved only for attacks.
+
+#### Samsung Portable SSD T5:
 
 - available sizes up to 2 TB
+- available in 4 different colors
 - supports UASP
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
-2. SanDisk Extreme 500 Portable SSD:
+<img src="https://img.us.news.samsung.com/us/wp-content/uploads/2019/06/14102533/T5_AllColors_webversion.jpg" width="350">
+
+#### SanDisk Extreme 500 Portable SSD:
 
 - available sizes up to 1 TB
-- most resistant to negative external conditions (waterproof, dustproof etc.)
+- most resistant to negative external conditions (waterproof, dustproof, durable case)
 - hard to buy, replaced by the newer generation below
 
 <img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
 
-3. SanDisk Extreme Portable SSD:
+#### SanDisk Extreme Portable SSD, Gen 1:
 
 - available sizes up to 2 TB
 - supports UASP
 - very similar hardware to Samsung Portable SSD T5 (see [detailed comparison](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
+- hard to buy, replaced by Gen 2 below
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
 
@@ -106,14 +113,17 @@ These drives are NVMe models, not SATA.
 
 Theoretically NVMe standard is backwards compatible with SATA, but there are many older motherboards that don't work properly with NVMe, even when attached via USB - so using NVMe models is recommended only for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive.
 
-1. Samsung Portable SSD T7 (and T7 Touch):
+#### Samsung Portable SSD T7 (and T7 Touch):
 
 - available sizes up to 2 TB
-- similar look as T5, a bit bigger
+- similar look as T5, but a bit bigger
+- available in 5 different colors (3 for standard, other 2 for Touch)
 
-2. SanDisk Extreme Pro Portable SSD:
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2020/1/pr_2020_1_22_8_17_18_459_02.jpg" width="250">
 
-- available sizes up to 2 TB
+#### SanDisk Extreme PRO Portable SSD V2:
+
+- available sizes up to 4 TB
 
 <img src="https://images.mymemory.co.uk/resize/ZT0xMjA5NjAwJmg9NTAwJnE9NzUmdD1vdXRib3VuZCZ1cmw9aHR0cHMlM0ElMkYlMkZzdGF0aWMubXltZW1vcnkuY28udWslMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGRSUyRnglMkZFeHRyZW1lLVByby1TU0QtM18yLmpwZyZ3PTUwMA==/" width="250">
 
