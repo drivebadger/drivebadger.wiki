@@ -122,3 +122,6 @@ For most [bigger attacks](https://github.com/drivebadger/fieldmanual/wiki/Planni
 
 ## Phases requiring operator's attention
 
+- running the boot menu (H4)
+- choosing the proper Kali Linux start mode (B2, "Live USB Encrypted Persistence" option)
+- entering password for encrypted partition (B4)
