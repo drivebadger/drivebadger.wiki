@@ -46,27 +46,29 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 ## Recommended pen drive models
 
-1. SanDisk Ultra Fit, first generation models:
+All recommended models have relatively low durability - enough if used only for real attacks, but not enough for daily/development usage.
 
-- size up to 128 GB
-- great write performance at the beginning, but quickly degrading with each write cycle
+#### SanDisk Ultra Fit, first generation models:
+
+- available sizes up to 128 GB
+- great write performance at the beginning (as for mini pen drive), but quickly degrading with each write cycle
 - metal enclosure
 - discrete look, easy to confuse with Bluetooth dongle for wireless mouse etc.
 - hard to buy (replaced by second generation)
 
 <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRM8ptE9vwE--VHcx2vUSqwO0epPjJ5MHgRCGAaZ7qR3i9pFJ7u&usqp=CAE" width="200">
 
-2. SanDisk Ultra Fit, second generation models:
+#### SanDisk Ultra Fit, second generation models:
 
-- size up to 256 GB
+- available sizes up to 512 GB
 - black plastic enclosure, less durable physically
 - a bit less discrete look
 
 <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ5jNcjqWs18VgZuEq9MJ_c0Tt1Yl4zI-gKfqZtjFRqw0NjMS26665u8JFjRUTMeUFXUXdCOv4&usqp=CAE" width="200">
 
-3. Samsung Fit Plus:
+#### Samsung Fit Plus:
 
-- size up to 256 GB
+- available sizes up to 256 GB
 - faster than SanDisk Ultra Fit, degrading slower
 - much more noticeable, when connected
 
@@ -76,14 +78,14 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 1. Samsung Portable SSD T5:
 
-- size up to 2 TB
+- available sizes up to 2 TB
 - supports UASP
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
 2. SanDisk Extreme 500 Portable SSD:
 
-- size up to 1 TB
+- available sizes up to 1 TB
 - most resistant to negative external conditions (waterproof, dustproof etc.)
 - hard to buy, replaced by the newer generation below
 
@@ -91,7 +93,7 @@ On the other hand, magnetic drives can handle theoretically unlimited number of 
 
 3. SanDisk Extreme Portable SSD:
 
-- size up to 2 TB
+- available sizes up to 2 TB
 - supports UASP
 - very similar hardware to Samsung Portable SSD T5 (see [detailed comparison](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
 
@@ -106,12 +108,12 @@ Theoretically NVMe standard is backwards compatible with SATA, but there are man
 
 1. Samsung Portable SSD T7 (and T7 Touch):
 
-- size up to 2 TB
+- available sizes up to 2 TB
 - similar look as T5, a bit bigger
 
 2. SanDisk Extreme Pro Portable SSD:
 
-- size up to 2 TB
+- available sizes up to 2 TB
 
 <img src="https://images.mymemory.co.uk/resize/ZT0xMjA5NjAwJmg9NTAwJnE9NzUmdD1vdXRib3VuZCZ1cmw9aHR0cHMlM0ElMkYlMkZzdGF0aWMubXltZW1vcnkuY28udWslMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGRSUyRnglMkZFeHRyZW1lLVByby1TU0QtM18yLmpwZyZ3PTUwMA==/" width="250">
 
@@ -122,7 +124,7 @@ Theoretically NVMe standard is backwards compatible with SATA, but there are man
 
 1. Samsung Portable SSD X5 Thunderbolt 3:
 
-- size up to 2 TB
+- available sizes up to 2 TB
 - the fastest possible model
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
