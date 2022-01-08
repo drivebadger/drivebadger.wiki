@@ -13,7 +13,11 @@ In theory, SSD drives and pen drives work in the same way: inside they have a fl
 - SSD drives mostly have a few separate memory chips, to allow parallel writes and slow down the degradation process
 - SSD controller itself is also different, more powerful, often with dedicated RAM memory for buffering write operations
 
-These differences make **SSD drives much more powerful in means of write performance and durability, than pen drives**. On the other hand, SSD drives are more expensive, and bigger, harder to hide and operate, especially comparing to models like SanDisk Ultra Fit or Samsung Fit Plus.
+These differences make **SSD drives much more powerful in means of write performance and durability, than pen drives**. On the other hand, SSD drives are more expensive, and bigger, harder to hide and operate, especially comparing with models like SanDisk Ultra Fit or Samsung Fit Plus, which are smaller than just USB-C adapter (see the below photo).
+
+<img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/SANDISK/ExtremePortableSSD/3-akcesoria.jpg" width="500">
+
+<img src="https://static2.multimarkt.pro/pol_pl_Mini-pendrive-USB-Sandisk-Cruzer-Fit-32GB-do-Radia-124897_3.jpg" width="60">
 
 ### UASP support
 
