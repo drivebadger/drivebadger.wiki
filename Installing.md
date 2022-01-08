@@ -9,21 +9,23 @@ Start with choosing (and buying) the most adequate device to your individual req
 
 # Second stage: installing Kali Linux
 
-1. Download Kali Linux Live from [here](https://www.kali.org/downloads/). You can choose:
-
-- 32-bit version - this version can be run on both 32-bit, and most 64-bit computers, so it is more universal (however since 2020, with each month there are more and more new UEFI-based computers and servers, that can't boot 32-bit images - eg. Dell PowerEdge T-series models made at least since 2020)
-- 64-bit version - this version will run on any 64-bit computer or server, including the newest ones, but won't run on 32-bit hardware at all
+1. Download Kali Linux Live image for your chosen [hardware architecture](Frequently-Asked-Questions-(technical)#should-i-choose-32-bit-or-64-bit-version-of-kali-linux) from [here](https://www.kali.org/downloads/).
 
 2. Write the downloaded image to your chosen USB device (at least 8GB required just for testing, but 240GB-2TB [recommended](Recommended-hardware) for "production" usage):
 
 `dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
 
+where `/dev/sdb` is the device identifier of the drive, to which you write the image (remember that **these identifiers are assigned randomly after each computer boot**).
+
 3. Create the third partition on that USB device (preferably [LUKS-encrypted](LUKS-performance)):
+   - if you use Windows, boot into Kali Linux
+   - if you use Linux, you can do it straight from your computer
 
-- if you use Windows, boot into Kali Linux
-- if you use Linux, you can do it straight from your computer
+The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/).
 
-The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/) - however we suggest to setup stronger encryption parameters, to avoid brute forcing your chosen password:
+#### Security advice
+
+We suggest to setup stronger encryption parameters, to avoid brute forcing your chosen password:
 
 `cryptsetup --cipher aes-xts-plain64 --key-size 512 --hash sha512 --iter-time 5000 --debug --verify-passphrase luksFormat /dev/sdb3`
 
