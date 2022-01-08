@@ -97,12 +97,12 @@ SSD drives are physically bigger and more expensive than pen drives - but also o
 
 <img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
 
-#### SanDisk Extreme Portable SSD, Gen 1:
+#### SanDisk Extreme Portable SSD, Gen.1:
 
 - available sizes up to 2 TB
 - supports UASP
 - very similar hardware to Samsung Portable SSD T5 (see [detailed comparison](https://www.mbreviews.com/samsung-t5-vs-sandisk-extreme-ssd/))
-- hard to buy, replaced by Gen 2 below
+- hard to buy, replaced by Gen.2 below
 
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7Xh_s7U7jB_x2WRe4hxXnMhRICxLTszjug&usqp=CAU" width="300">
 
@@ -124,21 +124,30 @@ Theoretically NVMe standard is backwards compatible with SATA, but there are man
 #### SanDisk Extreme PRO Portable SSD V2:
 
 - available sizes up to 4 TB
+- the fastest and most durable from all models (except for Thunderbolt), but also most expensive
+- similar look as Gen.1, but a bit bigger than all "non-PRO" models
 
-<img src="https://images.mymemory.co.uk/resize/ZT0xMjA5NjAwJmg9NTAwJnE9NzUmdD1vdXRib3VuZCZ1cmw9aHR0cHMlM0ElMkYlMkZzdGF0aWMubXltZW1vcnkuY28udWslMkZtZWRpYSUyRmNhdGFsb2clMkZwcm9kdWN0JTJGRSUyRnglMkZFeHRyZW1lLVByby1TU0QtM18yLmpwZyZ3PTUwMA==/" width="250">
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
+
+#### SanDisk Extreme Portable SSD, Gen.2:
+
+- available sizes up to 4 TB
+- a bit bigger than Gen.1, but smaller than PRO and PRO V2
+
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/1/pr_2021_1_4_13_0_56_363_03.jpg" width="250">
 
 
 ## Recommended external SSD drive Thunderbolt models
 
-**These are Thunderbolt 3 drives, not USB** - they work only with Apple computers.
+**These are Thunderbolt 3 drives, not USB** - they work only with Apple computers, and very few others.
 
-1. Samsung Portable SSD X5 Thunderbolt 3:
+#### Samsung Portable SSD X5 Thunderbolt 3:
 
 - available sizes up to 2 TB
 - the fastest possible model
+- durable magnesium alloy housing, resistant to strong vibrations and falls (but not waterproof or dustproof) 
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-x5-mu-pb2t0b-eu-dynamicgray-115090430?$684_547_PNG$" width="300">
-
 
 
 ## Additional materials
