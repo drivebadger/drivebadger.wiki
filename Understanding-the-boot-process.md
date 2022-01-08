@@ -75,7 +75,7 @@ The other performance factors of the attack are much more linear:
 Drive Badger was written to be readable and easy to understand in the first place:
 
 - it was written almost entirely in Unix Shell
-- the whole main logic is just ~120 lines in 1 script: [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh)
+- the whole main logic is just ~50 lines in 1 script: [`internal/kali/main.sh`](https://github.com/drivebadger/drivebadger/blob/master/internal/kali/main.sh)
 - all operations called from this script are moved to separate scripts, which wrap all possible complications
 
 ### How exactly it works:
