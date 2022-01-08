@@ -19,6 +19,8 @@ Just to make sure, we performed some real tests:
   - Embarcadero RAD Studio
   - total 27GB of data in ~134000 files (after applying [rsync exclusion rules](Exclusion-rules))
 
+We compared 2 variants: first, both drives are not encrypted. In the second, target drive (T5) was LUKS-encrypted (`aes-xts-plain64` with a [512-bit key](https://wiki.archlinux.org/title/dm-crypt/Device_encryption#Encryption_options_for_LUKS_mode), `sha512` hashing algorithm and PBKDF2 password processing time increased to 5 seconds - these are exactly the same parameters, as we suggest in our [security advice](Installing#security-advice)).
+
 Average results (lower time is better):
 
 1. No encryption - 14m 5s.
