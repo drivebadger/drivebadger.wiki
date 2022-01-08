@@ -58,19 +58,14 @@ Make sure that you cloned everything that you want to use (see our [reference in
 
 Drive Badger supports 4 most important drive encryption methods: [Apple FileVault](Encryption-support-(FileVault)), [Bitlocker](Encryption-support-(Bitlocker)), [LUKS](Encryption-support-(LUKS)) and [VeraCrypt](Encryption-support-(VeraCrypt)). Of course, decryption is possible only when you [obtained](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) and installed encryption keys (either [assigned to drives, or not](Encryption-support#key-storage)).
 
-For security reasons, in most cases you should keep your encryption keys in a private repository. You can [install private repositories](Configuration-repositories#installing-private-repositories) with a similar command:
+For security reasons, in most cases you should keep your encryption keys in a private repository. See how to [install private repositories].
 
-```
-GIT_SSH=/opt/drivebadger/internal/git/helper.sh \
-	GIT_KEY=~/.ssh/id_github_repository-name \
-	git clone \
-	git@github.com:your-github-login/repository-name.git \
-	/opt/drivebadger/config/repository-name
-```
+#### Filesystem injectors
 
 
+#### Arming the device
 
-4. Open the terminal, execute `sudo su -` to become root, and execute:
+Open the terminal, execute `sudo su -` to become root, and execute:
 
 `cd /opt/drivebadger/setup/2020.3 && ./install.sh`
 
