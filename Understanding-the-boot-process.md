@@ -103,11 +103,11 @@ Drive Badger was written to be readable and easy to understand in the first plac
 
 ## Most time-consuming phases, not requiring operator's attention
 
-In general, the most time consuming phase 
+In general, the most time consuming phase is the actual attack (A3), including:
+- matching configured encryption keys to currently processed partition (the [more keys you configured](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys), the longer it will take)
+- exfiltrating data from network shares (`rsync` / `wget` from FTP)
 
-
-
-
+### How to speed up the exfiltration process?
 
 
 - decrypting [LUKS password to persistent partition](LUKS-performance)
