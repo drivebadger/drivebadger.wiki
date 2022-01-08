@@ -47,16 +47,20 @@ git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external
 
 The above set of 3 repositories is a bare minimum - enough to run the exfiltration process, but not enough to achieve optimal performance, handle encrypted drives or network shares. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hooks](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
 
-
-
-
-
 - this includes also your own (or 3rd party) repositories outside [github.com/drivebadger namespace](https://github.com/drivebadger)
-- for Github private repositories, see scripts inside `/opt/drivebadger/internal/git` directory - you can use them to setup deployment keys, to update everything using `/opt/drivebadger/update.sh` script next time
+- you can also use Github private repositories, see [how to install them](Configuration-repositories#installing-private-repositories)
 - you can also use SVN repositories
 - you can also manually create subdirectories there
 
-3. Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). So far, you can safely reboot Kali Linux, how many times you need.
+Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). So far, you can safely reboot Kali Linux, how many times you need.
+
+#### Drive encryption keys
+
+Drive Badger supports 4 most important drive encryption methods: [Apple FileVault](Encryption-support-(FileVault)), [Bitlocker](Encryption-support-(Bitlocker)), [LUKS](Encryption-support-(LUKS)) i [VeraCrypt](Encryption-support-(VeraCrypt)).
+
+
+
+
 
 4. Open the terminal, execute `sudo su -` to become root, and execute:
 
