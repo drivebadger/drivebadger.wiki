@@ -1,11 +1,11 @@
-# TL;DR so how long the attack will take?
+## TL;DR so how long the attack will take?
 
 On fast computer, using one of [recommended external SSD drives](Recommended-hardware), connected to USB 3.0 port, with the amount of data typical for CEO/COO/CFO, HR/payroll specialist or average office worker, **the whole attack phase should take below 2 minutes**.
 
 But on [slow computer](LUKS-performance), and with the amount of data typical to software developer, graphics designer, CAD designer etc., it can take even over 1 hour.
 
 
-# Overview
+## Overview
 
 This page explains, how to calculate the rough time required for attack on the given computer, based on more or less detailed assumptions.
 
