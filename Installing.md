@@ -13,9 +13,9 @@ Start with choosing (and buying) the most adequate device to your individual req
 
 2. Write the downloaded image to your chosen USB device (at least 8GB required just for testing, but 240GB-2TB [recommended](Recommended-hardware) for "production" usage):
 
-`dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
+   `dd if=kali-linux-2021.1-live-amd64.iso of=/dev/sdb status=progress`
 
-where `/dev/sdb` is the device identifier of the drive, to which you write the image (remember that **these identifiers are assigned randomly after each computer boot**).
+   where `/dev/sdb` is the device identifier of the drive, to which you write the image (remember that **these identifiers are assigned randomly after each computer boot**).
 
 3. Create the third partition on that USB device (preferably [LUKS-encrypted](LUKS-performance)):
    - if you use Windows, boot into Kali Linux
@@ -31,16 +31,25 @@ We suggest to setup stronger encryption parameters, to avoid brute forcing your 
 
 # Third stage: installing and configuring Drive Badger
 
-1. Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
+#### Basic installation
+
+Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
 
 ```
 apt update
 apt install git
 git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
+git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 ```
 
-2. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hook repositories](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
+#### Configuring and installing functional extensions
+
+The above set of 3 repositories is a bare minimum - enough to run the exfiltration process, but not enough to achieve optimal performance, handle encrypted drives or network shares. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hooks](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
+
+
+
+
 
 - this includes also your own (or 3rd party) repositories outside [github.com/drivebadger namespace](https://github.com/drivebadger)
 - for Github private repositories, see scripts inside `/opt/drivebadger/internal/git` directory - you can use them to setup deployment keys, to update everything using `/opt/drivebadger/update.sh` script next time
