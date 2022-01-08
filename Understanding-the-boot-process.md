@@ -85,11 +85,10 @@ Drive Badger was written to be readable and easy to understand in the first plac
 2. It gets the list of partition UUIDs (from `/dev/disk/by-uuid` directory - so it relies entirely on work done by `systemd`+`udev`).
 
 3. Each partition is:
-
-- [decrypted](Encryption-support) (if needed and if the proper key is found)
-- mounted
-- [processed by hooks](Hook-repositories)
-- exfiltrated using `rsync` program with a set of [exclusion rules](Configuration-repositories)
+   - [decrypted](Encryption-support) (if needed and if the proper key is found)
+   - mounted
+   - [processed by hooks](Hook-repositories)
+   - exfiltrated using `rsync` program with a set of [exclusion rules](Configuration-repositories)
 
 4. In a second pass, Drive Badger looks for partitions without UUID: unformatted or possibly encrypted by Bitlocker. Such partitions are processed like UUID-ones, just in another stage.
 
