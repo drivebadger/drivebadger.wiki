@@ -58,10 +58,13 @@ Make sure that you cloned everything that you want to use (see our [reference in
 
 Drive Badger supports 4 most important drive encryption methods: [Apple FileVault](Encryption-support-(FileVault)), [Bitlocker](Encryption-support-(Bitlocker)), [LUKS](Encryption-support-(LUKS)) and [VeraCrypt](Encryption-support-(VeraCrypt)). Of course, decryption is possible only when you [obtained](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) and installed encryption keys (either [assigned to drives, or not](Encryption-support#key-storage)).
 
-For security reasons, in most cases you should keep your encryption keys in a private repository. See how to [install private repositories].
+For security reasons, in most cases you should keep your encryption keys in a private repository. See how to [install private repositories](Configuration-repositories#installing-private-repositories).
 
 #### Filesystem injectors
 
+While Drive Badger's main functionality is data exfiltration, it is also able to [make changes to the copied filesystem](Filesystem-injection-support): create files or directories, write data into them, rename, delete etc. This feature is called filesystem injection and is done by "injectors". See [injectors-playground](https://github.com/drivebadger/injectors-playground) repository for example scripts.
+
+After you create your own injector repositories, you need to clone them into `/opt/drivebadger/injectors` directory.
 
 #### Arming the device
 
