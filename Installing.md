@@ -21,7 +21,7 @@ Start with choosing (and buying) the most adequate device to your individual req
    - if you use Windows, boot into Kali Linux
    - if you use Linux, you can do it straight from your computer
 
-The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/).
+   The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/).
 
 #### Security advice
 
