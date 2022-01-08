@@ -1,4 +1,13 @@
-### First stage - installing Kali Linux
+# First stage: choosing a proper USB device
+
+[Here](Recommended-hardware) you will find our curated list of recommended hardware:
+- miniature pen drives, looking like wireless mouse receiver
+- external USB SSD drives - much faster and more durable, but also bigger and much easier to spot
+- external NVMe/Thunderbolt drives - fastest, but limited only to computers that support them (eg. Apple)
+
+Start with choosing (and buying) the most adequate device to your individual requirements.
+
+# Second stage: installing Kali Linux
 
 1. Download Kali Linux Live from [here](https://www.kali.org/downloads/). You can choose:
 
@@ -18,7 +27,7 @@ The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-per
 
 `cryptsetup --cipher aes-xts-plain64 --key-size 512 --hash sha512 --iter-time 5000 --debug --verify-passphrase luksFormat /dev/sdb3`
 
-### Second stage - installing and configuring Drive Badger
+# Third stage: installing and configuring Drive Badger
 
 1. Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
 
