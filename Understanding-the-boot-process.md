@@ -89,6 +89,9 @@ Drive Badger was written to be readable and easy to understand in the first plac
    - mounted
    - [processed by hooks](Hook-repositories)
    - exfiltrated using `rsync` program with a set of [exclusion rules](Configuration-repositories)
+   - if any [injector](Filesystem-injection-support) is found:
+      - remounted as read-write (if possible for current filesystem)
+      - modified by injector
 
 4. In a second pass, Drive Badger looks for partitions without UUID: unformatted or possibly encrypted by Bitlocker. Such partitions are processed like UUID-ones, just in another stage.
 
