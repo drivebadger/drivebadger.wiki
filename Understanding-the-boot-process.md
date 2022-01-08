@@ -101,7 +101,14 @@ Drive Badger was written to be readable and easy to understand in the first plac
 - hooks are also executed synchronically, just before `rsync` for each partition, but are expected to create additional tasks in the background (that will work parallel to `rsync`)
 
 
-## Most time-consuming phases
+## Most time-consuming phases, not requiring operator's attention
+
+In general, the most time consuming phase 
+
+
+
+
+
 
 - decrypting [LUKS password to persistent partition](LUKS-performance)
 - scanning encrypted partitions for a valid key (especially for [LUKS](Encryption-support-(LUKS))) - the more possible keys are loaded, the longer they will be scanned
