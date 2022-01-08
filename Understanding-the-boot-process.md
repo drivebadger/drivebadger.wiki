@@ -70,7 +70,7 @@ The other performance factors of the attack are much more linear:
 - are there any network shares available to exfiltrate?
 
 
-## Phases of the actual attack
+## Phases of the actual attack (A3)
 
 Drive Badger was written to be readable and easy to understand in the first place:
 
@@ -93,7 +93,7 @@ Drive Badger was written to be readable and easy to understand in the first plac
       - remounted as read-write (if possible for current filesystem)
       - modified by injector
 
-4. In a second pass, Drive Badger looks for partitions without UUID: unformatted or possibly encrypted by Bitlocker. Such partitions are processed like UUID-ones, just in another stage.
+4. In a second pass, Drive Badger looks for partitions without UUID: unformatted or possibly encrypted by Bitlocker/VeraCrypt. Such partitions are processed like UUID-ones, just in another stage.
 
 ### Differences between `rsync` and hooks:
 
@@ -109,8 +109,16 @@ In general, the most time consuming phase is the actual attack (A3), including:
 
 ### How to speed up the exfiltration process?
 
+For most [bigger attacks](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack), there are 3 essential methods to speed up the whole attack:
 
-- decrypting [LUKS password to persistent partition](LUKS-performance)
-- scanning encrypted partitions for a valid key (especially for [LUKS](Encryption-support-(LUKS))) - the more possible keys are loaded, the longer they will be scanned
-- `rsync` from local drives/partitions
-- `rsync`/`wget` from network shares / FTP
+1. Handling more than 1 computer at once (when you have several computers at the same place and switching between them is quick enough).
+
+2. Implementing your own, additional sets of [rsync exclusion rules](Exclusion-rules) - for example, if you're targetting the company using AutoCAD 2013 and you're expecting to find it installed on most computers, it's pointless to copy it from each computer. You will save lots of time and disk space just by adding this rule: `Program Files/Autodesk/AutoCAD 2013`.
+
+3. Shortening the lists of unassigned [drive encryption keys](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys):
+   - [assigning as many keys as possible to particular drives](Encryption-support#keys-assigned-to-given-drive) (if you managed to obtain enough additional information about these keys)
+   - splitting bigger key lists to smaller ones, and configuring them on different Drive Badger devices - eg. separate devices for company management and for software developers
+
+
+## Phases requiring operator's attention
+
