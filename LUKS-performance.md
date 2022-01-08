@@ -48,7 +48,7 @@ There was an error decrypting /dev/sda3 ... Retry (Y/n)
 Not enough available memory to open a keyslot.
 ```
 
-There is no solution for that - to exfiltrate data in such cases you need to use **another drive, with unencrypted persistent partition**.
+There is no solution for that - to exfiltrate data in such cases you need to use **another drive, with unencrypted persistent partition**. But remember to use it only as a [last-chance drive](Emergency-procedure).
 
 
 ### List of hardware found problematic:
