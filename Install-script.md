@@ -24,9 +24,9 @@ git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exc
 git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 
-# configure your own repositories:
-# - drive encryption keys; example: https://github.com/drivebadger/keys-bitlocker-demo
-# - hooks, injectors, other functional extensions
+# at this point you need to install your own repositories:
+# - lists of drive encryption keys; example: https://github.com/drivebadger/keys-bitlocker-demo
+# - any custom hooks, injectors and other functional extensions (if you have any)
 
 cd /opt/drivebadger/setup/2020.3 && ./install.sh
 ```
