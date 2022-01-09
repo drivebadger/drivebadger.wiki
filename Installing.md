@@ -23,7 +23,7 @@ Start with choosing (and buying) the most adequate device to your individual req
 
    The exact instructions can be found [here](https://www.kali.org/docs/usb/usb-persistence/).
 
-#### Security advice
+### Security advice
 
 We suggest to setup stronger encryption parameters, to avoid brute forcing your chosen password:
 
@@ -31,7 +31,7 @@ We suggest to setup stronger encryption parameters, to avoid brute forcing your 
 
 # Third stage: installing and configuring Drive Badger
 
-#### Basic installation
+### Basic installation
 
 Boot into your new Kali Linux (in persistent mode), make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
 
@@ -43,7 +43,7 @@ git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
 git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 ```
 
-#### Configuring and installing functional extensions
+### Configuring and installing functional extensions
 
 The above set of 3 repositories is a bare minimum - enough to run the exfiltration process, but not enough to achieve optimal performance, handle encrypted drives or network shares. Now you need to clone all chosen [configuration repositories](Configuration-repositories) and [hooks](Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
 
@@ -54,19 +54,19 @@ The above set of 3 repositories is a bare minimum - enough to run the exfiltrati
 
 Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). So far, you can safely reboot Kali Linux, how many times you need.
 
-#### Drive encryption keys
+### Drive encryption keys
 
 Drive Badger supports 4 most important drive encryption methods: [Apple FileVault](Encryption-support-(FileVault)), [Bitlocker](Encryption-support-(Bitlocker)), [LUKS](Encryption-support-(LUKS)) and [VeraCrypt](Encryption-support-(VeraCrypt)). Of course, decryption is possible only when you [obtained](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) and installed encryption keys (either [assigned to drives, or not](Encryption-support#key-storage)).
 
 For security reasons, in most cases you should keep your encryption keys in a private repository. See how to [install private repositories](Configuration-repositories#installing-private-repositories).
 
-#### Filesystem injectors
+### Filesystem injectors
 
 While Drive Badger's main functionality is data exfiltration, it is also able to [make changes to the copied filesystem](Filesystem-injection-support): create files or directories, write data into them, rename, delete etc. This feature is called filesystem injection and is done by "injectors". See [injectors-playground](https://github.com/drivebadger/injectors-playground) repository for example scripts.
 
 After you create your own injector repositories, you need to clone them into `/opt/drivebadger/injectors` directory.
 
-#### Arming the device
+### Arming the device
 
 Open the terminal, execute `sudo su -` to become root, and execute:
 
