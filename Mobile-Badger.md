@@ -29,3 +29,5 @@ Is [installed](https://github.com/drivebadger/mobilebadger/wiki/Installing) on y
 All recognized devices (except for [ignored ones](https://github.com/drivebadger/mobilebadger/wiki/Data-storage#ignoreuuid-files)) are automatically exfiltrated: either to [target USB drive, or internal memory card](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) ("fallback storage" mode).
 
 Mobile Badger, as opposed do Drive Badger, doesn't need any screen or keyboard to run. It runs fully headless, and all events are shown on [external LCD/LED display device](https://github.com/drivebadger/mobilebadger/wiki/Events-display).
+
+<img src="https://m.media-amazon.com/images/I/710Azn2ePJL._AC_SL1024_.jpg" width="300">
