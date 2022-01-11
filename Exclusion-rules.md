@@ -1,8 +1,8 @@
-The main advantage of Drive Badger over ad-hoc solutions is set of over 400 unique exclusion rules, which reduce the amount of files to be copied by eliminating low-value files and directories from the list, thus save typically over 95% of the time, that would be spent by "naive" script - eg. Windows system files.
+The main Drive Badger advantage over ad-hoc exfiltration scripts is a set of **over 400 unique exclusion rules**, which reduce the amount of files to be copied by eliminating low-value files and directories from the list, thus save typically over 95% of the time, that would be spent by "naive" script - eg. Windows system files.
 
-Because of these rules, the whole [exfiltration operation](Understanding-the-boot-process) of typical office computer takes usually below 2 minutes.
+Thanks to these rules, the whole [exfiltration operation](Understanding-the-boot-process) of typical office computer takes usually below 2 minutes.
 
-That's just **speed**. Check also other [advantages of Drive Badger](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script).
+That's just **speed** advantage. Check also other [advantages of Drive Badger](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script).
 
 
 ## Functional groups
