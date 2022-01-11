@@ -17,11 +17,10 @@ All rules are divided into a few functional groups. Each group can be [configure
 - [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - exclude irrelevant, software development-related files
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files: multimedia (except photos), games, caches, telemetry etc.
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
-- [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in [Mobile Badger](Mobile-Badger) mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
 
 
 ## Technical details
 
-An actual exfiltration is realized using [`rsync`](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/rsync-partition.sh) tool, with parameters `--exclude-from` for each group.
+The actual exfiltration process is realized using [`rsync`](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/rsync-partition.sh) tool, with parameters `--exclude-from` for each group.
 
-
+Each functional group is maintained as separate Git repository, containing `exclude.list` file. All repositories listed above are maintained as a part od Drive Badger project, so you can rely on their timeliness and quality. You can also fork each of these repositories and maintain these forks on your own - you can even create completely new sets of rules, and use them on your Drive Badger / Mobile Badger devices.
