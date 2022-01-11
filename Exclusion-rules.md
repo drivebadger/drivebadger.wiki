@@ -1,7 +1,13 @@
-This article is a placeholder.
+The main advantage of Drive Badger over ad-hoc solutions is set of over 400 unique exclusion rules, which reduce the amount of files to be copied by eliminating low-value files and directories from the list, thus save typically over 95% of the time, that would be spent by "naive" script - eg. Windows system files.
+
+Because of these rules, the whole [exfiltration operation](Understanding-the-boot-process) of typical office computer takes usually below 2 minutes.
+
+That's just **speed**. Check also other [advantages of Drive Badger](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions#why-ever-use-drive-badger-this-can-be-done-manually-or-by-ad-hoc-script).
 
 
+## Functional groups
 
+All rules are divided into a few functional groups. Each group can be [configured](Configuration-repositories) on Drive Badger or Mobile Badger devices separately from others:
 
 - [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - exclude Windows system files, drivers, popular OEM software, PDF readers, standard office applications (Firefox, Thunderbird, LibreOffice) and other irrelevant stuff
 - [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - exclude Linux system directories
@@ -12,3 +18,6 @@ This article is a placeholder.
 - [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files: multimedia (except photos), games, caches, telemetry etc.
 - [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
 - [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in [Mobile Badger](Mobile-Badger) mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
+
+
+## Technical details
