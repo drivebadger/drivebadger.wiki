@@ -23,4 +23,6 @@ All rules are divided into a few functional groups. Each group can be [configure
 
 The actual exfiltration process is realized using [`rsync`](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/rsync-partition.sh) tool, with parameters `--exclude-from` for each group.
 
-Each functional group is maintained as separate Git repository, containing `exclude.list` file. All repositories listed above are maintained as a part od Drive Badger project, so you can rely on their timeliness and quality. You can also fork each of these repositories and maintain these forks on your own - you can even create completely new sets of rules, and use them on your Drive Badger / Mobile Badger devices.
+Each functional group is maintained as separate Git repository, containing `exclude.list` file. All repositories listed above are maintained as a part od Drive Badger project, so you can rely on their timeliness and quality.
+
+You can fork each of these repositories and maintain these forks on your own. You can even create completely new sets of rules, and use them on your Drive Badger / Mobile Badger devices.
