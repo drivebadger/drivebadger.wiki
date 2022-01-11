@@ -25,4 +25,4 @@ The actual exfiltration process is realized using [`rsync`](https://github.com/d
 
 Each functional group is maintained as separate Git repository, containing `exclude.list` file. All repositories listed above are maintained as a part od Drive Badger project, so you can rely on their timeliness and quality.
 
-You can fork each of these repositories and maintain these forks on your own. You can even create completely new sets of rules, and use them on your Drive Badger / Mobile Badger devices.
+You can fork each of these repositories and maintain these forks on your own. You can even [create](Configuration-repositories#writing-your-own-excludelist-files) completely new sets of rules, and use them on your Drive Badger / Mobile Badger devices.
