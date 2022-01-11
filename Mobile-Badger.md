@@ -26,11 +26,6 @@ Is [installed](https://github.com/drivebadger/mobilebadger/wiki/Installing) on y
    - internal drives connected via [USB bridge](https://www.x-kom.pl/p/518557-przejsciowka-i-tec-adapter-usb-sata-iii.html) (eg. pulled from computers, where standard Drive Badger cannot be run, because [all USB ports are damaged](Hardware-problems-(damaged-USB-ports)))
    - including [drives encrypted](Encryption-support) using [Bitlocker](Encryption-support-(Bitlocker)), [LUKS](Encryption-support-(LUKS)), [VeraCrypt](Encryption-support-(VeraCrypt)) or APFS with [Apple FileVault](Encryption-support-(FileVault)), using the same [exclusion rules](Exclusion-rules) and [key configuration methods](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys), that are used by Drive Badger
 
+All recognized devices (except for [ignored ones](https://github.com/drivebadger/mobilebadger/wiki/Data-storage#ignoreuuid-files)) are automatically exfiltrated: either to [target USB drive, or internal memory card](https://github.com/drivebadger/mobilebadger/wiki/Data-storage) ("fallback storage" mode).
 
-
-
-Unlike many tools from IT security area, Mobile Badger is not a Proof-of-Concept kind of tool, bringing some groundbreaking techniques. Everything, what it does, can be as well done manually.
-
-The purpose of both Drive Badger and Mobile Badger is to **change the economics of covert data exfiltration attacks - make them more affordable**, by reducing the overall risk of the operation, and also by lowering the entry threshold for the attack operator.
-
- - this separate product is meant for data exfiltration from [mobile devices](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems) (Android, iPhone and many others), photo cameras and USB drives, to either your [USB drive or internal memory card](https://github.com/drivebadger/mobilebadger/wiki/Data-storage).
+Mobile Badger, as opposed do Drive Badger, doesn't need any screen or keyboard to run. It runs fully headless, and all events are shown on [external LCD/LED display device](https://github.com/drivebadger/mobilebadger/wiki/Events-display).
