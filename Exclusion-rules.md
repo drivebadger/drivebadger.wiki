@@ -21,3 +21,7 @@ All rules are divided into a few functional groups. Each group can be [configure
 
 
 ## Technical details
+
+An actual exfiltration is realized using [`rsync` tool](https://github.com/drivebadger/drivebadger/blob/master/internal/generic/rsync-partition.sh), with parameters `--exclude-from` for each group.
+
+
