@@ -95,7 +95,7 @@ SSD drives are physically bigger and more expensive than pen drives - but also o
 - most resistant to negative external conditions (waterproof, dustproof, durable case)
 - hard to buy, replaced by the newer generation below
 
-<img src="https://www.storagereview.com/wp-content/uploads/2016/05/StroageReview-SanDisk-Extreme-510.jpg" width="300">
+<img src="https://payload.pl/wp-content/uploads/2021/12/SanDisk-Extreme-510.jpg" width="300">
 
 #### SanDisk Extreme Portable SSD, Gen.1:
 
