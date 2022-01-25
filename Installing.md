@@ -88,7 +88,7 @@ You can find the example install script [here](Install-script) - just remember, 
 
 # Creating multiple devices
 
-If you need to create multiple Drive Badger devices (eg. when [planning some big attack](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)), you can do it using `configure-new-device.sh` script from separate [`deployment-scripts`](https://github.com/drivebadger/deployment-scripts) repository.
+If you need to create multiple Drive Badger devices (eg. when [planning some big attack](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)), you can do it using `configure-new-device.sh` script from separate [deployment-scripts](https://github.com/drivebadger/deployment-scripts) repository.
 
 Note that this script intentionally **doesn't arm** created devices - this allows you to fine-tune the configuration of each device separately, eg. load only [recovery keys](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) assigned to particular operator.
 
