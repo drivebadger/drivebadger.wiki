@@ -85,3 +85,11 @@ If you don't want to disable graphical mode, execute in the same terminal:
 # Example install script
 
 You can find the example install script [here](Install-script) - just remember, that **it's an example, not a complete script**.
+
+# Creating multiple devices
+
+If you need to create multiple Drive Badger devices (eg. when [planning some big attack](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack)), you can do it using `configure-new-device.sh` script from separate [`deployment-scripts`](https://github.com/drivebadger/deployment-scripts) repository.
+
+Note that this script intentionally **doesn't arm** created devices - this allows you to fine-tune the configuration of each device separately, eg. load only [recovery keys](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) assigned to particular operator.
+
+For simultaneous dealing with multiple Drive Badger devices, you can use [Dell Optiplex 7040 Micro](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware#for-stationary-use-dell-optiplex-7040-micro) computer - very cheap, while having good performance and 6 USB 3.0 ports.
