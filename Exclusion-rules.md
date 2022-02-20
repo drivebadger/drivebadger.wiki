@@ -7,7 +7,7 @@ That's just **speed** advantage. Check also other [advantages of Drive Badger](h
 
 ## Functional groups
 
-All rules are divided into 13 functional groups. Each group can be [configured](Configuration-repositories) on Drive Badger or Mobile Badger devices separately from others:
+All rules are divided into 13 functional groups. Each group is a separate repository and can be [configured](Configuration-repositories) on Drive Badger or Mobile Badger devices separately from others:
 
 #### [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
 
