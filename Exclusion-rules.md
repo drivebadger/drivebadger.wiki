@@ -28,7 +28,7 @@ All rules are divided into 13 functional groups. Each group can be [configured](
 
 - hardware drivers, including for common peripheral devices (Creative soundcards, HP printers etc.)
 - preinstalled trial versions of Microsoft Office
-- preinstalled OEM software (Acer, Dell, Fujitsu etc.) - excluding:
+- preinstalled OEM software (Acer, Dell, Fujitsu etc.) - except for:
    - antivirus and other security software (provided by `exclude-antivirus` repository)
    - OEM games, game launchers and other related tools (provided by `exclude-gaming` repository)
    - PDF related software (provided by `exclude-pdf` repository)
@@ -69,7 +69,7 @@ All rules are divided into 13 functional groups. Each group can be [configured](
 
 #### [`exclude-digital`](https://github.com/drivebadger/exclude-digital)
 
-- image/audio/video recording/editing/streaming software - excluding:
+- image/audio/video recording/editing/streaming software - except for:
    - image/audio/video players (eg. IrfanView, VLC)
    - video codecs (eg. K-Lite)
    - OEM preinstalled software (provided by `exclude-oem` repository)
