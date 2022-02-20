@@ -94,6 +94,7 @@ All rules are divided into 13 functional groups. Each group is a separate reposi
 - Mozilla Firefox/Thunderbird caches
 - Windows memory dumps
 - Windows search telemetry
+- Universal Windows Platform application cache
 
 
 ## Technical details
