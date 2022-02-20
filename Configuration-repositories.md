@@ -4,7 +4,7 @@ Drive Badger is configured by cloning special configuration repositories into `/
 
 There are several recognized file names:
 
-- `exclude.list` - contains [rsync exclusion rules](Exclusion-rules) (see details below)
+- `exclude.list` - contains [rsync exclusion rules](Exclusion-rules)
 - `bitlocker.keys` - [Bitlocker recovery keys](Encryption-support-(Bitlocker))
 - `filevault.keys` - [Apple FileVault recovery keys or user passwords](Encryption-support-(FileVault))
 - `veracrypt.keys` - [VeraCrypt passwords](Encryption-support-(VeraCrypt))
@@ -31,14 +31,7 @@ Each `/opt/drivebadger/config/yourchosenname` local directory can be:
 
 The below repositories are developed as parts of Drive Badger project, so you can rely on their quality. You can also fork each of them and continue developing them yourself:
 
-- [`exclude-windows`](https://github.com/drivebadger/exclude-windows) - exclude Windows system files, drivers, popular OEM software, PDF readers, standard office applications (Firefox, Thunderbird, LibreOffice) and other irrelevant stuff
-- [`exclude-linux`](https://github.com/drivebadger/exclude-linux) - exclude Linux system directories
-- [`exclude-macos`](https://github.com/drivebadger/exclude-macos) - exclude Mac OS system directories
-- [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus) - exclude virus databases and other similar, completely irrelevant files
-- [`exclude-software`](https://github.com/drivebadger/exclude-software) - exclude irrelevant files related to various common software (popular, but installed rather individually)
-- [`exclude-devel`](https://github.com/drivebadger/exclude-devel) - exclude irrelevant, software development-related files
-- [`exclude-user`](https://github.com/drivebadger/exclude-user) - exclude irrelevant, user-related files: multimedia (except photos), games, caches, telemetry etc.
-- [`exclude-erp`](https://github.com/drivebadger/exclude-erp) - exclude ERP systems installation files
+- all `exclude-*` repositories containing [rsync exclusion rules](Exclusion-rules), eg. [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
 - [`ignore-known`](https://github.com/drivebadger/ignore-known) - ignore given partitions in [Mobile Badger](Mobile-Badger) mode (see [details](https://github.com/drivebadger/mobilebadger/wiki/Data-storage))
 
 ## Demonstration repositories
