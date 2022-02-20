@@ -24,12 +24,6 @@ All rules are divided into 13 functional groups. Each group can be [configured](
 
 - Mac OS system directories (tested on Yosemite and Catalina)
 
-#### [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus)
-
-- virus databases for many anti-virus products
-- other downloaded updates for such software
-- quarantined files (almost always in encrypted form, useless for anyone other than particular software vendor)
-
 #### [`exclude-oem`](https://github.com/drivebadger/exclude-oem)
 
 - hardware drivers, including for common peripheral devices (Creative soundcards, HP printers etc.)
@@ -39,6 +33,12 @@ All rules are divided into 13 functional groups. Each group can be [configured](
    - OEM games, game launchers and other related tools (provided by `exclude-gaming` repository)
    - PDF related software (provided by `exclude-pdf` repository)
    - trial versions of image/audio/video recording/editing/streaming software (provided by `exclude-digital` repository)
+
+#### [`exclude-antivirus`](https://github.com/drivebadger/exclude-antivirus)
+
+- virus databases for many anti-virus products
+- other downloaded updates for such software
+- quarantined files (almost always in encrypted form, useless for anyone other than particular software vendor)
 
 #### [`exclude-software`](https://github.com/drivebadger/exclude-software)
 
@@ -67,10 +67,6 @@ All rules are divided into 13 functional groups. Each group can be [configured](
 - various Jetbrains software
 - various tools and SDKs
 
-#### [`exclude-erp`](https://github.com/drivebadger/exclude-erp)
-
-- installation files related to ERP/business software (mostly specific to Poland)
-
 #### [`exclude-digital`](https://github.com/drivebadger/exclude-digital)
 
 - image/audio/video recording/editing/streaming software - excluding:
@@ -79,6 +75,10 @@ All rules are divided into 13 functional groups. Each group can be [configured](
    - OEM preinstalled software (provided by `exclude-oem` repository)
    - Windows Live video editing software (provided by `exclude-windows` repository)
    - multimedia files (provided by `exclude-user` repository)
+
+#### [`exclude-erp`](https://github.com/drivebadger/exclude-erp)
+
+- installation files related to ERP/business software (mostly specific to Poland)
 
 #### [`exclude-gaming`](https://github.com/drivebadger/exclude-gaming)
 
