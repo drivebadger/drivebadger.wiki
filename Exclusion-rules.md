@@ -89,7 +89,7 @@ All rules are divided into 13 functional groups. Each group is a separate reposi
 
 #### [`exclude-user`](https://github.com/drivebadger/exclude-user)
 
-- multimedia files (avi/mkv/rmvb movies, mp3/flac music - except for game content)
+- multimedia files (avi/mkv/rmvb movies, mp3/flac music)
 - image files containing encrypted filesystems
 - Mozilla Firefox/Thunderbird caches
 - Windows memory dumps
