@@ -4,6 +4,7 @@ Each partition recognized by Drive Badger during attack, between `mount` and `rs
 
 - [`hook-fstab`](https://github.com/drivebadger/hook-fstab) - look for `/etc/fstab` files, extract all statically defined `smbfs`/`cifs` and `nfs` shares and exfiltrate them
 - [`hook-wcxftp`](https://github.com/drivebadger/hook-wcxftp) - look for Total Commander's `wcx_ftp.ini` files with saved FTP passwords, extract and decode passwords, and exfiltrate FTP accounts
+- [`hook-virtual`](https://github.com/drivebadger/hook-virtual) - look for VMware/Hyper-V virtual drive images and exfiltrate them recursively
 
 ### Writing new hooks
 
