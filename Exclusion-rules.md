@@ -101,7 +101,7 @@ All rules are divided into 14 functional groups. Each group is a separate reposi
 This special repository should be installed only in tandem with [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook. It speeds up exfiltrating VMware and Hyper-V virtualization servers by excluding:
 
 - VMDK (for VMware), VHDX and other Hyper-V related virtual drive images
-- ISO images (mostly installation media)
+- ISO images (mostly OS installation media)
 
 Mentioned [hook](Hook-repositories) mounts these drive images just like local drives, and then recursively exfiltrates them.
 
