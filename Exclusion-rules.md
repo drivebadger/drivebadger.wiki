@@ -7,7 +7,7 @@ That's just **speed** advantage. Check also other [advantages of Drive Badger](h
 
 ## Functional groups
 
-All rules are divided into 13 functional groups. Each group is a separate repository and can be [configured](Configuration-repositories) on Drive Badger or Mobile Badger devices separately from others:
+All rules are divided into 14 functional groups. Each group is a separate repository and can be [configured](Configuration-repositories) on Drive Badger or Mobile Badger devices separately from others:
 
 #### [`exclude-windows`](https://github.com/drivebadger/exclude-windows)
 
@@ -95,6 +95,15 @@ All rules are divided into 13 functional groups. Each group is a separate reposi
 - Windows memory dumps
 - Windows search telemetry
 - Universal Windows Platform application cache
+
+#### [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual)
+
+This special repository should be installed only in tandem with [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook. It speeds up exfiltrating VMware and Hyper-V virtualization servers by excluding:
+
+- VMDK (for VMware), VHDX and other Hyper-V related virtual drive images
+- ISO images (mostly installation media)
+
+Mentioned [hook](Hook-repositories) mounts these drive images just like local drives, and then recursively exfiltrates them.
 
 
 ## Technical details
