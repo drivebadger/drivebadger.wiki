@@ -70,7 +70,7 @@ When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
 then such container is copied to your target drive as a file. Since it was already excluded by [rules](Exclusion-rules) from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual), it needs to be copied separately - this is done by [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) script, which compresses copied images on-the-fly.
 
-##### There are many possible compression methods and levels available:
+#### There are many possible compression methods and levels available:
 
 - `lz4` - the fastest one, minimal memory footprint, still achieves very good compression ratio
 - `gzip` - the most compatible and universal, quite fast
@@ -84,13 +84,13 @@ In most cases, or when you don't know the exact characteristics of exfiltrated s
 
 `xz` (and `bzip2` for some particular cases) might be better for big CPUs and big number of virtual machines, having small virtual drives.
 
-##### Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
+#### Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
 - `lz4 -1` - 12 minutes
 - `gzip -6` - 31 minutes
 - size difference: ~0.8GB (1%)
 
-##### The current default is `lz4 -1`. You can change it:
+#### The current default is `lz4 -1`. You can change it:
 
 - by forking [this repository](https://github.com/drivebadger/hook-virtual) and adjusting [this script](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - and then deploying your fork instead of the original repository to your devices
 - by changing this script locally on selected devices - **this is the preferred way, when you seen the victim's servers before and want to fine tune each Drive Badger device to each virtualization server**
