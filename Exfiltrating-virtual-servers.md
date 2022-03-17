@@ -47,9 +47,13 @@ To avoid that, you need to create these 3 files (separately for VMware and Hyper
 
 ### Task spooler and Qemu: speed vs reliability
 
-This extension uses task-spooler to queue exfiltration task for each VHD/VHDX/VMDK container. By default, it runs only 1 task at a time (except when container needs to be copied as raw file).
+[`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook uses [task-spooler](https://github.com/justanhduc/task-spooler) to queue exfiltration task for each VHD/VHDX/VMDK container. By default, it runs only 1 task at a time (except when container needs to be copied as raw file).
 
-To speed up the exfiltration process, you can set task spooler to execute 2 (or more) simultaneous tasks, by executing `tsp -S 2` on console. However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very susceptible to all sorts of problems with these containers, or filesystems inside them. And error handling of Qemu running in multiple instances is very unreliable, so running multiple tasks simultaneously can cause random rsync failures, and in the worst scenario can even lock the whole exfiltration process.
+To speed up the exfiltration process, you can set task spooler to execute 2 (or more) simultaneous tasks, by executing the following command on console:
+
+`tsp -S 2`
+
+However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very susceptible to all sorts of problems with these containers, or filesystems inside them. And error handling of Qemu running in multiple instances is very unreliable, so running multiple tasks simultaneously can cause random rsync failures, and in the worst scenario can even lock the whole exfiltration process.
 
 Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
 
