@@ -28,6 +28,7 @@ This feature is implemented in:
 - all changes contained in AVHD/AVHDX files (not yet merged into VHD/VHDX) will be skipped (and lost)
 - ReFS filesystems are not supported
 - Cluster Shared Volumes are not supported
+- Hyper-V Paravirtualization mode in VirtualBox (using VDI drive images) is not supported
 
 ### Drive encryption
 
