@@ -6,24 +6,24 @@ This feature is implemented in:
 
 # Supported hypervisors
 
-### VMware
+## VMware
 
 - all products that use [VMFS version 6](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-7552DAD4-1809-4687-B46E-ED9BB42CE277.html) (ESXi version 6.5 or later)
 - all hosted-virtualization products (installed on host operating system, eg. Windows)
 
-### Hyper-V
+## Hyper-V
 
 - all standalone Hyper-V servers using NTFS
 - all Windows-based Hyper-V instances
 
 # Limitations
 
-### Limitations related to VMware:
+## Limitations related to VMware:
 
 - VMFS versions earlier than 6 are not supported
 - nested VMFS filesystems are not supported, even with enabled [nested virtualization](#nested-virtualization)
 
-### Limitations related to Hyper-V:
+## Limitations related to Hyper-V:
 
 - [AVHD/AVHDX differencing images](https://www.vembu.com/blog/hyper-v-file-extensions/) are not supported
 - all changes contained in AVHD/AVHDX files (not yet merged into VHD/VHDX) will be skipped (and lost)
@@ -31,7 +31,7 @@ This feature is implemented in:
 - [Cluster Shared Volumes](https://docs.microsoft.com/en-us/windows-server/failover-clustering/failover-cluster-csvs) are not supported
 - Hyper-V Paravirtualization mode in VirtualBox (using VDI drive images) is not supported
 
-### Drive encryption
+## Drive encryption
 
 - at virtual machine level, [drive encryption](Encryption-support) is **not supported** in general (except for [pass-through on VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), which in fact is seen as a separate drive with normal partitions etc.)
 - at hypervisor level, both [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) NTFS encryption is supported
@@ -39,7 +39,7 @@ This feature is implemented in:
 
 # Fine tuning
 
-### Nested virtualization
+## Nested virtualization
 
 Searching for VHD/VHDX/VMDK containers inside another VHD/VHDX/VMDK container is very, very slow, and therefore disabled by default (which may lead to data loss, if victim uses nested VMware/Hyper-V virtualization - which fortunately is very unusual, at least using VHD/VHDX/VMDK containers).
 
@@ -49,7 +49,7 @@ To avoid data loss on servers with nested VMware/Hyper-V virtualization, you nee
 - `/opt/drivebadger/config/.allow-nested-vhdx`
 - `/opt/drivebadger/config/.allow-nested-vmdk`
 
-### Task spooler and Qemu: speed vs reliability
+## Task spooler and Qemu: speed vs reliability
 
 [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook uses [task-spooler](https://github.com/justanhduc/task-spooler) to queue exfiltration tasks for each VHD/VHDX/VMDK container. By default, it runs only 1 task at a time (except when container needs to be copied as raw file).
 
@@ -61,7 +61,7 @@ However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very s
 
 Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
 
-### Image compression method and level
+## Image compression method and level
 
 When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
@@ -70,7 +70,7 @@ When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
 then such container is copied to your target drive as a file. Since it was already excluded by [rules](Exclusion-rules) from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual), it needs to be copied separately - this is done by [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) script, which compresses copied images on-the-fly.
 
-There are many possible compression methods and levels available:
+##### There are many possible compression methods and levels available:
 
 - `lz4` - the fastest one, minimal memory footprint, still achieves very good compression ratio
 - `gzip` - the most compatible and universal, quite fast
@@ -84,13 +84,13 @@ In most cases, or when you don't know the exact characteristics of exfiltrated s
 
 `xz` (and `bzip2` for some particular cases) might be better for big CPUs and big number of virtual machines, having small virtual drives.
 
-Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
+##### Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
 - `lz4 -1` - 12 minutes
 - `gzip -6` - 31 minutes
 - size difference: ~0.8GB (1%)
 
-The current default is `lz4 -1`. You can change it:
+##### The current default is `lz4 -1`. You can change it:
 
 - by forking [this repository](https://github.com/drivebadger/hook-virtual) and adjusting [this script](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - and then deploying your fork instead of the original repository to your devices
 - by changing this script locally on selected devices - **this is the preferred way, when you seen the victim's servers before and want to fine tune each Drive Badger device to each virtualization server**
