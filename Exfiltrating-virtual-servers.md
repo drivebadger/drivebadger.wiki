@@ -66,9 +66,26 @@ Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMw
 When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
 - listing internal filesystems fails
-- exfiltrating any of these filesystems fails or ends prematurely
+- exfiltrating any of these filesystems fails or ends prematurely (eg. rsync or Qemu is killed)
 
-then such container is compressed on-the-flu and copied to your target drive.
+then such container is copied to your target drive as a file. Since it was already excluded by [rules](Exclusion-rules) from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual), it needs to be copied separately - this is done by [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) script, which compresses copied images on-the-fly.
+
+There are many possible compression methods and levels available:
+
+- lz4 - the fastest, minimal memory footprint, still achieves very good compression ratio
+- gzip - the most compatible and universal, quite fast
+- pigz - multi-core alternative to gzip (best performance when compressing small number of images on big CPUs, but problematic otherwise)
+- xz - the best compression, but very slow (impractical in most cases)
+- bzip2 - very good compression (worse than xz/lzma2), still very slow
 
 
-https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh
+xz - good for big number of very small images on big CPUs
+
+#
+# In most cases you should use either lz4 or gzip.
+#
+# Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
+# - "lz4 -1" - 12 minutes
+# - "gzip -6" - 31 minutes
+# - size difference: ~0.8GB (1%)
+
