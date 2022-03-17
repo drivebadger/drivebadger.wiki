@@ -24,10 +24,10 @@ This feature is implemented in:
 
 ### Limitations related to Hyper-V:
 
-- AVHD/AVHDX image checkpoints are not supported
+- [AVHD/AVHDX differencing images](https://www.vembu.com/blog/hyper-v-file-extensions/) are not supported
 - all changes contained in AVHD/AVHDX files (not yet merged into VHD/VHDX) will be skipped (and lost)
-- ReFS filesystems are not supported
-- Cluster Shared Volumes are not supported
+- [ReFS filesystems](https://www.vembu.com/blog/windows-server-2016-hyper-v-refs-vs-ntfs/) are not supported
+- [Cluster Shared Volumes](https://docs.microsoft.com/en-us/windows-server/failover-clustering/failover-cluster-csvs) are not supported
 - Hyper-V Paravirtualization mode in VirtualBox (using VDI drive images) is not supported
 
 ### Drive encryption
