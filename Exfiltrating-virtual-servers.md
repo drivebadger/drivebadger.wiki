@@ -13,10 +13,15 @@ This feature is implemented in:
 
 ### Hyper-V
 
-- all standalone Hyper-V servers using NTFS (ReFS filesystems and Cluster Shared Volumes are not supported)
+- all standalone Hyper-V servers using NTFS
 - all Windows-based Hyper-V instances
 
 # Limitations
+
+### Drive encryption
+
+- at virtual machine level, [drive encryption](Encryption-support) is not supported in general (except for [pass-through on VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), which in fact is seen as a separate drive with normal partitions etc.)
+- at hypervisor level, both [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) NTFS encryption is supported
 
 ### Limitations related to Hyper-V:
 
