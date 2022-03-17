@@ -72,20 +72,25 @@ then such container is copied to your target drive as a file. Since it was alrea
 
 There are many possible compression methods and levels available:
 
-- lz4 - the fastest, minimal memory footprint, still achieves very good compression ratio
-- gzip - the most compatible and universal, quite fast
-- pigz - multi-core alternative to gzip (best performance when compressing small number of images on big CPUs, but problematic otherwise)
-- xz - the best compression, but very slow (impractical in most cases)
-- bzip2 - very good compression (worse than xz/lzma2), still very slow
+- `lz4` - the fastest one, minimal memory footprint, still achieves very good compression ratio
+- `gzip` - the most compatible and universal, quite fast
+- `pigz` - multi-core alternative to gzip (best performance when compressing small number of images on big CPUs, but problematic otherwise)
+- `xz` - the best compression, but very slow (impractical in most cases)
+- `bzip2` - very good compression (worse than `xz`/LZMA2), still very slow
 
+In most cases, or when you don't know the exact characteristics of exfiltrated server(s), you should use either `lz4` or `gzip`.
 
-xz - good for big number of very small images on big CPUs
+`pigz` might be better for big CPUs and small number of virtual machines, but with large virtual drives.
 
-#
-# In most cases you should use either lz4 or gzip.
-#
-# Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
-# - "lz4 -1" - 12 minutes
-# - "gzip -6" - 31 minutes
-# - size difference: ~0.8GB (1%)
+`xz` (and `bzip2` for some particular cases) might be better for big CPUs and big number of virtual machines, having small virtual drives.
 
+Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
+
+- `lz4 -1` - 12 minutes
+- `gzip -6` - 31 minutes
+- size difference: ~0.8GB (1%)
+
+The current default is `lz4 -1`. You can change it:
+
+- by forking [this repository](https://github.com/drivebadger/hook-virtual) and adjusting [this script](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - and then deploying your fork instead of the original repository to your devices
+- by changing this script locally on selected devices - **this is the preferred way, when you seen the victim's servers before and want to fine tune each Drive Badger device to each virtualization server**
