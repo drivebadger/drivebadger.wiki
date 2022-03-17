@@ -1,8 +1,45 @@
 Drive Badger is able to recursively exfiltrate virtual machines on VMware and Hyper-V virtual servers.
 
 This feature is implemented in:
-- [`hook-virtual`](https://github.com/drivebadger/hook-virtual) - hook searching for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V), mounting them just like local drives, and recursively exfiltrating contents
+- [`hook-virtual`](https://github.com/drivebadger/hook-virtual) - [hook](Hook-repositories) searching for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V), mounting them just like local drives, and recursively exfiltrating contents
 - [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) - [rules](Exclusion-rules) excluding these files from standard rsync exfiltration
 
+# Supported hypervisors
 
+### VMware
+
+- all products that use [VMFS version 6](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-7552DAD4-1809-4687-B46E-ED9BB42CE277.html) (ESXi version 6.5 or later)
+- all hosted-virtualization products (installed on host operating system, eg. Windows)
+
+### Hyper-V
+
+- all standalone Hyper-V servers using NTFS (ReFS filesystems and Cluster Shared Volumes are not supported)
+- all Windows-based Hyper-V instances
+
+# Limitations
+
+### Limitations related to Hyper-V:
+
+- AVHD/AVHDX image checkpoints are not supported
+- all changes contained in AVHD/AVHDX files (not yet merged into VHD/VHDX) will be skipped (and lost)
+- ReFS filesystems are not supported
+- Cluster Shared Volumes are not supported
+
+### Nested virtualization
+
+Searching for VHD/VHDX/VMDK containers inside another VHD/VHDX/VMDK container is very, very slow, and therefore disabled by default (which may lead to data loss, if victim uses nested VMware/Hyper-V virtualization - which fortunately is very unusual, at least using VHD/VHDX/VMDK containers).
+
+To avoid that, you need to create these 3 files (separately for VMware and Hyper-V):
+
+- /opt/drivebadger/config/.allow-nested-vhd
+- /opt/drivebadger/config/.allow-nested-vhdx
+- /opt/drivebadger/config/.allow-nested-vmdk
+
+### Task spooler and Qemu: speed vs reliability
+
+This extension uses task-spooler to queue exfiltration task for each VHD/VHDX/VMDK container. By default, it runs only 1 task at a time (except when container needs to be copied as raw file).
+
+To speed up the exfiltration process, you can set task spooler to execute 2 (or more) simultaneous tasks, by executing tsp -S 2 on console. However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very susceptible to all sorts of problems with these containers, or filesystems inside them. And error handling of Qemu running in multiple instances is very unreliable, so running multiple tasks simultaneously can cause random rsync failures, and in the worst scenario can even lock the whole exfiltration process.
+
+Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
 
