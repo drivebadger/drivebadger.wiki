@@ -78,11 +78,12 @@ then such container is copied to your target drive as a file. Since it was alrea
 - `xz` - the best compression, but very slow (impractical in most cases)
 - `bzip2` - very good compression (worse than `xz`/LZMA2), still very slow
 
-**In most cases, or when you don't know the exact characteristics of exfiltrated server(s), you should use either `lz4` or `gzip`.**
+What you should choose and when:
 
-`pigz` might be better for big CPUs and small number of virtual machines, but with large virtual drives.
-
-`xz` (and `bzip2` for some particular cases) might be better for big CPUs and big number of virtual machines, having small virtual drives.
+- in most cases, or **when you don't know the exact characteristics of exfiltrated server(s)**, you should use either `lz4` or `gzip`.
+- `pigz` might be better for big CPUs and small number of virtual machines, but with large virtual drives
+- `xz` might be better for big CPUs, lots of RAM and big number of virtual machines, having small virtual drives
+- `bzip2` is better than `xz` for big CPUs but small RAM
 
 #### Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
