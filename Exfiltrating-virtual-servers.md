@@ -78,7 +78,7 @@ then such container is copied to your target drive as a file. Since it was alrea
 - `xz` - the best compression, but very slow (impractical in most cases)
 - `bzip2` - very good compression (worse than `xz`/LZMA2), still very slow
 
-In most cases, or when you don't know the exact characteristics of exfiltrated server(s), you should use either `lz4` or `gzip`.
+**In most cases, or when you don't know the exact characteristics of exfiltrated server(s), you should use either `lz4` or `gzip`.**
 
 `pigz` might be better for big CPUs and small number of virtual machines, but with large virtual drives.
 
