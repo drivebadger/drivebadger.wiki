@@ -18,11 +18,6 @@ This feature is implemented in:
 
 # Limitations
 
-### Drive encryption
-
-- at virtual machine level, [drive encryption](Encryption-support) is **not supported** in general (except for [pass-through on VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), which in fact is seen as a separate drive with normal partitions etc.)
-- at hypervisor level, both [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) NTFS encryption is supported
-
 ### Limitations related to Hyper-V:
 
 - AVHD/AVHDX image checkpoints are not supported
@@ -30,15 +25,20 @@ This feature is implemented in:
 - ReFS filesystems are not supported
 - Cluster Shared Volumes are not supported
 
+### Drive encryption
+
+- at virtual machine level, [drive encryption](Encryption-support) is **not supported** in general (except for [pass-through on VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), which in fact is seen as a separate drive with normal partitions etc.)
+- at hypervisor level, both [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) NTFS encryption is supported
+
 ### Nested virtualization
 
 Searching for VHD/VHDX/VMDK containers inside another VHD/VHDX/VMDK container is very, very slow, and therefore disabled by default (which may lead to data loss, if victim uses nested VMware/Hyper-V virtualization - which fortunately is very unusual, at least using VHD/VHDX/VMDK containers).
 
 To avoid that, you need to create these 3 files (separately for VMware and Hyper-V):
 
-- /opt/drivebadger/config/.allow-nested-vhd
-- /opt/drivebadger/config/.allow-nested-vhdx
-- /opt/drivebadger/config/.allow-nested-vmdk
+- `/opt/drivebadger/config/.allow-nested-vhd`
+- `/opt/drivebadger/config/.allow-nested-vhdx`
+- `/opt/drivebadger/config/.allow-nested-vmdk`
 
 ### Task spooler and Qemu: speed vs reliability
 
