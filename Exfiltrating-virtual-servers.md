@@ -61,7 +61,7 @@ However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very s
 
 Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
 
-## Image compression method and level
+## Compression methods
 
 When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
@@ -69,8 +69,6 @@ When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 - exfiltrating any of these filesystems fails or ends prematurely (eg. rsync or Qemu is killed)
 
 then such container is copied to your target drive as a file. Since it was already excluded by [rules](Exclusion-rules) from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual), it needs to be copied separately - this is done by [`copy-compress.sh`](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) script, which compresses copied images on-the-fly.
-
-#### Compression methods
 
 There are many possible compression methods and levels available:
 
@@ -89,7 +87,7 @@ What you should choose and when:
 
 #### Performance
 
-Performance comparison for 80GB Solaris 11 drive image, compressed on Core i7-3770:
+Performance comparison for fresh installed 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
 - `lz4 -1` - 12 minutes
 - `gzip -6` - 31 minutes
