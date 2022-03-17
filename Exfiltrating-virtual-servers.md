@@ -36,6 +36,9 @@ This feature is implemented in:
 - at virtual machine level, [drive encryption](Encryption-support) is **not supported** in general (except for [pass-through on VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), which in fact is seen as a separate drive with normal partitions etc.)
 - at hypervisor level, both [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) NTFS encryption is supported
 
+
+# Fine tuning
+
 ### Nested virtualization
 
 Searching for VHD/VHDX/VMDK containers inside another VHD/VHDX/VMDK container is very, very slow, and therefore disabled by default (which may lead to data loss, if victim uses nested VMware/Hyper-V virtualization - which fortunately is very unusual, at least using VHD/VHDX/VMDK containers).
@@ -58,3 +61,14 @@ However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very s
 
 Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
 
+### Image compression method and level
+
+When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
+
+- listing internal filesystems fails
+- exfiltrating any of these filesystems fails or ends prematurely
+
+then such container is compressed on-the-flu and copied to your target drive.
+
+
+https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh
