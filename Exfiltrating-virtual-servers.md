@@ -21,6 +21,7 @@ This feature is implemented in:
 ### Limitations related to VMware:
 
 - VMFS versions earlier than 6 are not supported
+- nested VMFS filesystems are not supported, even with enabled [nested virtualization](#nested-virtualization)
 
 ### Limitations related to Hyper-V:
 
@@ -39,7 +40,7 @@ This feature is implemented in:
 
 Searching for VHD/VHDX/VMDK containers inside another VHD/VHDX/VMDK container is very, very slow, and therefore disabled by default (which may lead to data loss, if victim uses nested VMware/Hyper-V virtualization - which fortunately is very unusual, at least using VHD/VHDX/VMDK containers).
 
-To avoid that, you need to create these 3 files (separately for VMware and Hyper-V):
+To avoid data loss on servers with nested VMware/Hyper-V virtualization, you need to create these 3 files (separately for each image type):
 
 - `/opt/drivebadger/config/.allow-nested-vhd`
 - `/opt/drivebadger/config/.allow-nested-vhdx`
