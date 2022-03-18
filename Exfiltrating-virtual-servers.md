@@ -1,8 +1,12 @@
-Drive Badger is able to recursively exfiltrate virtual machines on VMware and Hyper-V virtual servers.
+Drive Badger is able to recursively exfiltrate virtual machines on VMware and Hyper-V virtualization servers.
 
 This feature is implemented in:
 - [`hook-virtual`](https://github.com/drivebadger/hook-virtual) - [hook](Hook-repositories) searching for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V), mounting them just like local drives, and recursively exfiltrating contents
 - [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) - [rules](Exclusion-rules) excluding these files from standard rsync exfiltration
+
+# Why separate exfiltration mode is required?
+
+
 
 # Installing
 
