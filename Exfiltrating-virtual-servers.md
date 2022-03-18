@@ -4,6 +4,15 @@ This feature is implemented in:
 - [`hook-virtual`](https://github.com/drivebadger/hook-virtual) - [hook](Hook-repositories) searching for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V), mounting them just like local drives, and recursively exfiltrating contents
 - [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) - [rules](Exclusion-rules) excluding these files from standard rsync exfiltration
 
+# Installing
+
+[Here](Installing#third-stage-installing-and-configuring-drive-badger) you will find instructions, how to install additional hooks, configuration repositories etc. All you need to do, is install these 2 repositories (either before of after arming the device), and then optionally proceed with some [fine tuning](#fine-tuning) (mostly when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server).
+
+```
+git clone https://github.com/drivebadger/exclude-windows /opt/drivebadger/config/exclude-windows
+git clone https://github.com/drivebadger/hook-fstab /opt/drivebadger/hooks/hook-fstab
+```
+
 # Supported hypervisors
 
 ## VMware
@@ -98,4 +107,4 @@ Performance comparison for fresh installed 80GB Solaris 11 drive image, compress
 The current default is `lz4 -1`. You can change it:
 
 - by forking [this repository](https://github.com/drivebadger/hook-virtual) and adjusting [this script](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - and then deploying your fork instead of the original repository to your devices
-- by changing this script locally on selected devices - **this is the preferred way, when you seen the victim's servers before and want to fine tune each Drive Badger device to each virtualization server**
+- by changing this script locally on selected devices - **this is the preferred way, when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server**
