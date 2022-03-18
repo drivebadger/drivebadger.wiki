@@ -10,7 +10,7 @@ The problem with virtualization servers is about drive space reservation: they c
 For example, a particular Windows 10 virtual machine can have a 300 GB drive, where:
 
 - 55 GB is occupied by Windows files (including internal huge WinSxS directory)
-- 10 GB is occupied by `pagefile.sys` and other memory dumps
+- 10 GB is occupied by `pagefile.sys` and other temporary files
 - only 18 GB is occupied by more or less valuable files (worth exfiltration)
 - there is over 200 GB of free space
 
