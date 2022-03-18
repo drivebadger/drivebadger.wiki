@@ -11,13 +11,13 @@ However in standard configuration, Drive Badger sees only these virtual drive im
 
 # How it works?
 
-1. Additional exclusion rules from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) extension exclude these virtual drive image files from normal exfiltration process.
-2. Drive Badger core finds and mounts a partition. Before actual exfiltration, it is processed by [hooks](Hook-repositories).
-3. [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook looks for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V) on this partition.
-4. All found files are recursively mounted as partitions, and exfiltrated.
-5. If the exfiltration fails for particular file, it is copied (and compressed on-the-fly) as raw drive image - so it can be processed manually later.
+1. After start, Drive Badger enumerates physical drives and partitions.
+2. Each partition is mounted and exfiltrated - but before the actual exfiltration, processed by [hooks](Hook-repositories).
+3. [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook searches this partition for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V).
+4. All found files are recursively mounted as partitions, and exfiltrated (go to 2).
+5. If the exfiltration process fails for any particular file, it is copied (and compressed on-the-fly) as raw drive image - so it can be processed manually later.
+6. Additional exclusion rules from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) exclude these virtual drive image files from being exfiltrated as ordinary files.
 
-(The exact algorithm is asynchronous and a bit more complicated, but from user's perspective it's the above.)
 
 # Installing
 
