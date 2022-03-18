@@ -1,12 +1,23 @@
 Drive Badger is able to recursively exfiltrate virtual machines on VMware and Hyper-V virtualization servers.
 
-This feature is implemented in:
-- [`hook-virtual`](https://github.com/drivebadger/hook-virtual) - [hook](Hook-repositories) searching for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V), mounting them just like local drives, and recursively exfiltrating contents
-- [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) - [rules](Exclusion-rules) excluding these files from standard rsync exfiltration
-
 # Why separate exfiltration mode is required?
 
+The problem with virtualization servers is about drive space reservation: they contain several virtual drive image files, where only a small degree of reserved space is occupied by valuable files, while all the rest space:
 
+- is free - just like in any other computer, but multiplied by the number of separate image files
+- belongs to files and directories that would have been skipped by Drive Badger's [exclusion rules](Exclusion-rules)
+
+However in standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole.
+
+# How it works?
+
+1. Additional exclusion rules from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) extension exclude these virtual drive image files from normal exfiltration process.
+2. Drive Badger core finds and mounts a partition. Before actual exfiltration, it is processed by [hooks](Hook-repositories).
+3. [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook looks for virtual drive image files (`*.vmdk` for VMware, `*.vhd` and `*.vhdx` for Hyper-V) on this partition.
+4. All found files are recursively mounted as partitions, and exfiltrated.
+5. If the exfiltration fails for particular file, it is copied (and compressed on-the-fly) as raw drive image - so it can be processed manually later.
+
+(The exact algorithm is asynchronous and a bit more complicated, but from user's perspective it's the above.)
 
 # Installing
 
@@ -98,7 +109,7 @@ What you should choose and when:
 - `xz` might be better for big CPUs, lots of RAM and big number of virtual machines, having small virtual drives
 - `bzip2` is better than `xz` for big CPUs but small RAM
 
-#### Performance
+### Performance
 
 Performance comparison for fresh installed 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
@@ -106,7 +117,7 @@ Performance comparison for fresh installed 80GB Solaris 11 drive image, compress
 - `gzip -6` - 31 minutes
 - size difference: ~0.8GB (1%)
 
-#### Default settings
+### Default settings
 
 The current default is `lz4 -1`. You can change it:
 
