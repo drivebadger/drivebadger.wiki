@@ -5,7 +5,7 @@ Drive Badger is able to recursively exfiltrate virtual machines on VMware and Hy
 The problem with virtualization servers is about drive space reservation: they contain several virtual drive image files, where only a small degree of reserved space is occupied by valuable files, while all the rest space:
 
 - is free - just like in any other computer, but multiplied by the number of separate image files
-- belongs to files and directories that would have been skipped by Drive Badger's [exclusion rules](Exclusion-rules)
+- is occupied by files and directories that would have been skipped by Drive Badger's [exclusion rules](Exclusion-rules)
 
 However in standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole.
 
