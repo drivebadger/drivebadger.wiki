@@ -7,14 +7,14 @@ The problem with virtualization servers is about drive space reservation: they c
 - is free - just like in any other computer, but multiplied by the number of separate image files
 - is occupied by files and directories that would have been skipped by Drive Badger's [exclusion rules](Exclusion-rules)
 
-For example, a particular virtual machine can have a 300 GB drive, where:
+For example, a particular Windows 10 virtual machine can have a 300 GB drive, where:
 
 - 55 GB is occupied by Windows files (including internal huge WinSxS directory)
 - 10 GB is occupied by `pagefile.sys` and other memory dumps
 - only 18 GB is occupied by more or less valuable files (worth exfiltration)
 - there is over 200 GB of free space
 
-In standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole, which wastes a lot of space on Drive Badger device.
+In standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole, which wastes a lot of space on Drive Badger device. When exfiltrating normal Windows servers, that additionally host eg. 1-10 virtual machines, this is not a problem (if you use big enough target drives). But if you want to exfiltrate big, specialized virtualization servers with hundreds of virtual machines, you would run out of space without this special mode.
 
 
 # How it works?
