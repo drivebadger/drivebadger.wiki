@@ -11,7 +11,7 @@ For example, a particular virtual machine can have a 300 GB drive, where:
 
 - 55 GB is occupied by Windows files (including internal huge WinSxS directory)
 - 10 GB is occupied by `pagefile.sys` and other memory dumps
-- only 18 GB is occupied by more or less valuable files, to be exfiltrated
+- only 18 GB is occupied by more or less valuable files (worth exfiltration)
 - there is over 200 GB of free space
 
 In standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole, which wastes a lot of space on Drive Badger device.
