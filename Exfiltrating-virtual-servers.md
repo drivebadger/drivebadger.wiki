@@ -7,7 +7,14 @@ The problem with virtualization servers is about drive space reservation: they c
 - is free - just like in any other computer, but multiplied by the number of separate image files
 - is occupied by files and directories that would have been skipped by Drive Badger's [exclusion rules](Exclusion-rules)
 
-However in standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole.
+For example, a particular virtual machine can have a 300 GB drive, where:
+
+- 70 GB is occupied by Windows files (including internal huge WinSxS directory)
+- 18 GB is occupied by files to be exfiltrated
+- over 200 GB is free space
+
+In standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole, which wastes a lot of space on Drive Badger device.
+
 
 # How it works?
 
