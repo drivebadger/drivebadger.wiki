@@ -98,7 +98,7 @@ All rules are divided into 14 functional groups. Each group is a separate reposi
 
 #### [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual)
 
-This special repository should be installed only in tandem with [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook. It speeds up exfiltrating VMware and Hyper-V virtualization servers by excluding:
+This special repository should be installed only in tandem with [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook. It speeds up [exfiltrating VMware and Hyper-V virtualization servers](Exfiltrating-virtual-servers) by excluding:
 
 - VMDK (for VMware), VHD/VHDX and other Hyper-V related virtual drive images
 - ISO images (mostly OS installation media)
