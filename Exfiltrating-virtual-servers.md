@@ -16,7 +16,7 @@ For example, a particular Windows 10 virtual machine can have a 300 GB drive, wh
 
 In standard configuration, Drive Badger sees only these virtual drive image files and needs to copy them as a whole, which wastes a lot of space on Drive Badger device.
 
-When exfiltrating normal Windows servers, that additionally host eg. 1-5 virtual machines, this is not a problem. But if you want to exfiltrate big, specialized virtualization servers with hundreds of virtual machines, you would run out of space without this special mode.
+When exfiltrating normal Windows servers, that additionally host eg. 1-5 virtual machines, this is usually not a problem. But if you want to exfiltrate big, specialized virtualization servers with hundreds of virtual machines, you would run out of space without this special mode.
 
 
 # How it works?
