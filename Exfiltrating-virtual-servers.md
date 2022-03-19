@@ -34,8 +34,8 @@ When exfiltrating normal Windows servers, that additionally host eg. 1-5 virtual
 [Here](Installing#third-stage-installing-and-configuring-drive-badger) you will find instructions, how to install additional hooks, configuration repositories etc. All you need to do, is install these 2 repositories (either before of after arming the device), and then optionally proceed with some [fine tuning](#fine-tuning) (mostly when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server).
 
 ```
-git clone https://github.com/drivebadger/exclude-windows /opt/drivebadger/config/exclude-windows
-git clone https://github.com/drivebadger/hook-fstab /opt/drivebadger/hooks/hook-fstab
+git clone https://github.com/drivebadger/exclude-virtual /opt/drivebadger/config/exclude-virtual
+git clone https://github.com/drivebadger/hook-virtual /opt/drivebadger/hooks/hook-virtual
 ```
 
 # Supported hypervisors
