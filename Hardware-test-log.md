@@ -60,3 +60,7 @@ Tested in September 2021. Found problems exactly as in the above MSI Leopard GL7
 Tested in December 2021. Found problems:
 - several problems with recognizing network interfaces and DHCP on current Linux kernels (solution: install `firmware-linux-nonfree` package, duplicate `eth0` or `enp0s*` entries in `/etc/network/interfaces` file for interface name `enp2s0`)
 - specific method of internal drives enumeration on G7 in connection with LUKS-encrypted drives, make Kali Linux in Encrypted Persistent Partition mode to ask for LUKS passwords for these drives first. Kali won't start, until you enter the proper LUKS passwords for all such drives, or disconnect them. You need to reconnect them right after entering LUKS password for your persistent partition, to allow them to be detected when Drive Badger starts.
+
+### Lenovo ThinkPad W530 (Core i7-3740QM)
+
+Tested in March 2022. No problems affecting Drive Badger functionality in any way, however handling of USB NVMe drives (Samsung T7) was noticeably slower than non-NVMe ones.
