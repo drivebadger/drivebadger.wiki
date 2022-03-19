@@ -63,4 +63,4 @@ Tested in December 2021. Found problems:
 
 ### Lenovo ThinkPad W530 (Core i7-3740QM)
 
-Tested in March 2022. No problems affecting Drive Badger functionality in any way, however handling of USB NVMe drives (Samsung T7) was noticeably slower than non-NVMe ones.
+Tested in March 2022. No problems affecting Drive Badger functionality in any way, however handling of USB NVMe drives (Samsung T7, properly connected to USB 3.0 port using original cables) was noticeably slower than non-NVMe ones.
