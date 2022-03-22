@@ -108,7 +108,7 @@ There are many possible compression methods and levels available:
 
 - `lz4` - the fastest one, minimal memory footprint, still achieves very good compression ratio
 - `gzip` - the most compatible and universal, quite fast
-- `pigz` - multi-core alternative to gzip (best performance when compressing small number of images on big CPUs, but problematic otherwise)
+- `pigz` - multi-core alternative to `gzip` (best performance when compressing small number of images on big CPUs, but problematic otherwise)
 - `xz` - the best compression, but very slow (impractical in most cases)
 - `bzip2` - very good compression (worse than `xz`/LZMA2), still very slow
 
