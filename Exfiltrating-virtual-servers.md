@@ -1,6 +1,6 @@
 Drive Badger is able to recursively exfiltrate virtual machines on VMware and Hyper-V virtualization servers.
 
-# Why separate exfiltration mode is required?
+## Why separate exfiltration mode is required?
 
 The problem with virtualization servers is about drive space reservation: they contain several virtual drive image files, where only a small degree of reserved space is occupied by valuable files, while all the rest space:
 
@@ -19,7 +19,7 @@ In standard configuration, Drive Badger sees only these virtual drive image file
 When exfiltrating normal Windows servers, that additionally host eg. 1-5 virtual machines, this is usually not a problem. But if you want to exfiltrate big, specialized virtualization servers with hundreds of virtual machines, you would run out of space without this special mode.
 
 
-# How it works?
+## How it works?
 
 1. After start, Drive Badger enumerates physical drives and partitions.
 2. Each partition is mounted and exfiltrated - but before the actual exfiltration, processed by [hooks](Hook-repositories).
@@ -29,7 +29,7 @@ When exfiltrating normal Windows servers, that additionally host eg. 1-5 virtual
 6. Additional exclusion rules from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) exclude these virtual drive image files from being exfiltrated as ordinary files.
 
 
-# Installing
+## Installing
 
 [Here](Installing#third-stage-installing-and-configuring-drive-badger) you will find instructions, how to install additional hooks, configuration repositories etc. All you need to do, is install these 2 repositories (either before of after arming the device), and then optionally proceed with some [fine tuning](#fine-tuning) (mostly when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server).
 
@@ -38,26 +38,26 @@ git clone https://github.com/drivebadger/exclude-virtual /opt/drivebadger/config
 git clone https://github.com/drivebadger/hook-virtual /opt/drivebadger/hooks/hook-virtual
 ```
 
-# Supported hypervisors
+## Supported hypervisors
 
-## VMware
+#### VMware
 
 - all products that use [VMFS version 6](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-7552DAD4-1809-4687-B46E-ED9BB42CE277.html) (ESXi version 6.5 or later)
 - all hosted-virtualization products (installed on host operating system, eg. Windows)
 
-## Hyper-V
+#### Hyper-V
 
 - all standalone Hyper-V servers using NTFS
 - all Windows-based Hyper-V instances
 
-# Limitations
+## Limitations
 
-## Limitations related to VMware:
+#### Limitations related to VMware:
 
 - VMFS versions earlier than 6 are not supported
 - nested VMFS filesystems are not supported, even with enabled [nested virtualization](#nested-virtualization)
 
-## Limitations related to Hyper-V:
+#### Limitations related to Hyper-V:
 
 - [AVHD/AVHDX differencing images](https://www.vembu.com/blog/hyper-v-file-extensions/) are not supported
 - all changes contained in AVHD/AVHDX files (not yet merged into VHD/VHDX) will be skipped (and lost)
@@ -65,15 +65,15 @@ git clone https://github.com/drivebadger/hook-virtual /opt/drivebadger/hooks/hoo
 - [Cluster Shared Volumes](https://docs.microsoft.com/en-us/windows-server/failover-clustering/failover-cluster-csvs) are not supported
 - Hyper-V Paravirtualization mode in VirtualBox (using VDI drive images) is not supported
 
-## Drive encryption
+#### Drive encryption
 
 - at virtual machine level, [drive encryption](Encryption-support) is **not supported** in general (except for [pass-through on VMware](https://admirableadmin.de/314/pass-through-disks-into-esxi-vm), which in fact is seen as a separate drive with normal partitions etc.)
 - at hypervisor level, both [Bitlocker](Encryption-support-(Bitlocker)) and [VeraCrypt](Encryption-support-(VeraCrypt)) NTFS encryption is supported
 
 
-# Fine tuning
+## Fine tuning
 
-## Nested virtualization
+#### Nested virtualization
 
 Searching for VHD/VHDX/VMDK containers inside another VHD/VHDX/VMDK container is very, very slow, and therefore disabled by default (which may lead to data loss, if victim uses nested VMware/Hyper-V virtualization - which fortunately is very unusual, at least using VHD/VHDX/VMDK containers).
 
@@ -83,7 +83,7 @@ To avoid data loss on servers with nested VMware/Hyper-V virtualization, you nee
 - `/opt/drivebadger/config/.allow-nested-vhdx`
 - `/opt/drivebadger/config/.allow-nested-vmdk`
 
-## Task spooler and Qemu: speed vs reliability
+#### Task spooler and Qemu: speed vs reliability
 
 [`hook-virtual`](https://github.com/drivebadger/hook-virtual) hook uses [task-spooler](https://github.com/justanhduc/task-spooler) to queue exfiltration tasks for each VHD/VHDX/VMDK container. By default, it runs only 1 task at a time (except when container needs to be copied as raw file).
 
@@ -95,7 +95,7 @@ However, exfiltration of VHD/VHDX/VMDK container relies on Qemu, which is very s
 
 Also, running more than 3 simultaneous tasks for Hyper-V, or more than 4 for VMware will almost certainly cause data loss.
 
-## Compression methods
+#### Compression methods
 
 When VHD/VHDX/VMDK container cannot be fully exfiltrated for some reason:
 
@@ -119,7 +119,7 @@ What you should choose and when:
 - `xz` might be better for big CPUs, lots of RAM and big number of virtual machines, having small virtual drives
 - `bzip2` is better than `xz` for big CPUs but small RAM
 
-### Performance
+##### Performance
 
 Performance comparison for fresh installed 80GB Solaris 11 drive image, compressed on Core i7-3770:
 
@@ -127,7 +127,7 @@ Performance comparison for fresh installed 80GB Solaris 11 drive image, compress
 - `gzip -6` - 31 minutes
 - size difference: ~0.8GB (1%)
 
-### Default settings
+##### Default settings
 
 The current default is `lz4 -1`. You can change it:
 
