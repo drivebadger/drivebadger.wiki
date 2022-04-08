@@ -29,6 +29,11 @@ When exfiltrating normal Windows servers, that additionally host eg. 1-5 virtual
 6. Additional exclusion rules from [`exclude-virtual`](https://github.com/drivebadger/exclude-virtual) exclude these virtual drive image files from being exfiltrated as ordinary files.
 
 
+## Real life cases
+
+[Cayman National: Hyper-V exfiltration case study](https://github.com/drivebadger/fieldmanual/wiki/Cayman-National:-Hyper-V-exfiltration-case-study) brings the detailed performance analysis of exfiltration of big part of Cayman National's IT infrastructure (based on Hyper-V)
+
+
 ## Installing
 
 [Here](Installing#third-stage-installing-and-configuring-drive-badger) you will find instructions, how to install additional hooks, configuration repositories etc. All you need to do, is install these 2 repositories (either before of after arming the device), and then optionally proceed with some [fine tuning](#fine-tuning) (mostly when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server).
