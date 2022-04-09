@@ -84,6 +84,7 @@ SSD drives are physically bigger and more expensive than pen drives - but also o
 - available sizes up to 2 TB
 - available in 4 different colors
 - supports UASP
+- **warning:** avoid newer T7/T7 Touch models, which have [temperature issues](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) (see below)
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
@@ -111,15 +112,15 @@ SSD drives are physically bigger and more expensive than pen drives - but also o
 
 These drives are NVMe models, not SATA.
 
-Theoretically NVMe standard is backwards compatible with SATA, but there are many older motherboards that don't work properly with NVMe, even when attached via USB - so using NVMe models is recommended only for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive.
+Theoretically NVMe standard is backwards compatible with SATA, but:
 
-#### Samsung Portable SSD T7 (and T7 Touch):
+- there are many older motherboards that don't work properly with NVMe, even when attached via USB (eg. [Sandy Bridge](https://en.wikipedia.org/wiki/Sandy_Bridge) and older architectures, or with problematic USB 3.0 controllers like Asmedia 104x)
+- NVMe drives are getting much hotter than non-NVMe - for internal NVMe drives there are dedicated radiators, also [Samsung X5 has built-in radiator](https://9to5mac.com/2018/09/05/review-samsung-x5-thunderbolt-3-portable-ssd-video/) - but cheaper NVMe drives (eg. Samsung T7 and T7 Touch) often use [thermal throttling](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) and can't handle sustained write during exfiltration
 
-- available sizes up to 2 TB
-- similar look as T5, but a bit bigger
-- available in 5 different colors (3 for standard, other 2 for Touch)
+So:
 
-<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2020/1/pr_2020_1_22_8_17_18_459_02.jpg" width="250">
+- using NVMe models is recommended only for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive
+- when buying NVMe drive, you should first check, how your desired model handles high temperatures: using radiator (Samsung X5), using better and more expensive memory type (SanDisk Extreme PRO Portable SSD V2) - or just using thermal throttling (Samsung T7 and T7 Touch)
 
 #### SanDisk Extreme PRO Portable SSD V2:
 
