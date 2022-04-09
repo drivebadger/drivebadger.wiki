@@ -84,7 +84,7 @@ SSD drives are physically bigger and more expensive than pen drives - but also o
 - available sizes up to 2 TB
 - available in 4 different colors
 - supports UASP
-- **warning:** avoid newer T7/T7 Touch models, which use [thermal throttling](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) to avoid overheating (see below)
+- **warning:** avoid newer [T7/T7 Touch](https://macperformanceguide.com/SamsungT7-2TB.html) models, which use [thermal throttling](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) to avoid overheating (see below)
 
 <img src="https://images.samsung.com/is/image/samsung/pl-portable-ssd-t5-b2b-mu-pa1t0b-eu-dynamicblack-94614801?$684_547_PNG$" width="300">
 
