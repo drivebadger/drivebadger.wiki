@@ -126,6 +126,7 @@ So:
 
 - available sizes up to 4 TB
 - the fastest and most durable from all models (except for Thunderbolt), but also most expensive
+- the best handling of sustained write ([see details](https://www.tomshardware.com/reviews/sandisk-extreme-pro-portable-ssd/2))
 - similar look as Gen.1, but a bit bigger than all "non-PRO" models
 
 <img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
