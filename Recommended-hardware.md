@@ -119,7 +119,7 @@ Theoretically NVMe standard is backwards compatible with SATA, but:
 
 So:
 
-- using NVMe models is recommended only for bigger operations, where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive
+- using NVMe models is recommended only for [bigger operations](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack), where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive
 - when buying NVMe drive, you should first check, how your desired model handles high temperatures: using radiator (Samsung X5), using better and more expensive memory type (SanDisk Extreme PRO Portable SSD V2) - or just using thermal throttling (Samsung T7 and T7 Touch)
 
 #### SanDisk Extreme PRO Portable SSD V2:
