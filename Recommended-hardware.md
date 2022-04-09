@@ -115,12 +115,12 @@ These drives are NVMe models, not SATA.
 Theoretically NVMe standard is backwards compatible with SATA, but:
 
 - there are many older motherboards that don't work properly with NVMe, even when attached via USB (eg. [Sandy Bridge](https://en.wikipedia.org/wiki/Sandy_Bridge) and older architectures, or with problematic USB 3.0 controllers like Asmedia 104x)
-- NVMe drives are getting much hotter than non-NVMe - for internal NVMe drives there are dedicated radiators, also [Samsung X5 has built-in radiator](https://9to5mac.com/2018/09/05/review-samsung-x5-thunderbolt-3-portable-ssd-video/) - but cheaper NVMe drives (eg. Samsung T7 and T7 Touch) often use [thermal throttling](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) and can't handle sustained write during exfiltration
+- NVMe drives are getting much hotter than non-NVMe - for internal NVMe drives there are dedicated heat sinks, also [Samsung X5 has built-in heat sink](https://9to5mac.com/2018/09/05/review-samsung-x5-thunderbolt-3-portable-ssd-video/) - but cheaper NVMe drives (eg. Samsung T7 and T7 Touch) often use [thermal throttling](https://eclecticlight.co/2021/02/26/how-fast-ssds-slow-to-a-crawl-thermal-throttling/) and can't handle sustained write during exfiltration
 
 So:
 
 - using NVMe models is recommended only for [bigger operations](https://github.com/drivebadger/fieldmanual/wiki/Planning-the-big-attack), where you have several computers to exfiltrate, several target drives, and an option to choose an alternative drive for any particular computer, that doesn't work with NVMe drive
-- when buying NVMe drive, you should first check, how your desired model handles high temperatures: using radiator (Samsung X5), using better and more expensive memory type (SanDisk Extreme PRO Portable SSD V2) - or just using thermal throttling (Samsung T7 and T7 Touch)
+- when buying NVMe drive, you should first check, how your desired model handles high temperatures: using heat sink (Samsung X5), using better and more expensive memory type (SanDisk Extreme PRO Portable SSD V2) - or just using thermal throttling (Samsung T7 and T7 Touch)
 
 #### SanDisk Extreme PRO Portable SSD V2:
 
