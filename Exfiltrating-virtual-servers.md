@@ -172,7 +172,7 @@ Double checking the fixed image now...
 No errors were found on the image.
 ```
 
-Beware that in some (fortunately rare) cases, this might further break the filesystem - so always keep a backup (original compressed file), to be ready to start over. This is also the reason, why Drive Badger never attempts to do it on original images during exfiltration.
+Beware that in some (fortunately rare) cases, this might further break the filesystem - so always keep a backup (original compressed file), to be able to start over. This is also the reason, why Drive Badger never attempts to do it on original images during exfiltration.
 
 #### generic approach
 
