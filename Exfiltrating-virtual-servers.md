@@ -138,3 +138,38 @@ The current default is `lz4 -1`. You can change it:
 
 - by forking [this repository](https://github.com/drivebadger/hook-virtual) and adjusting [this script](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - and then deploying your fork instead of the original repository to your devices
 - by changing this script locally on selected devices - **this is the preferred way, when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server**
+
+## Troubleshooting and fixing broken images
+
+#### Hyper-V
+
+The #1 reason, why virtual drive image file can't be properly opened and exfiltrated, is that underlying NTFS partitions weren't properly shut down, and need to be "repaired" (which usually only means, that journal needs to be replayed).
+
+If you have a broken image, which was exfiltrated as raw file, unpack it (but keep a backup!) and execute the following command in its directory:
+
+```
+LIBGUESTFS_BACKEND=direct LIBGUESTFS_DEBUG=1 LIBGUESTFS_TRACE=1 virt-filesystems -a CN-FS01_C.vhdx
+```
+
+You will probably see something like this:
+
+```
+qemu-img: Could not open '/test/CN-FS01_C.vhdx': VHDX image file '/test/CN-FS01_C.vhdx' opened read-only, but contains a log that needs to be replayed
+To replay the log, run:
+qemu-img check -r all '/test/CN-FS01_C.vhdx'
+```
+
+Now run the suggested command - and you should see:
+
+```
+# qemu-img check -r all '/test/CN-FS01_C.vhdx'
+The following inconsistencies were found and repaired:
+
+    0 leaked clusters
+    1 corruptions
+
+Double checking the fixed image now...
+No errors were found on the image.
+```
+
+Beware that in some (fortunately rare) cases, this might further break the filesystem - so always keep a backup (original compressed file), to be ready to start over. This is also the reason, why Drive Badger never attempts to do it on original images during exfiltration.
