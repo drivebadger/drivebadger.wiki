@@ -141,7 +141,7 @@ The current default is `lz4 -1`. You can change it:
 
 ## Troubleshooting and fixing broken images
 
-#### Hyper-V
+#### Hyper-V and unclean shutdown
 
 The #1 reason (at least for Windows-based guests), why virtual drive image file can't be properly opened and exfiltrated, is that underlying filesystems weren't properly shut down, and need to be "repaired" (which usually only means, that journal needs to be replayed).
 
