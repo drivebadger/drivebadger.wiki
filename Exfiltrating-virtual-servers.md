@@ -183,7 +183,7 @@ qemu-img convert -f vhdx -O raw broken.vhdx broken.raw
 qemu-img convert -f vmdk -O raw broken.vmdk broken.raw
 ```
 
-This will allow you to work on this raw image using all filesystem-repair tools, not just QEMU.
+This will allow you to work on this raw image using all filesystem-repair tools available in [Kali Linux](Kali-Linux), not just [QEMU](https://www.qemu.org/).
 
 #### even more generic approach
 
