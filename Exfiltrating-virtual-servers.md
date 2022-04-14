@@ -143,7 +143,7 @@ The current default is `lz4 -1`. You can change it:
 
 #### Hyper-V
 
-The #1 reason, why virtual drive image file can't be properly opened and exfiltrated, is that underlying NTFS partitions weren't properly shut down, and need to be "repaired" (which usually only means, that journal needs to be replayed).
+The #1 reason (at least for Windows-based guests), why virtual drive image file can't be properly opened and exfiltrated, is that underlying filesystems weren't properly shut down, and need to be "repaired" (which usually only means, that journal needs to be replayed).
 
 If you have a broken image, which was exfiltrated as raw file, unpack it (but keep a backup!) and execute the following command in its directory:
 
@@ -173,3 +173,14 @@ No errors were found on the image.
 ```
 
 Beware that in some (fortunately rare) cases, this might further break the filesystem - so always keep a backup (original compressed file), to be ready to start over. This is also the reason, why Drive Badger never attempts to do it on original images during exfiltration.
+
+#### generic approach
+
+If the underlying filesystem can't be repaired by `qemu-img check`, but the problem is still related to filesystem(s), and not the container itself, you can try to convert it to raw drive image:
+
+```
+qemu-img convert -f vhdx -O raw broken.vhdx broken.raw
+qemu-img convert -f vmdk -O raw broken.vmdk broken.raw
+```
+
+This will allow you to work on this raw image using all filesystem-repair tools, not just QEMU.
