@@ -184,3 +184,13 @@ qemu-img convert -f vmdk -O raw broken.vmdk broken.raw
 ```
 
 This will allow you to work on this raw image using all filesystem-repair tools, not just QEMU.
+
+#### even more generic approach
+
+[7-Zip](https://www.7-zip.org/) popular file compression software can [open most existing drive image containers as archives](https://www.ghacks.net/2021/12/28/7-zip-21-07-final-released-with-vhdx-disk-image-encryption-support/), and unpack individual partitions from them.
+
+Also, 7-Zip is a bit less sensitive to various problems with the container itself. Most VHDX containers can be unpacked using p7zip 16.02 (version included in [Kali Linux](Kali_Linux)
+
+
+If `qemu-img convert` command fails, you can try 
+
