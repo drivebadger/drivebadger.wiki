@@ -193,4 +193,4 @@ This will allow you to work on this raw image using all filesystem-repair tools 
 7z x -o/destination/directory CN-FS01_C.vhdx
 ```
 
-Also, 7-Zip is a bit less sensitive to various problems with the container itself. Most VHDX containers can be unpacked using p7zip 16.02 (version included in [Kali Linux](Kali-Linux)), while some failure types can be handled only by the 21.07 or newer version, that needs to be [installed separately](https://www.7-zip.org/download.html) (for Linux or Windows, also with graphical file manager).
+Also, 7-Zip is a bit less sensitive to various problems with the container itself. Most VHDX containers can be unpacked using p7zip 16.02 (version included in [Kali Linux](Kali-Linux)) - while some specific failure types can be handled only by the 7-Zip 21.07 or newer, that needs to be [installed separately](https://www.7-zip.org/download.html) (for Linux or Windows, also with graphical file manager).
