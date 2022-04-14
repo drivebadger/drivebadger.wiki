@@ -139,11 +139,11 @@ The current default is `lz4 -1`. You can change it:
 - by forking [this repository](https://github.com/drivebadger/hook-virtual) and adjusting [this script](https://github.com/drivebadger/hook-virtual/blob/master/helpers/copy-compress.sh) - and then deploying your fork instead of the original repository to your devices
 - by changing this script locally on selected devices - **this is the preferred way, when you have already seen the victim's servers and want to adjust the exact behavior of each Drive Badger device to each virtualization server**
 
-## Troubleshooting and fixing broken images
+## Troubleshooting and recovering broken images
 
 #### Hyper-V and unclean shutdown
 
-The #1 reason (at least for Windows-based guests), why virtual drive image file can't be properly opened and exfiltrated, is that underlying filesystems weren't properly shut down, and need to be "repaired" (which usually only means, that journal needs to be replayed).
+The #1 reason (at least for Windows-based guests), why virtual drive image file can't be properly opened and exfiltrated, is that underlying filesystems weren't properly shut down, and need to be recovered (which usually only means, that journal needs to be replayed).
 
 If you have a broken image, which was exfiltrated as raw file, unpack it (but keep a backup!) and execute the following command in its directory:
 
@@ -176,16 +176,16 @@ Beware that in some (fortunately rare) cases, this might further break the files
 
 #### generic approach
 
-If the underlying filesystem can't be repaired by `qemu-img check`, but the problem is still related to filesystem(s), and not the container itself, you can try to convert it to raw drive image:
+If the underlying filesystem can't be recovered by `qemu-img check`, but the problem is still related to filesystem(s), and not the container itself, you can try to convert it to raw drive image:
 
 ```
 qemu-img convert -f vhdx -O raw broken.vhdx broken.raw
 qemu-img convert -f vmdk -O raw broken.vmdk broken.raw
 ```
 
-This will allow you to work on this raw image using all filesystem-repair tools available in [Kali Linux](Kali-Linux), not just [QEMU](https://www.qemu.org/).
+This will allow you to work on this raw image using all filesystem recovery tools available in [Kali Linux](Kali-Linux), not just [QEMU](https://www.qemu.org/).
 
-#### even more generic approach
+#### another generic approach
 
 [7-Zip](https://www.7-zip.org/) popular file compression software can [open most existing drive image containers as archives](https://www.ghacks.net/2021/12/28/7-zip-21-07-final-released-with-vhdx-disk-image-encryption-support/), and unpack individual partitions from them. You can try it, if `qemu-img convert` command fails:
 
@@ -193,4 +193,4 @@ This will allow you to work on this raw image using all filesystem-repair tools 
 7z x -o/destination/directory CN-FS01_C.vhdx
 ```
 
-Also, 7-Zip is a bit less sensitive to various problems with the container itself. Most VHDX containers can be unpacked using p7zip 16.02 (version included in [Kali Linux](Kali-Linux)) - while some specific failure types can be handled only by the 7-Zip 21.07 or newer, that needs to be [installed separately](https://www.7-zip.org/download.html) (for Linux or Windows, also with graphical file manager).
+Also, 7-Zip is a bit less sensitive to various problems with the container itself, than QEMU. Most VHDX containers can be unpacked using p7zip 16.02 (version included in [Kali Linux](Kali-Linux)) - while some specific failure types can be handled only by the 7-Zip 21.07 or newer, that needs to be [installed separately](https://www.7-zip.org/download.html) (for Linux or Windows, also with graphical file manager).
