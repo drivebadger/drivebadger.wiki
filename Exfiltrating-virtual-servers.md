@@ -187,10 +187,10 @@ This will allow you to work on this raw image using all filesystem-repair tools,
 
 #### even more generic approach
 
-[7-Zip](https://www.7-zip.org/) popular file compression software can [open most existing drive image containers as archives](https://www.ghacks.net/2021/12/28/7-zip-21-07-final-released-with-vhdx-disk-image-encryption-support/), and unpack individual partitions from them.
+[7-Zip](https://www.7-zip.org/) popular file compression software can [open most existing drive image containers as archives](https://www.ghacks.net/2021/12/28/7-zip-21-07-final-released-with-vhdx-disk-image-encryption-support/), and unpack individual partitions from them. You can try it, if `qemu-img convert` command fails:
 
-Also, 7-Zip is a bit less sensitive to various problems with the container itself. Most VHDX containers can be unpacked using p7zip 16.02 (version included in [Kali Linux](Kali_Linux)
+```
+7z x -o/destination/directory CN-FS01_C.vhdx
+```
 
-
-If `qemu-img convert` command fails, you can try 
-
+Also, 7-Zip is a bit less sensitive to various problems with the container itself. Most VHDX containers can be unpacked using p7zip 16.02 (version included in [Kali Linux](Kali-Linux)), while some failure types can be handled only by the 21.07 or newer version, that needs to be [installed separately](https://www.7-zip.org/download.html) (for Linux or Windows, also with graphical file manager).
