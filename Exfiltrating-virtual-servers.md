@@ -143,7 +143,7 @@ The current default is `lz4 -1`. You can change it:
 
 #### Hyper-V and unclean shutdown
 
-The #1 reason (at least for Windows-based guests), why virtual drive image file can't be properly opened and exfiltrated, is that underlying filesystems weren't properly shut down, and need to be recovered (which usually only means, that journal needs to be replayed).
+The #1 reason (at least for Windows-based guests), why virtual drive image file can't be properly opened and exfiltrated, is that underlying filesystems weren't properly shut down, and need to be recovered (which usually only means, that [journal](https://www.ntfs.com/transaction.htm) needs to be replayed).
 
 If you have a broken image, which was exfiltrated as raw file, unpack it (but keep a backup!) and execute the following command in its directory:
 
