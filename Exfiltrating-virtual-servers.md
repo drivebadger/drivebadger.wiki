@@ -31,7 +31,7 @@ When exfiltrating normal Windows servers, that additionally host eg. 1-5 virtual
 
 ## Real life cases
 
-[Cayman National: Hyper-V exfiltration case study](https://github.com/drivebadger/fieldmanual/wiki/Cayman-National-%E2%80%93-Hyper%E2%80%93V-exfiltration-case-study) brings the detailed performance analysis of exfiltration of big part of Cayman National's IT infrastructure (based on Hyper-V)
+[Cayman National: Hyper-V exfiltration case study](https://github.com/drivebadger/fieldmanual/wiki/Cayman-National-%E2%80%93-Hyper%E2%80%93V-exfiltration-case-study) brings the detailed performance analysis of exfiltration of big part of Cayman National's IT infrastructure (based on Hyper-V).
 
 
 ## Installing
