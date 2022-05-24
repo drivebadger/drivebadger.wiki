@@ -8,7 +8,7 @@ Is [installed](Installing) on your [USB drive](Recommended-hardware), and it use
 
 For [operator safety](Emergency-procedure), Drive Badger [boots](Understanding-the-boot-process) only after manual choosing "Live USB Persistence" or "Live USB Encrypted Persistence" option in Kali Linux boot menu. In case of no action, ordinary Kali Linux is run, without access to the partition containing exfiltrated data, and Drive Badger code itself.
 
-<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
 
 ### Mobile Badger
 
