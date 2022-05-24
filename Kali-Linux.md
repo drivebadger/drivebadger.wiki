@@ -14,3 +14,7 @@ Kali Linux currently supports several architectures, and [provides ready to use 
 
 - 32-bit and 64-bit - standard Intel architectures
 - ARM64 - for [Mac M1](https://support.apple.com/en-us/HT211814) computers (2020+ models)
+
+This is Kali Linux Live [boot menu](Understanding-the-boot-process):
+
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png">
