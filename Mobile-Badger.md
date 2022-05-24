@@ -4,6 +4,8 @@ Because of technical limitations, Drive Badger **project** is divided into 2 sep
 
 Is [installed](Installing) on your [USB drive](Recommended-hardware), and it uses [Kali Linux](Kali-Linux), which is the Linux distribution focused around security (pentesting etc.). It **runs directly on the victim [computer](Hardware-compatibility-list)**, detects your external drive as well as [all other drives](Tested-systems), and exfiltrates data to your USB drive.
 
+<img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/SANDISK/ExtremePortableSSD/3-akcesoria.jpg" width="500">
+
 For [operator safety](Emergency-procedure), Drive Badger [boots](Understanding-the-boot-process) only after manual choosing "Live USB Persistence" or "Live USB Encrypted Persistence" option in Kali Linux boot menu. In case of no action, ordinary Kali Linux is run, without access to the partition containing exfiltrated data, and Drive Badger code itself.
 
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="550">
