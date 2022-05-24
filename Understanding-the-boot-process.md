@@ -125,3 +125,9 @@ For most [bigger attacks](https://github.com/drivebadger/fieldmanual/wiki/Planni
 - running the boot menu (H4)
 - choosing the proper Kali Linux start mode (B2, "Live USB Encrypted Persistence" option)
 - entering password for encrypted partition (B4)
+
+### Kali Linux GRUB menu
+
+This is Kali Linux Live GRUB menu:
+
+<img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
