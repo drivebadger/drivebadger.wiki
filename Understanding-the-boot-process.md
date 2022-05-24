@@ -128,6 +128,6 @@ For most [bigger attacks](https://github.com/drivebadger/fieldmanual/wiki/Planni
 
 ### Kali Linux GRUB menu
 
-This is Kali Linux Live GRUB menu:
+This is Kali Linux Live GRUB menu (B2):
 
 <img src="https://www.kali.org/docs/usb/usb-persistence/kali-live-usb-persistence.png" width="400">
