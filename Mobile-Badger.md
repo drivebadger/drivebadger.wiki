@@ -14,6 +14,8 @@ For [operator safety](Emergency-procedure), Drive Badger [boots](Understanding-t
 
 Is [installed](https://github.com/drivebadger/mobilebadger/wiki/Installing) on your own [computer (Raspberry Pi, laptop, or even desktop computer)](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware), and it uses Debian, Ubuntu, Raspbian or Kali Linux. Computer with Mobile Badger recognizes connected:
 
+<img src="https://cdn3.botland.com.pl/49392-pdt_540/obudowa-raspberry-pi-model-3b3b2b-oficjalna-grafitowa.jpg" width="300">
+
 1. [Mobile devices](https://github.com/drivebadger/mobilebadger/wiki/Tested-systems) (all brands and models that connect to the computer using USB, and support either MTP or PTP protocol for transferring data):
    - Android phones, tablets and possibly other devices
    - iOS-based devices (iPhone, iPad)
