@@ -2,7 +2,7 @@
 
 Drive Badger is split into 2 separate products:
 
-- Drive Badger itself, based on [Kali Linux](Kali-Linux), meant for data exfiltration from "normal" computers (non-mobile)
+- Drive Badger itself, based on Kali Linux, meant for data exfiltration from "normal" computers (non-mobile)
 - [Mobile Badger](Mobile-Badger), based on Debian/Ubuntu/Rasbian, meant for data exfiltration from mobile devices (phones, tablets, photo cameras etc.)
 
 Drive Badger and Mobile Badger however share:
@@ -15,7 +15,7 @@ Drive Badger and Mobile Badger however share:
 
 # Design and usage safety
 
-Drive Badger is built on top of Kali Linux. Thus is leverages mechanisms like:
+Drive Badger is built on top of [Kali Linux](Kali-Linux). Thus it leverages mechanisms like:
 
 - `udevd` and `systemd` for actual hard drive identification
 - Kali persistent partitions feature, to encrypt the target partition using LUKS
