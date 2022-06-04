@@ -3,7 +3,7 @@
 Drive Badger is split into 2 separate products:
 
 - Drive Badger itself, based on Kali Linux, meant for data exfiltration from "normal" computers (non-mobile)
-- [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki), based on Debian/Ubuntu/Rasbian, meant for data exfiltration from mobile devices (phones, tablets, photo cameras etc.)
+- [Mobile Badger](Mobile-Badger), based on Debian/Ubuntu/Rasbian, meant for data exfiltration from mobile devices (phones, tablets, photo cameras etc.)
 
 Drive Badger and Mobile Badger however share:
 
