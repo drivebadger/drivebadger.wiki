@@ -1,9 +1,32 @@
 ## I can't get into UEFI setup or Boot menu on Asus 11th gen laptop
 
-Asus 11th generation laptops (eg. [Asus x415](https://www.asus.com/Laptops/For-Home/All-series/ASUS-X415/)) come with Fast boot option enabled by default. This prevents getting into boot menu.
+Asus 11th generation laptops (eg. [Asus x415](https://www.asus.com/Laptops/For-Home/All-series/ASUS-X415/), or Asus ZenBook models made in 2020 or later) come with Fast boot option enabled by default. This prevents getting into boot menu.
 
-#### Disabling Fast boot
+#### Stage 1: disabling Fast boot in Windows
 
 You need to log in to Windows, and go to Control panel:
 
 <img src="https://www.partitionwizard.com/images/uploads/articles/2020/07/asus-boot-menu/asus-boot-menu-4.png" width="550">
+
+#### Stage 2: disabling Fast Boot and Secure Boot Control in UEFI
+
+Reboot your laptop, while pressing Esc during start. You will get into UEFI - from this point, you need to follow [this manual](https://www.asus.com/support/FAQ/1013017/) from point 3:
+
+Press F7 to switch to Advanced mode:
+
+<img src="https://kmpic.asus.com/images/2020/12/16/cd1113a8-c703-4628-805c-3cffb1307654.png" width="550">
+
+Go to Boot tab and disable Fast Boot option:
+
+<img src="https://kmpic.asus.com/images/2020/12/16/68292645-b92d-41eb-a234-12048d00f7a5.png" width="550">
+
+Go to Security tab, find Secure Boot options group at the bottom, click it:
+
+<img src="https://kmpic.asus.com/images/2020/12/16/2eab4bc0-b9f9-4a1a-b102-2ffd445c5516.png" width="550">
+
+and disable Secure Boot Control option:
+
+<img src="https://kmpic.asus.com/images/2020/12/16/6bff42c6-efdc-49e7-82d7-3f8fbcc01e51.png" width="550">
+
+Now go to Save & Exit tab and confirm saving changes.
+
