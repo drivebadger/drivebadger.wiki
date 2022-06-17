@@ -1,12 +1,3 @@
-## On Asus 11th gen laptop, pre-installed Windows 10/11 boots without any passwords, but Drive Badger sees the drive as Bitlocker-encrypted
-
-This is very similar to problem with post-2019 [HP laptops](Hardware-problems-(HP)), except you don't have to uninstall any McAfee software.
-
-Also, Windows 11 Home in "S" mode delays synchronizing Bitlocker keys with Microsoft account - so if you can't find your recovery key [here](https://account.microsoft.com/devices/recoverykey), then the easiest method of getting it, is to print it, using "Microsoft Print to PDF" printer:
-
-<img src="https://payload.pl/wp-content/uploads/2022/06/windows-11-print-recovery-key.png" width="550">
-
-
 ## I can't get into UEFI setup or Boot menu on Asus 11th gen laptop
 
 Asus 11th generation laptops (eg. [Asus x415](https://www.asus.com/Laptops/For-Home/All-series/ASUS-X415/), or Asus ZenBook models made in 2020 or later) come with Fast boot option enabled by default. This prevents getting into boot menu.
@@ -47,3 +38,12 @@ Reboot your laptop, while pressing Esc during start. Now, in the startup screen,
 #### Stage 4: reverting changes
 
 After you finished with data exfiltration, you need to revert your changes, at least these in UEFI - otherwise Windows won't start, and will show [Bitlocker](Encryption-support-(Bitlocker)) recovery screen.
+
+
+## On Asus 11th gen laptop, pre-installed Windows 10/11 boots without any passwords, but Drive Badger sees the drive as Bitlocker-encrypted
+
+This is very similar to problem with post-2019 [HP laptops](Hardware-problems-(HP)), except you don't have to uninstall any McAfee software.
+
+Also, Windows 11 Home in "S" mode delays synchronizing Bitlocker keys with Microsoft account - so if you can't find your recovery key [here](https://account.microsoft.com/devices/recoverykey), then the easiest method of getting it, is to print it, using "Microsoft Print to PDF" printer:
+
+<img src="https://payload.pl/wp-content/uploads/2022/06/windows-11-print-recovery-key.png" width="550">
