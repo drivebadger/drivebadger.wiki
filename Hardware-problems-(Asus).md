@@ -4,7 +4,7 @@ This is very similar to problem with post-2019 [HP laptops](Hardware-problems-(H
 
 Also, Windows 11 Home in "S" mode delays synchronizing Bitlocker keys with Microsoft account - so if you can't find your recovery key [here](https://account.microsoft.com/devices/recoverykey), then the easiest method of getting it, is to print it, using "Microsoft Print to PDF" printer:
 
-<img src="https://payload.pl/wp-content/uploads/2022/06/bitlocker-options-windows11s.png" width="550">
+<img src="https://payload.pl/wp-content/uploads/2022/06/windows-11-print-recovery-key.png" width="550">
 
 
 ## I can't get into UEFI setup or Boot menu on Asus 11th gen laptop
