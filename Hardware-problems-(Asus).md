@@ -14,19 +14,19 @@ Reboot your laptop, while pressing Esc during start. You will get into UEFI - fr
 
 Press F7 to switch to Advanced mode:
 
-<img src="https://kmpic.asus.com/images/2020/12/16/cd1113a8-c703-4628-805c-3cffb1307654.png" width="550">
+<img src="https://payload.pl/wp-content/uploads/2022/06/asus-cd1113a8-c703-4628-805c-3cffb1307654.png" width="550">
 
 Go to Boot tab and disable Fast Boot option:
 
-<img src="https://kmpic.asus.com/images/2020/12/16/68292645-b92d-41eb-a234-12048d00f7a5.png" width="550">
+<img src="https://payload.pl/wp-content/uploads/2022/06/asus-68292645-b92d-41eb-a234-12048d00f7a5.png" width="550">
 
 Go to Security tab, find Secure Boot options group at the bottom, click it:
 
-<img src="https://kmpic.asus.com/images/2020/12/16/2eab4bc0-b9f9-4a1a-b102-2ffd445c5516.png" width="550">
+<img src="https://payload.pl/wp-content/uploads/2022/06/asus-2eab4bc0-b9f9-4a1a-b102-2ffd445c5516.png" width="550">
 
 and disable Secure Boot Control option:
 
-<img src="https://kmpic.asus.com/images/2020/12/16/6bff42c6-efdc-49e7-82d7-3f8fbcc01e51.png" width="550">
+<img src="https://payload.pl/wp-content/uploads/2022/06/asus-6bff42c6-efdc-49e7-82d7-3f8fbcc01e51.png" width="550">
 
 Now go to Save & Exit tab and confirm saving changes.
 
