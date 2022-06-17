@@ -20,7 +20,7 @@ Drive Badger was tested with the below operating systems:
     - Windows 10 Home (versions from 20H2)
     - Windows 10 Pro (versions from 1903)
     - Windows 10 Enterprise (versions from 20H2)
-    - Windows 11 Home (21H2, build 22000.318), including "S" mode
+    - Windows 11 Home (version 21H2, build 22000.318, including "S" mode)
     - Windows 11 Pro (dev build 21996.1)
 - Windows Server
     - Windows Server 2003
