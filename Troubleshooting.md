@@ -5,6 +5,7 @@ Any problems with Drive Badger? You will probably want to start troubleshooting 
 - [Hardware problems (universal)](Hardware-problems-(universal))
 - [Hardware problems (damaged USB ports)](Hardware-problems-(damaged-USB-ports))
 - [Hardware problems (Apple)](Hardware-problems-(Apple))
+- [Hardware problems (Asus laptops)](Hardware-problems-(Asus))
 - [Hardware problems (Dell)](Hardware-problems-(Dell))
 - [Hardware problems (HP laptops and desktops)](Hardware-problems-(HP))
 - [Hardware problems (HP ProLiant servers)](Hardware-problems-(HP-ProLiant))
