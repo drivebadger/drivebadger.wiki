@@ -12,7 +12,7 @@ Drive Badger was tested on the following hardware:
 | ------- | ------- | ------------- | --------- |
 | laptop  | Acer Aspire ES1-131 | Pentium N3700 |  |
 |  | Acer Aspire One D270 | Atom N2600 | [no LUKS support](Hardware-problems-(universal)#problems-with-luks-encryption) |
-|  | Asus X415EA | Pentium Gold 7505 |  |
+|  | Asus X415EA (VivoBook) | Pentium Gold 7505 |  |
 |  | Dell Inspiron 1545 | Pentium T4400 |  |
 |  | Dell Latitude 5400 | Core i7-8665U |  |
 |  | Fujitsu LifeBook A512 | Core i3-3110M |  |
