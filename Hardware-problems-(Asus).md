@@ -30,3 +30,11 @@ and disable Secure Boot Control option:
 
 Now go to Save & Exit tab and confirm saving changes.
 
+
+#### Stage 3: booting Drive Badger
+
+Reboot your laptop, while pressing Esc during start. Now, in the startup screen, you can choose your Drive Badger USB drive and it should boot properly.
+
+#### Stage 4: reverting changes
+
+After you finished with data exfiltration, you need to revert your changes, at least these in UEFI - otherwise Windows won't start, and will show [Bitlocker](Encryption-support-(Bitlocker)) recovery screen.
