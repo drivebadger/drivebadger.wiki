@@ -129,7 +129,7 @@ So:
 - much better handling of sustained write ([see details](https://www.tomshardware.com/reviews/sandisk-extreme-pro-portable-ssd/2)), than the below, cheaper model
 - similar look as Gen.1, but a bit bigger than all "non-PRO" models
 
-<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2021/2/pr_2021_2_8_13_54_33_269_01.jpg" width="250">
+<img src="https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big,,2022/8/pr_2022_8_1_11_12_30_143_01.jpg" width="250">
 
 #### SanDisk Extreme Portable SSD, Gen.2:
 
